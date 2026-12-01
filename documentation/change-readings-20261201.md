@@ -8,9 +8,12 @@ Art of Change Making library. Six are developed; 67 remain in the review queue.
 Three destinations returned 502 during the source pass. No catalogue blurb is
 used as a substantive article summary.
 
-The exact 0.45 source transforms were measured before implementation: 1,290
-canonical public entries, 423 profiles, 3,573 edges, 1,069 sources, 449 evidence
-records, 140 claims, and 30 journeys. There were no duplicate IDs or broken
+The complete 0.45 build has 1,290 canonical public entries, 423 profiles, 3,573
+edges, 1,108 sources, 449 evidence records, 140 claims, and 30 journeys. An initial
+reconstruction from committed projections had 1,069 sources. The complete build
+reapplies the maintained 47-post SysCoI intake and restores 39 source records
+absent from that stale projection; this companion adds no canonical sources.
+There were no duplicate IDs or broken
 internal endpoint, source, evidence, or journey references. There were 867
 entries without profiles and 35 reader-unconnected entries. These figures
 describe coverage, not the balance or validity of intellectual traditions.
