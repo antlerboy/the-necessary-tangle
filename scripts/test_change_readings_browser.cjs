@@ -54,6 +54,12 @@ async function main() {
     await page.locator('#needs').getByRole('link', { name: 'Choose another reading', exact: true }).click();
     assert.equal(new URL(page.url()).hash, '#choose');
     assert.equal(await page.locator('#choose tbody tr').count(), 6);
+    if (width < 640) {
+      const row = page.locator('#choose tbody tr').first();
+      const boxes = await Promise.all([row.locator('th'), row.locator('td').nth(0), row.locator('td').nth(1)].map(cell => cell.boundingBox()));
+      assert.ok(boxes.every(box => box.width > width - 100), 'Mobile comparison fields need readable width');
+      assert.ok(boxes[0].y < boxes[1].y && boxes[1].y < boxes[2].y, 'Mobile comparison must read question, source, then limit');
+    }
     await page.screenshot({ path: path.join(OUTPUT, 'guide-' + width + '.png'), fullPage: true });
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Guide overflows at ' + width);
     await page.goto(base + '/library/art-of-change-making/', { waitUntil: 'networkidle' });

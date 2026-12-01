@@ -15,6 +15,22 @@ SOURCE = ROOT / 'sources/change-readings'
 ROUTE = '/reading/whose-change-whose-evidence/'
 REGISTER = '/library/art-of-change-making/'
 MARK = 'change-readings-20261201'
+READER_CSS = '''
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:.65rem;border-bottom:1px solid #b9aca0}
+.change-reading{scroll-margin-top:1rem}.source-detail{margin:1rem 0}
+.source-detail summary{cursor:pointer;padding:.65rem 0;min-height:44px}
+main nav a{display:inline-block;padding:.45rem 0}p,a{overflow-wrap:anywhere}
+.mobile-label{display:none}
+@media(max-width:640px){
+  .table-wrap{overflow:visible}table,tbody{display:block}
+  caption{display:block;text-align:left}
+  thead{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+  tbody tr{display:block;border:1px solid #b9aca0;margin:.8rem 0;padding:.75rem}
+  tbody th,tbody td{display:block;border:0;padding:.35rem 0;min-width:0}
+  tbody th{font-size:1.12rem}.mobile-label{display:inline;font-weight:bold}
+}
+'''
 
 
 def link(url, label):
@@ -40,7 +56,7 @@ def write(route, title, description, body, release):
     folder = DOCS / route.strip('/')
     folder.mkdir(parents=True, exist_ok=True)
     html = page(title, description, route, body, release)
-    html = html.replace('</head>', '<style>.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:.65rem;border-bottom:1px solid #b9aca0}.change-reading{scroll-margin-top:1rem}.source-detail{margin:1rem 0}.source-detail summary{cursor:pointer;padding:.65rem 0;min-height:44px}main nav a{display:inline-block;padding:.45rem 0}p,a{overflow-wrap:anywhere}</style></head>')
+    html = html.replace('</head>', '<style>' + READER_CSS + '</style></head>')
     html = html.replace('Graph research edition ' + release, 'Reading guide 1.0 · 1 December 2026 · Graph research edition ' + release)
     (folder / 'index.html').write_text(html, encoding='utf-8')
 
@@ -75,11 +91,11 @@ def main():
     for ident, question in zip(packet['journey']['steps'], questions):
         body += '<li>' + link('#' + ident, question) + '</li>'
     body += '</ol></nav><section id="case"><h2>A case to work through</h2>' + para(packet['scenario']) + '</section>'
-    body += '<section id="choose"><h2>Choose a reading for the decision</h2><div class="table-wrap"><table><caption>Different questions and limits</caption><thead><tr><th scope="col">Your question</th><th scope="col">Start with</th><th scope="col">What it does not settle</th></tr></thead><tbody>'
+    body += '<section id="choose"><h2>Choose a reading for the decision</h2><div class="table-wrap"><table role="table"><caption>Different questions and limits</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Your question</th><th scope="col" role="columnheader">Start with</th><th scope="col" role="columnheader">What it does not settle</th></tr></thead><tbody role="rowgroup">'
     limits = ['Who has legitimate authority', 'Which response deserves funding', 'Whether the claimed benefit occurs', 'Whether all interests can be reconciled', 'Whether the proposed action works', 'What caused the measured outcome']
     for ident, question, limit in zip(packet['journey']['steps'], questions, limits):
         row = records[ident]
-        body += '<tr><th scope="row">' + escape(question) + '</th><td>' + link('#' + ident, row['title']) + '</td><td>' + escape(limit) + '</td></tr>'
+        body += '<tr role="row"><th scope="row" role="rowheader">' + escape(question) + '</th><td role="cell"><span class="mobile-label" aria-hidden="true">Read: </span>' + link('#' + ident, row['title']) + '</td><td role="cell"><span class="mobile-label" aria-hidden="true">Does not settle: </span>' + escape(limit) + '</td></tr>'
     body += '</tbody></table></div></section>'
     for index, ident in enumerate(packet['journey']['steps']):
         row = records[ident]
