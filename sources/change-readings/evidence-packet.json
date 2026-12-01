@@ -188,9 +188,9 @@
         "title": "Chapter One: What is a learning history?",
         "author": "MIT learning-history project",
         "date": null,
-        "url": "https://ccs.mit.edu/lh/intro.html",
+        "url": "http://ccs.mit.edu/lh/intro.html",
         "locator": "The Jointly-Told Tale; The Two-Column Format; A Team of Insiders and Outsiders",
-        "access": "Located primary text inspected through indexed MIT excerpts; direct requests timed out. Do not claim a complete manual review. The page's publication date has not been established.",
+        "access": "Located primary text inspected through indexed MIT excerpts. The publisher HTTP chapter was independently reachable on 1 December 2026; its HTTPS endpoint failed certificate hostname validation. No complete manual review is claimed. Publication date remains unestablished.",
         "rights": "No affirmative reuse licence verified. Link and original short paraphrase only; no interviews, participant quotations, or manual copied."
       },
       "claim": "The MIT account separates participants' narrated experience from researchers' interpretation and context. It uses a jointly told account and insider–outsider research team so readers can examine differing perspectives and the researchers' choices.",

@@ -26,9 +26,9 @@ def para(text):
 
 
 def marked(text, body, anchor):
-    text = re.sub(r'<!-- ' + MARK + r' -->.*?<!-- /' + MARK + r' -->\s*', '', text, flags=re.S)
+    text = re.sub(r'\n?<!-- ' + MARK + r' -->.*?<!-- /' + MARK + r' -->\n?', '', text, flags=re.S)
     block = '\n<!-- ' + MARK + ' -->' + body + '<!-- /' + MARK + ' -->\n'
-    if anchor.startswith('#'):
+    if re.fullmatch(r'#[A-Za-z][\w:.-]*', anchor):
         match = re.search(r'<h2\b[^>]*\bid="' + re.escape(anchor[1:]) + r'"[^>]*>.*?</h2>', text, flags=re.S)
         assert match, 'Missing heading identity: ' + anchor
         return text[:match.end()] + block + text[match.end():]
@@ -49,15 +49,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--reverse', action='store_true')
     args = parser.parse_args()
-    anchors = [('index.html', '#practicalRoutesTitle'), ('library/index.html', '</header>'), ('journeys/index.html', '</h1>')]
+    anchors = [('index.html', '#practicalRoutesTitle'), ('library/index.html', '</header>'), ('journeys/index.html', '</h1>'), ('updates/index.html', '</h1>'), ('versions/index.html', '</h1>')]
     if args.reverse:
         for filename, _ in anchors:
             file = DOCS / filename
             if file.exists():
-                file.write_text(re.sub(r'<!-- ' + MARK + r' -->.*?<!-- /' + MARK + r' -->\s*', '', file.read_text(encoding='utf-8'), flags=re.S), encoding='utf-8')
+                file.write_text(re.sub(r'\n?<!-- ' + MARK + r' -->.*?<!-- /' + MARK + r' -->\n?', '', file.read_text(encoding='utf-8'), flags=re.S), encoding='utf-8')
         return
     packet = json.loads((SOURCE / 'evidence-packet.json').read_text(encoding='utf-8'))
     inventory = json.loads((SOURCE / 'article-inventory.json').read_text(encoding='utf-8'))
+    availability = json.loads((SOURCE / 'availability.json').read_text(encoding='utf-8'))
+    reachable = {row['url'] for row in availability['results'] if row.get('status') == 200}
     data = json.loads((DOCS / 'assets/public-data.json').read_text(encoding='utf-8'))
     release = data['meta']['release']
     records = {row['id']: row for row in packet['records']}
@@ -113,14 +115,16 @@ def main():
     (guide_folder / 'portable-guide.html').write_text(portable, encoding='utf-8')
 
     developed = {row['core']['url']: row for row in records.values()}
-    body = para('The Leadership Centre’s article library links to 73 distinct destinations. Six have developed reading notes here, each with a separate primary reference. The remaining 67 are a review queue, including three destinations that returned errors on 1 December 2026.')
-    body += '<p>' + link(ROUTE, 'Read Whose change, whose evidence?') + ' · ' + link(inventory['source'], 'Visit the original article library') + '</p><p>' + link(REGISTER + 'evidence.json', 'Download the six-reading evidence record (JSON)') + ' · ' + link(REGISTER + 'inventory.json', 'Download the complete destination inventory (JSON)') + '</p>'
+    body = para('The Leadership Centre’s article library links to 73 distinct destinations. Six have developed reading notes here, each with a separate primary reference. The remaining 67 are a review queue. Three destinations failed during the initial source pass; a later independent availability check reached all 73. Retrieval does not establish substantive reading.')
+    body += '<p>' + link(ROUTE, 'Read Whose change, whose evidence?') + ' · ' + link(inventory['source'], 'Visit the original article library') + '</p><p>' + link(REGISTER + 'evidence.json', 'Download the six-reading evidence record (JSON)') + ' · ' + link(REGISTER + 'inventory.json', 'Download the complete destination inventory (JSON)') + ' · ' + link(REGISTER + 'availability.json', 'Inspect the dated source-link check (JSON)') + '</p>'
     body += '<aside class="status"><h2>Reading and reuse limits</h2>' + para(inventory['catalogue_warning']) + para(inventory['publication_dates']) + para(inventory['rights']) + '</aside>'
     body += '<ul class="connections">'
     incoming = []
     for item in inventory['items']:
         selected = developed.get(item['url'])
-        status = 'Developed reading; separate primary reference and access limits recorded.' if selected else ('Destination resolved; independent reference and substantive review pending.' if item['fetch_status'] == 'fetched' else 'Access failed: ' + item['fetch_status'] + '; substantive review pending.')
+        status = 'Developed reading; separate primary reference and access limits recorded.' if selected else ('Destination resolved; independent reference and substantive review pending.' if item['fetch_status'] == 'fetched' else 'Initial access failed: ' + item['fetch_status'] + '; substantive review pending.')
+        if item['url'] in reachable:
+            status += ' Later availability check: HTTP 200.'
         body += '<li><h2>' + link(item['url'], item['title']) + '</h2>' + para(status)
         if selected:
             body += '<p>' + link(ROUTE + '#' + selected['id'], 'Read the account, practical question, and sources') + '</p>'
@@ -134,7 +138,7 @@ def main():
         body += '<li>' + escape(row['item'] + ': ' + row['reason']) + '</li>'
     body += '</ul></section>'
     write(REGISTER, 'The Art of Change Making: reading and review register', '73 article destinations, six developed readings, primary references, and explicit access and reuse limits.', body, release)
-    for source, output in [('evidence-packet.json', 'evidence.json'), ('article-inventory.json', 'inventory.json')]:
+    for source, output in [('evidence-packet.json', 'evidence.json'), ('article-inventory.json', 'inventory.json'), ('availability.json', 'availability.json')]:
         (DOCS / REGISTER.strip('/') / output).write_bytes((SOURCE / source).read_bytes())
 
     catalogue_path = DOCS / 'library/catalogue.json'
@@ -154,7 +158,9 @@ def main():
     teasers = [
         '<article><h3>' + link(ROUTE, 'Whose change, whose evidence?') + '</h3><p>Six readings on problems, need, public value, helping, narrative, and learning. Work through a fictional service change, then inspect the sources.</p></article>',
         '<section class="resource-pathways"><h2>' + link(REGISTER, 'The Art of Change Making') + '</h2><p>73 article destinations, six developed readings with separate primary references, and an explicit review queue.</p></section>',
-        '<p>' + link(ROUTE, 'Whose change, whose evidence?') + ' – a six-reading comparison with practical questions and source limits.</p>'
+        '<p>' + link(ROUTE, 'Whose change, whose evidence?') + ' – a six-reading comparison with practical questions and source limits.</p>',
+        '<section><h2>' + link(ROUTE, '1 December 2026 · Change-making guide 1.0') + '</h2><p>Six readings, a 73-article review register, and a portable HTML guide. Graph and reader release remain 0.45; 67 article accounts and four complete primary readings remain open.</p></section>',
+        '<section><h2>' + link(ROUTE, 'Companion guide 1.0 · 1 December 2026') + '</h2><p>Whose change, whose evidence? Six practical readings and a 73-destination review register, using graph release 0.45.</p></section>'
     ]
     for (filename, anchor), teaser in zip(anchors, teasers):
         file = DOCS / filename

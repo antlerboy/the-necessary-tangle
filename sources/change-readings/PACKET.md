@@ -9,6 +9,13 @@ from the Leadership Centre article library as observed on 1 December. Seventy
 destinations resolved; Action Learning, Learning Organisations, and Transactional
 Analysis returned 502. Destination retrieval is not substantive reading.
 
+The later independent check in `availability.json` reached all 73 article
+destinations and all six primary references. It preserves the initial source-pass
+observations rather than rewriting them. The exact MIT chapter is linked through
+its working publisher HTTP address because its HTTPS endpoint failed certificate
+hostname validation. No TLS verification was bypassed. Availability does not
+change the recorded extent of substantive reading or confer reuse rights.
+
 `evidence-packet.json` contains six original reading accounts, each with the core
 article, a separate primary reference, date or explicit date gap, locators,
 inspection scope, rights, practical questions, and limits. The Grint thinkpiece

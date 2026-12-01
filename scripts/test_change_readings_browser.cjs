@@ -67,7 +67,7 @@ async function main() {
     await page.locator('#library-query').fill('Taxonomy of Needs');
     await page.getByRole('heading', { name: 'Taxonomy of Needs', exact: true }).waitFor();
     assert.ok((await page.locator('#result-count').textContent()).startsWith('1 of '));
-    for (const url of ['/?motion=off', '/journeys/']) {
+    for (const url of ['/?motion=off', '/journeys/', '/updates/', '/versions/']) {
       await page.goto(base + url, { waitUntil: 'networkidle' });
       assert.ok(await page.locator('a[href="' + ROUTE + '"]').count() > 0, 'Missing guide discovery at ' + url);
     }

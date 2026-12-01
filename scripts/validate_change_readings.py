@@ -3,6 +3,8 @@
 import hashlib
 import json
 import re
+import subprocess
+import sys
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -40,7 +42,7 @@ def main():
     assert sum(x['fetch_status'] != 'fetched' for x in inventory['items']) == 3
     assert manifest['graph_changes'] == 0 and manifest['guide_edition'] == '1.0'
     assert manifest['full_primary_readings'] == 2 and manifest['partial_primary_readings'] == 4
-    for source, output in [('evidence-packet.json', 'evidence.json'), ('article-inventory.json', 'inventory.json')]:
+    for source, output in [('evidence-packet.json', 'evidence.json'), ('article-inventory.json', 'inventory.json'), ('availability.json', 'availability.json')]:
         assert (SOURCE / source).read_bytes() == (DOCS / 'library/art-of-change-making' / output).read_bytes()
     urls = [row['url'].rstrip('/') for row in catalogue['records']]
     for row in inventory['items']:
@@ -50,7 +52,7 @@ def main():
     for row in packet['records']:
         assert row['core']['url'] != row['primary']['url']
         for source in [row['core'], row['primary']]:
-            assert source['url'].startswith('https://') and source['locator'] and source['access']
+            assert source['url'].startswith(('https://', 'http://')) and source['locator'] and source['access']
         assert row['primary']['rights'] and row['limit'] and row['task']
     checked = 0
     for route in ROUTES:
@@ -90,7 +92,17 @@ def main():
     assert 'href="#needs"' in portable
     for route in ['entries/', 'journeys/', '42/', 'saidtosomeone/', 'systems-thinking/practice/']:
         assert (DOCS / route / 'index.html').is_file(), route
-    result = {'status': 'passed', 'guide_readings': 6, 'source_disclosures': 12, 'inventory_records': 73, 'failed_source_destinations_recorded': 3, 'internal_links_checked': checked, 'source_packet_sha256': hashlib.sha256((SOURCE / 'evidence-packet.json').read_bytes()).hexdigest()}
+    generated = [DOCS / route.strip('/') / name for route, names in [
+        (ROUTES[0], ['index.html', 'portable-guide.html']),
+        (ROUTES[1], ['index.html', 'evidence.json', 'inventory.json', 'availability.json', 'manifest.json'])
+    ] for name in names]
+    generated += [DOCS / name for name in ['index.html', 'library/index.html', 'library/catalogue.json', 'journeys/index.html', 'updates/index.html', 'versions/index.html', 'sitemap.xml']]
+    generated += [ROOT / name for name in ['documentation/NEXT_WORK.md', 'documentation/TANGLE_STATE.md', 'data/public-data.json']]
+    before = {str(file): hashlib.sha256(file.read_bytes()).hexdigest() for file in generated}
+    subprocess.run([sys.executable, str(ROOT / 'scripts/build_change_readings.py')], check=True)
+    after = {str(file): hashlib.sha256(file.read_bytes()).hexdigest() for file in generated}
+    assert before == after, 'Second generation changed files: ' + repr([name for name in before if before[name] != after[name]])
+    result = {'status': 'passed', 'guide_readings': 6, 'source_disclosures': 12, 'inventory_records': 73, 'initial_failed_source_destinations_recorded': 3, 'internal_links_checked': checked, 'idempotence': 'all generated files and canonical data unchanged on repeat', 'source_packet_sha256': hashlib.sha256((SOURCE / 'evidence-packet.json').read_bytes()).hexdigest()}
     out = ROOT / 'validation/change-readings'; out.mkdir(parents=True, exist_ok=True)
     (out / 'structure.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8')
     print(json.dumps(result))
