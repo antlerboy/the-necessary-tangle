@@ -178,6 +178,7 @@ def main():
         file = ROOT / filename
         note = '\n## Change-making reading guide 1.0\n\nThe 1 December 2026 commission authorises a six-reading comparison and 73-destination source register. The guide is `/reading/whose-change-whose-evidence/`; the register is `/library/art-of-change-making/`. Six core pages are read. Two separate primary sources were fully readable and four were inspected with stated access limits. The remaining 67 pages remain a review queue; inventory is not substantive review. No canonical node, profile, edge, claim, evidence, or journey is added or accepted. Atlas graph and reader release remain 0.45. Source-owner-reviewed artefacts, adventure, old routes, and contribution privacy are preserved.\n\nThe packet is `sources/change-readings/`. Local source/build/browser results and publication identity are separate evidence; consult the current validation logs, Publish workflow, and deployment manifest before claiming publication. Complete independent primary reading and the remaining 67 page accounts in later bounded packets; no private corpus import is authorised.\n'
         file.write_text(marked(file.read_text(encoding='utf-8'), note, heading), encoding='utf-8')
+    (ROOT / 'documentation/feedback-ledger.md').write_bytes((SOURCE / 'feedback-ledger.md').read_bytes())
     print('Change-making reader: 6 developed readings, 73 inventory records; canonical graph unchanged.')
 
 

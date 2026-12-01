@@ -97,7 +97,7 @@ def main():
         (ROUTES[1], ['index.html', 'evidence.json', 'inventory.json', 'availability.json', 'manifest.json'])
     ] for name in names]
     generated += [DOCS / name for name in ['index.html', 'library/index.html', 'library/catalogue.json', 'journeys/index.html', 'updates/index.html', 'versions/index.html', 'sitemap.xml']]
-    generated += [ROOT / name for name in ['documentation/NEXT_WORK.md', 'documentation/TANGLE_STATE.md', 'data/public-data.json']]
+    generated += [ROOT / name for name in ['documentation/NEXT_WORK.md', 'documentation/TANGLE_STATE.md', 'documentation/feedback-ledger.md', 'data/public-data.json']]
     before = {str(file): hashlib.sha256(file.read_bytes()).hexdigest() for file in generated}
     subprocess.run([sys.executable, str(ROOT / 'scripts/build_change_readings.py')], check=True)
     after = {str(file): hashlib.sha256(file.read_bytes()).hexdigest() for file in generated}
