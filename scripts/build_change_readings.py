@@ -27,8 +27,13 @@ def para(text):
 
 def marked(text, body, anchor):
     text = re.sub(r'<!-- ' + MARK + r' -->.*?<!-- /' + MARK + r' -->\s*', '', text, flags=re.S)
+    block = '\n<!-- ' + MARK + ' -->' + body + '<!-- /' + MARK + ' -->\n'
+    if anchor.startswith('#'):
+        match = re.search(r'<h2\b[^>]*\bid="' + re.escape(anchor[1:]) + r'"[^>]*>.*?</h2>', text, flags=re.S)
+        assert match, 'Missing heading identity: ' + anchor
+        return text[:match.end()] + block + text[match.end():]
     assert anchor in text, 'Missing insertion anchor: ' + anchor
-    return text.replace(anchor, anchor + '\n<!-- ' + MARK + ' -->' + body + '<!-- /' + MARK + ' -->\n', 1)
+    return text.replace(anchor, anchor + block, 1)
 
 
 def write(route, title, description, body, release):
@@ -44,7 +49,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--reverse', action='store_true')
     args = parser.parse_args()
-    anchors = [('index.html', '<h2>Claims, methods, and sources</h2>'), ('library/index.html', '</header>'), ('journeys/index.html', '</h1>')]
+    anchors = [('index.html', '#practicalRoutesTitle'), ('library/index.html', '</header>'), ('journeys/index.html', '</h1>')]
     if args.reverse:
         for filename, _ in anchors:
             file = DOCS / filename
