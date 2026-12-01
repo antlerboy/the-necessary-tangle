@@ -62,8 +62,11 @@ async function main() {
     assert.ok((await page.locator('main').textContent()).includes('remaining 67'));
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Register overflows at ' + width);
     await page.goto(base + '/library/?collection=Art%20of%20Change%20Making', { waitUntil: 'networkidle' });
-    await page.waitForFunction(() => document.body.textContent.includes('Taxonomy of Needs'));
-    assert.ok((await page.locator('body').textContent()).includes('Art of Change Making'));
+    await page.waitForFunction(() => document.querySelector('#result-count')?.textContent.startsWith('73 of '));
+    assert.equal(await page.locator('#library-collection').inputValue(), 'Art of Change Making');
+    await page.locator('#library-query').fill('Taxonomy of Needs');
+    await page.getByRole('heading', { name: 'Taxonomy of Needs', exact: true }).waitFor();
+    assert.ok((await page.locator('#result-count').textContent()).startsWith('1 of '));
     for (const url of ['/?motion=off', '/journeys/']) {
       await page.goto(base + url, { waitUntil: 'networkidle' });
       assert.ok(await page.locator('a[href="' + ROUTE + '"]').count() > 0, 'Missing guide discovery at ' + url);
