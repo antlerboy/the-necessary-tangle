@@ -4,7 +4,7 @@
 
 Sixteen existing entries gain developed accounts with located public sources; sixteen connections are added and eleven provisional crosswalks tightened. Three question-led journeys and a finite loop calculation support learning and model choice. Curatorial acceptance remains open.
 
-The source packet is sources/modelling-depth-46/. Canonical IDs, prior intake, historical editions, source-owner approvals, and adventure mechanics are preserved. The change-making guide remains edition 1.0 with its unfinished 67-account queue. Publication and live verification are separate evidence.
+The source packet is sources/modelling-depth-46/. Canonical IDs, prior intake, historical editions, source-owner approvals, and adventure mechanics are preserved. The change-making guide remains edition 1.0; its initial queue had 67 accounts, and the current reading register records later progress. Publication and live verification are separate evidence.
 <!-- /modelling_depth_46 -->
 <!-- change-readings-stage2-20261202 -->
 ## Who can change what? Reading supplement 1.0

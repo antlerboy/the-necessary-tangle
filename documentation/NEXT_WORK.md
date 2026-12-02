@@ -4,7 +4,7 @@
 
 Sixteen existing entries gain developed accounts with located public sources; sixteen connections are added and eleven provisional crosswalks tightened. Three question-led journeys and a finite loop calculation support learning and model choice. Curatorial acceptance remains open.
 
-The bounded sixteen-profile implementation is complete when its validation gates pass. Publication identity and live readback are recorded separately, not inferred from generated files. All broader corpus research, 851 remaining profile gaps, the 67 change-making accounts, fuller primary readings, and independent teaching review remain open. No further profile expansion is authorised by this finite packet.
+The bounded sixteen-profile implementation is complete when its validation gates pass. Publication identity and live readback are recorded separately, not inferred from generated files. All broader corpus research, 851 remaining profile gaps, the remaining change-making accounts, fuller primary readings, and independent teaching review remain open. No further profile expansion is authorised by this finite packet.
 
 <!-- /modelling_depth_46 -->
 <!-- change-readings-stage2-20261202 -->
