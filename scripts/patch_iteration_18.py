@@ -23,7 +23,8 @@ def replace_once(text: str, old: str, new: str, label: str) -> str:
     return text.replace(old, new, 1)
 
 
-def page_shell(title: str, eyebrow: str, body: str) -> str:
+def page_shell(title: str, eyebrow: str, body: str, route: str) -> str:
+    assert route in ('/coverage/named/', '/coverage/unfix-32/'), 'Unknown coverage route'
     return f"""<!doctype html>
 <html lang="en-GB">
 <head>
@@ -32,7 +33,7 @@ def page_shell(title: str, eyebrow: str, body: str) -> str:
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#9f161b">
   <meta name="description" content="{title} — The Necessary Tangle">
-  <link rel="canonical" href="https://transduction.systems/coverage/">
+  <link rel="canonical" href="https://transduction.systems{route}">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/styles.css?v={VERSION}">
   <link rel="stylesheet" href="/assets/site-enhancements.css?v={VERSION}">
@@ -75,7 +76,7 @@ def build_coverage_pages(data: dict) -> None:
     """
     path = DOCS / "coverage" / "named"
     path.mkdir(parents=True, exist_ok=True)
-    (path / "index.html").write_text(page_shell("Named practitioner and institution coverage", "Coverage made inspectable", named_body), encoding="utf-8")
+    (path / "index.html").write_text(page_shell("Named practitioner and institution coverage", "Coverage made inspectable", named_body, '/coverage/named/'), encoding="utf-8")
 
     unfix = data.get("unfix_32_coverage", {})
     unfix_rows = "".join(
@@ -92,7 +93,7 @@ def build_coverage_pages(data: dict) -> None:
     """
     path = DOCS / "coverage" / "unfix-32"
     path.mkdir(parents=True, exist_ok=True)
-    (path / "index.html").write_text(page_shell("unFIX 32-concept coverage", "Comparator, not canon", unfix_body), encoding="utf-8")
+    (path / "index.html").write_text(page_shell("unFIX 32-concept coverage", "Comparator, not canon", unfix_body, '/coverage/unfix-32/'), encoding="utf-8")
 
 
 def patch_index() -> None:
