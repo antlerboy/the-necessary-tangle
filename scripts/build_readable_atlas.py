@@ -138,6 +138,16 @@ def page(title, description, path, body, release, edition_label='Graph research 
 <a class="update-thread-dot" href="https://github.com/antlerboy/the-necessary-tangle/issues/2" target="_blank" rel="noopener" aria-label="Open updates"></a></body></html>'''
 
 
+def change_guide_teaser(filename):
+    """Retain the existing companion link when rebuilding its host page."""
+    file = DOCS / filename
+    if not file.exists():
+        return ''
+    match = re.search(r'\n<!-- change-readings-20261201 -->.*?<!-- /change-readings-20261201 -->\n',
+                      file.read_text(encoding='utf-8'), flags=re.S)
+    return match.group(0) if match else ''
+
+
 def main():
     manifest_path = DOCS / 'entries/manifest.json'
     previous_routes = json.loads(manifest_path.read_text(encoding='utf-8')).get('routes', []) if manifest_path.exists() else []
@@ -253,7 +263,7 @@ def main():
     write('entries/index.html', page('Atlas entries with sources', 'Systems, cybernetics, and complexity entries, with sources and review status.', '/entries/', entry_list, release))
     write('entries/developed-records.json', json.dumps({'schema_version': '1.0', 'release': release, 'record_count': len(records), 'records': records}, ensure_ascii=False, indent=2) + '\n')
     journey_list = '<p>Each reading list takes up a question and gives a reason for reading its entries together.</p><ul>' + ''.join('<li><h2><a href="' + route('journeys', j['id']) + '">' + esc(j['title']) + '</a></h2>' + paragraph(j.get('summary')) + '</li>' for j in journeys) + '</ul>'
-    write('journeys/index.html', page('Choose a reading journey', 'Reading lists on systems thinking, cybernetics, and complexity.', '/journeys/', journey_list, release))
+    write('journeys/index.html', page('Choose a reading journey', 'Reading lists on systems thinking, cybernetics, and complexity.', '/journeys/', change_guide_teaser('journeys/index.html') + journey_list, release))
     stewardship = """<p>Benjamin P Taylor curates the atlas and is responsible for its editorial decisions and publication.</p>
 <h2>Correct an entry or connection</h2>
 <p>A question, a missing source, or a specific correction can start a review. Give the URL and the statement you’re questioning. Add your proposed change, the source and passage that support it, and any limits or competing interpretations that affect the claim.</p>
@@ -272,8 +282,11 @@ def main():
 
     home_path = DOCS / 'index.html'
     home = home_path.read_text(encoding='utf-8')
+    companion_home = change_guide_teaser('index.html')
     home = re.sub(r'<!-- ' + MARKER + r' -->.*?<!-- /' + MARKER + r' -->', '', home, flags=re.S)
     cards = f'''<!-- {MARKER} --><section class="resource-pathways" aria-labelledby="practicalRoutesTitle" id="practical-routes"><h2 id="practicalRoutesTitle">Claims, methods, and sources</h2><div class="grid card-grid three"><article class="card"><h3><a href="/systems-thinking/claim-lab/">Check a transformation claim</a></h3><p>Test a claim about improvement, service redesign, or a workshop. Work through a short case and compare your answer with a counterexample.</p></article><article class="card"><h3><a href="/systems-thinking/practice/">Practise a systems method</a></h3><p>Try a fictional case. Compare your reasoning with the worked example, then try again with changed conditions.</p></article><article class="card"><h3><a href="/entries/">Read the entries and sources</a></h3><p>Read about an idea, method, or practitioner. Check its sources and review status, or <a href="/journeys/">follow a reading journey</a>.</p></article></div></section><!-- /{MARKER} -->'''
+    if companion_home:
+        cards = cards.replace('</h2>', '</h2>' + companion_home, 1)
     anchor = '<!-- depth_20261029 -->'
     if anchor not in home:
         raise ValueError('Practical-route insertion point is missing')

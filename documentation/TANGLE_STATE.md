@@ -1,6 +1,21 @@
 # Current Tangle state
+<!-- modelling_depth_46 -->
+## Current research and reader edition 0.46
+
+Sixteen existing entries gain developed accounts with located public sources; sixteen connections are added and eleven provisional crosswalks tightened. Three question-led journeys and a finite loop calculation support learning and model choice. Curatorial acceptance remains open.
+
+The source packet is sources/modelling-depth-46/. Canonical IDs, prior intake, historical editions, source-owner approvals, and adventure mechanics are preserved. The change-making guide remains edition 1.0 with its unfinished 67-account queue. Publication and live verification are separate evidence.
+<!-- /modelling_depth_46 -->
+<!-- change-readings-20261201 -->
+## Change-making reading guide 1.0
+
+The 1 December 2026 commission authorises a six-reading comparison and 73-destination source register. The guide is `/reading/whose-change-whose-evidence/`; the register is `/library/art-of-change-making/`. Six core pages are read. Two separate primary sources were fully readable and four were inspected with stated access limits. The remaining 67 pages remain a review queue; inventory is not substantive review. This companion adds no canonical node, profile, edge, claim, evidence, or journey and confers no editorial acceptance. It was introduced with atlas graph and reader release 0.45; later atlas releases have their own records. Source-owner-reviewed artefacts, adventure, old routes, and contribution privacy are preserved.
+
+The packet is `sources/change-readings/`. Local source/build/browser results and publication identity are separate evidence; consult the current validation logs, Publish workflow, and deployment manifest before claiming publication. Complete independent primary reading and the remaining 67 page accounts in later bounded packets; no private corpus import is authorised.
+<!-- /change-readings-20261201 -->
+
 <!-- biographies_107_45 -->
-## Current research and reader edition 0.45
+## Previous research and reader edition 0.45
 
 Release 0.45 develops or resolves all 107 original first-pass person records into 107 distinct biographical identities, with 247 new scoped connections. A predecessor-and-dependent reader separates recorded necessary dependencies from other relationships. Sources, limits, and review status remain inspectable; named editorial acceptance is pending.
 
@@ -108,5 +123,5 @@ Edition 1.1, 29 October 2026. /saidtosomeone/ has 54 entries with exact and repo
 <!-- readable-atlas-state -->
 ## Readable atlas editions, introduced 5 November 2026
 
-The maintained public projection generates 423 developed entry pages and 30 complete reading journeys, each with a stable URL. Entries preserve recorded status, sources, passage locators, claims, and typed connections. Sourced JSON downloads omit evidence excerpts and retain attribution and licence boundaries. Practical home routes, readable indexes, interactive edition links, a stewardship page, and sitemap entries are generated from the same maintained data. These reader projections use graph release 0.45; the reader generator introduces no new claims. No independent teaching review or reviewer appointment is implied. The original implementation is recorded in documentation/estate-implementation-20261105.md; later content releases have their own evidence and publication records.
+The maintained public projection generates 439 developed entry pages and 33 complete reading journeys, each with a stable URL. Entries preserve recorded status, sources, passage locators, claims, and typed connections. Sourced JSON downloads omit evidence excerpts and retain attribution and licence boundaries. Practical home routes, readable indexes, interactive edition links, a stewardship page, and sitemap entries are generated from the same maintained data. These reader projections use graph release 0.46; the reader generator introduces no new claims. No independent teaching review or reviewer appointment is implied. The original implementation is recorded in documentation/estate-implementation-20261105.md; later content releases have their own evidence and publication records.
 <!-- /readable-atlas-state -->

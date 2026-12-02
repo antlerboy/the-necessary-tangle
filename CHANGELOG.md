@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.46 – 2 December 2026
+
+Sixteen existing entries gain developed accounts with located public sources; sixteen connections are added and eleven provisional crosswalks tightened. Three question-led journeys and a finite loop calculation support learning and model choice. Curatorial acceptance remains open.
+
 ## 0.45 – 28 November 2026
 
 Release 0.45 develops or resolves all 107 original first-pass person records into 107 distinct biographical identities, with 247 new scoped connections. A predecessor-and-dependent reader separates recorded necessary dependencies from other relationships. Sources, limits, and review status remain inspectable; named editorial acceptance is pending.
