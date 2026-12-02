@@ -2386,6 +2386,52 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29688,
+      "post_url": "https://stream.syscoi.com/2026/12/02/recognising-oshry-human-systems-practice-proposal-for-the-scio-competency-framework-taylor-2026/",
+      "title": "Recognising Oshry human systems practice (proposal for the SCiO Competency Framework) – Taylor (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-02T22:48:17Z",
+      "modified_local": "2026-12-02T17:48:17",
+      "content_sha256": "35bb4c7723c8cc0ba2aaa012b96b345e963a03fa81a06e5dae44ff6b05765ccc",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
+      "original_urls": [
+        "https://syscoi.wordpress.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
+        "https://stream.syscoi.com/2025/05/21/what-lies-beneath-oshry-2025/",
+        "https://transduction.systems/entries/person_barry_oshry/"
+      ],
+      "canonical_aliases": [
+        "https://syscoi.wordpress.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf"
+      ],
+      "source_authors": [
+        "Benjamin P Taylor"
+      ],
+      "description": "Benjamin P Taylor proposes that SCiO recognise Barry Oshry’s Organic Systems Framework under Systems Knowledge & Skills. He follows the movement of responsibility between people in Top, Bottom, Middle, and Customer positions and examines the collective effects of individuating, integrating, differentiating, and homogenising. A worked example follows a programme manager caught between two sponsors. The paper sets out what a practitioner could change and what a portfolio assessor could examine to judge the result. Version 0.02, 15 October 2026, records the author’s proposal to SCiO.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
+          "locator": "Taylor, v0.02, pp. 2–3 (relationships and whole-system processes), pp. 4–5 (case for inclusion), and pp. 6–8 (assessment and proposed decision)",
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-02T17:48:17",
+          "content_sha256": "35bb4c7723c8cc0ba2aaa012b96b345e963a03fa81a06e5dae44ff6b05765ccc",
+          "observed_at": "2026-12-02T22:49:22Z",
+          "post_url": "https://stream.syscoi.com/2026/12/02/recognising-oshry-human-systems-practice-proposal-for-the-scio-competency-framework-taylor-2026/",
+          "original_urls": [
+            "https://syscoi.wordpress.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
+            "https://stream.syscoi.com/2025/05/21/what-lies-beneath-oshry-2025/",
+            "https://transduction.systems/entries/person_barry_oshry/"
+          ]
+        }
+      ]
     }
   ]
 }
