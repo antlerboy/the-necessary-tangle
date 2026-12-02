@@ -89,6 +89,8 @@ def main():
     portable = (DOCS / 'reading/whose-change-whose-evidence/portable-guide.html').read_text(encoding='utf-8')
     assert '<style>' in portable and not re.search(r'href="/', portable)
     assert not re.search(r'<script\b', portable)
+    assert '<meta name="tangle-export" content="offline">' in portable
+    assert '<link rel="icon"' not in portable
     assert 'href="#needs"' in portable
     for route in ['entries/', 'journeys/', '42/', 'saidtosomeone/', 'systems-thinking/practice/']:
         assert (DOCS / route / 'index.html').is_file(), route

@@ -127,6 +127,8 @@ def main():
     portable = (guide_folder / 'index.html').read_text(encoding='utf-8')
     css = (DOCS / 'assets/readable-atlas.css').read_text(encoding='utf-8')
     portable = portable.replace('<link rel="stylesheet" href="/assets/readable-atlas.css">', '<style>' + css + '</style>')
+    portable = portable.replace('<link rel="icon" href="/favicon.svg">', '')
+    portable = portable.replace('</head>', '<meta name="tangle-export" content="offline"></head>', 1)
     portable = re.sub(r'href="(/[^"\s]*)"', lambda match: 'href="https://transduction.systems' + match[1] + '"', portable)
     (guide_folder / 'portable-guide.html').write_text(portable, encoding='utf-8')
 

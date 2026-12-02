@@ -46,3 +46,14 @@ companion anthology, adventure mechanic, logo controller, or separate project
 is changed. Revert the companion commit and redeploy the previous verified
 revision to roll back. Validation and publication results are recorded separately
 from this implementation account.
+
+## Portable publication boundary, 2 December 2026
+
+Independent live readback found that the existing publication transform added
+the visit beacon to the new HTML download. The export now carries an explicit
+offline marker, omits its external icon, and is excluded from that transform.
+The regression test runs the real transform on the actual online page, the
+actual export, and a previously injected export, then checks repeat stability.
+The live browser gate checks the served download contains no scripts. Online
+pages keep the existing analytics behaviour; the analytics service and client
+collector are unchanged.

@@ -50,6 +50,12 @@ and historical browser tests remain in the workflows.
 No test result or publication is asserted by this source packet. Results belong
 to validation logs, the PR/Publish workflow, and independent live readback.
 
+The portable HTML is explicitly marked as an offline export. Publication must
+leave it free of scripts and automatic resource requests. The real analytics
+postprocessor is covered by `test_portable_guide_publication.py`, and the live
+browser check inspects the served download rather than only the pre-publication
+file. Normal online-page analytics are retained.
+
 ## Rollback
 
 Revert the companion commit and redeploy the previous verified main revision.

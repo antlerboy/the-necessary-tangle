@@ -251,6 +251,7 @@ validate: build-base
 	python3 scripts/validate_public.py
 	$(MAKE) apply-change-readings
 	python3 scripts/validate_change_readings.py
+	python3 scripts/test_portable_guide_publication.py
 
 apply-missing-entry-reports:
 	python3 scripts/apply_missing_entry_reports_27.py
