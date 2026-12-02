@@ -1,0 +1,36 @@
+<section id="experiment">
+  <h2>Two positive links. What happens next?</h2>
+  <p>Ashby's section 5/10 gives the discrete example x(next)=y/2 and y(next)=x/2. Each variable has a positive immediate effect on the other, yet both shrink towards zero. Before changing the controls, predict what happens if one link becomes stronger.</p>
+  <p>This original teaching extension uses x(next)=a×y and y(next)=b×x, with both next values calculated from the previous state. Two substitutions give x(after two steps)=a×b×x and the same relation for y. The product, not the signs alone, determines the two-step change in this map.</p>
+  <div id="loop-experiment">
+    <div class="loop-controls">
+      <label for="link-a">a: effect of y on the next x <output id="a-value" for="link-a">0.5</output></label>
+      <input id="link-a" type="range" min="0" max="1.8" step="0.1" value="0.5">
+      <label for="link-b">b: effect of x on the next y <output id="b-value" for="link-b">0.5</output></label>
+      <input id="link-b" type="range" min="0" max="1.8" step="0.1" value="0.5">
+      <div class="example-buttons" aria-label="Set a worked example">
+        <button type="button" data-a="0.5" data-b="0.5">Both 0.5</button>
+        <button type="button" data-a="1" data-b="1">Both 1</button>
+        <button type="button" data-a="1.2" data-b="1.2">Both 1.2</button>
+      </div>
+    </div>
+    <p id="loop-result" role="status" aria-live="polite">At a=b=0.5, each variable is one quarter of its value after two steps.</p>
+    <figure class="loop-plot">
+      <svg viewBox="0 0 520 240" role="img" aria-labelledby="plot-title plot-description">
+        <title id="plot-title">Two variables through twelve discrete steps</title>
+        <desc id="plot-description">Starting at x=8 and y=3, both variables shrink in the initial example. The table supplies numerical values.</desc>
+        <path d="M48 16V200H488" fill="none" stroke="#70665d"></path>
+        <text x="42" y="20" text-anchor="end" id="plot-high">8</text>
+        <text x="42" y="204" text-anchor="end">0</text>
+        <text x="48" y="224">0</text><text x="488" y="224" text-anchor="end">12 steps</text>
+        <polyline id="x-line" points="48,16 85,165.5 121,154 158,191.4 195,188.5 231,197.8 268,197.1 305,199.5 341,199.3 378,199.9 415,199.8 451,200 488,200" fill="none" stroke="#862719" stroke-width="3"></polyline>
+        <polyline id="y-line" points="48,131 85,108 121,182.8 158,177 195,195.7 231,194.3 268,198.9 305,198.6 341,199.7 378,199.6 415,199.9 451,199.9 488,200" fill="none" stroke="#35536c" stroke-width="3" stroke-dasharray="7 4"></polyline>
+      </svg>
+      <figcaption><span class="x-key">x, solid line</span> · <span class="y-key">y, dashed line</span>. The vertical scale changes with the selected example; compare values in the table.</figcaption>
+    </figure>
+    <details class="value-detail"><summary>Read the values</summary><table class="loop-table"><caption>Dimensionless values at each discrete step, initially a=b=0.5</caption><thead><tr><th scope="col">Step</th><th scope="col">x</th><th scope="col">y</th></tr></thead><tbody id="loop-values"><tr><th scope="row">0</th><td>8</td><td>3</td></tr><tr><th scope="row">1</th><td>1.5</td><td>4</td></tr><tr><th scope="row">2</th><td>2</td><td>0.75</td></tr><tr><th scope="row">12</th><td>0.001953125</td><td>0.000732421875</td></tr></tbody></table></details>
+    <noscript><p>The initial example and two-step derivation above work without JavaScript. JavaScript enables the controls and the complete twelve-step table.</p></noscript>
+  </div>
+  <p>These are nonnegative, dimensionless link strengths in a discrete linear map. A step is not a week, and the example is not fitted to a service. Growing differences in an unbounded linear map do not demonstrate bounded chaos. Other rules, delays, inputs, or time conventions need their own analysis.</p>
+  <p><a href="/entries/concept_dynamics_of_loops/">Read the loop account and located source</a> · <a href="/journeys/journey46_loop_trajectory/">Follow the whole learning route</a>.</p>
+</section>

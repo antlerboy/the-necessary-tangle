@@ -28,7 +28,11 @@ def fetch(route, as_json=False):
 def main():
     data = fetch('/assets/public-data.json', True)
     edition = fetch('/reader-edition.json', True)
-    assert data['meta']['release'] == edition['graph_release'] == edition['reader_release'] == '0.45'
+    release = data['meta']['release']
+    assert release == edition['graph_release'] == edition['reader_release']
+    assert re.fullmatch(r'0\.\d+', release) and int(release.split('.')[1]) >= 45
+    if os.environ.get('TANGLE_EXPECTED_RELEASE'):
+        assert release == os.environ['TANGLE_EXPECTED_RELEASE'], 'Unexpected live reader edition'
     if os.environ.get('DEPLOY_COMMIT'):
         deployment = fetch('/deployment.json', True)
         assert deployment['commit'] == os.environ['DEPLOY_COMMIT'], 'Live deployment differs from this revision'
@@ -57,7 +61,7 @@ def main():
         route = '/entries/' + ident + '/'
         html = fetch(route)
         record = fetch(route + 'record.json', True)
-        assert record['release'] == '0.45' and record['entry']['id'] == ident
+        assert record['release'] == release and record['entry']['id'] == ident
         assert record['profile']['review_status'] == 'research_pass_needs_editor'
         assert record['sources'] and record['evidence_locators']
         assert any(e.get('connection_pass') == 'biographies_107_45' for e in record['connections']), ident
@@ -78,16 +82,16 @@ def main():
     home = fetch('/')
     assert 'dependency-reader-45-model' in home and 'Predecessors and dependents' in home
     reader = fetch('/dependencies/?entry=concept_boundary')
-    assert 'dependency-model.js?v=0.45' in reader and 'dependency-reader.js?v=0.45' in reader
+    assert 'dependency-model.js?v=' + release in reader and 'dependency-reader.js?v=' + release in reader
     public_ids = {n['id'] for n in data['nodes'] if n.get('public_visibility') == 'public' and canonical(n['id']) == n['id']}
     assert data['meta']['surprise_me_eligible_count'] == len(public_ids)
-    report = dict(passed=True, base=BASE, release='0.45', checked_at_utc=datetime.now(timezone.utc).isoformat(),
+    report = dict(passed=True, base=BASE, release=release, cohort_release='0.45', checked_at_utc=datetime.now(timezone.utc).isoformat(),
                   original_records=107, canonical_accounts=len(results), alias_routes=alias_results,
                   counts=marker['counts'], public_canonical_entries=len(public_ids), results=results)
     destination = ROOT / 'validation/biographies-45/live.json'
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print('Live 0.45 verified: all 107 biographies, five identity redirects, sources, review labels, and the dependency-reader route.')
+    print('Live biography cohort 0.45 verified in edition ' + release + ': all 107 biographies, five identity redirects, sources, review labels, and the dependency-reader route.')
 
 
 if __name__ == '__main__':

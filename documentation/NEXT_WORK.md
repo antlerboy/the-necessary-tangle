@@ -1,7 +1,23 @@
 # Next work
+<!-- modelling_depth_46 -->
+## Current packet: models, assumptions, and decisions 0.46
+
+Sixteen existing entries gain developed accounts with located public sources; sixteen connections are added and eleven provisional crosswalks tightened. Three question-led journeys and a finite loop calculation support learning and model choice. Curatorial acceptance remains open.
+
+The bounded sixteen-profile implementation is complete when its validation gates pass. Publication identity and live readback are recorded separately, not inferred from generated files. All broader corpus research, 851 remaining profile gaps, the 67 change-making accounts, fuller primary readings, and independent teaching review remain open. No further profile expansion is authorised by this finite packet.
+
+<!-- /modelling_depth_46 -->
+<!-- change-readings-20261201 -->
+## Change-making reading guide 1.0
+
+The 1 December 2026 commission authorises a six-reading comparison and 73-destination source register. The guide is `/reading/whose-change-whose-evidence/`; the register is `/library/art-of-change-making/`. Six core pages are read. Two separate primary sources were fully readable and four were inspected with stated access limits. The remaining 67 pages remain a review queue; inventory is not substantive review. This companion adds no canonical node, profile, edge, claim, evidence, or journey and confers no editorial acceptance. It was introduced with atlas graph and reader release 0.45; later atlas releases have their own records. Source-owner-reviewed artefacts, adventure, old routes, and contribution privacy are preserved.
+
+The packet is `sources/change-readings/`. Local source/build/browser results and publication identity are separate evidence; consult the current validation logs, Publish workflow, and deployment manifest before claiming publication. Complete independent primary reading and the remaining 67 page accounts in later bounded packets; no private corpus import is authorised.
+<!-- /change-readings-20261201 -->
+
 
 <!-- biographies_107_45 -->
-## Current authorised packet: 107 biographies and the dependency reader
+## Previous packet: 107 biographies and the dependency reader
 
 Release 0.45 develops or resolves all 107 original first-pass person records into 107 distinct biographical identities, with 247 new scoped connections. A predecessor-and-dependent reader separates recorded necessary dependencies from other relationships. Sources, limits, and review status remain inspectable; named editorial acceptance is pending.
 

@@ -1,6 +1,9 @@
 # The Necessary Tangle
+<!-- modelling_depth_46 -->
+Current research and reader release **0.46, 2 December 2026**. [Can this model answer that question?](https://transduction.systems/reading/models-and-decisions/). Sixteen existing entries gain developed accounts with located public sources; sixteen connections are added and eleven provisional crosswalks tightened. Three question-led journeys and a finite loop calculation support learning and model choice. Curatorial acceptance remains open.
+<!-- /modelling_depth_46 -->
 <!-- biographies_107_45 -->
-Current research and reader release **0.45, 28 November 2026**. [People, predecessors, and what follows](https://transduction.systems/updates/2026-11-28-biographies-and-dependencies/). All 107 original biography records are developed or identity-resolved. Editorial review remains open.
+Previous research and reader release **0.45, 28 November 2026**. [People, predecessors, and what follows](https://transduction.systems/updates/2026-11-28-biographies-and-dependencies/). All 107 original biography records are developed or identity-resolved. Editorial review remains open.
 <!-- /biographies_107_45 -->
 <!-- first_pass_depth_44 -->
 Previous research and reader release **0.44, 27 November 2026**. [84 papers, beyond the catalogue](https://transduction.systems/updates/2026-11-27-first-pass-depth/). Source-led accounts; editorial review pending.
