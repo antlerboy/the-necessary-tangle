@@ -1,0 +1,563 @@
+{
+  "observed_utc": "2026-12-01T23:23:02.369981+00:00",
+  "scope": "Availability only. A successful request is not source reading, correctness, permission, or a reuse licence.",
+  "counts": {
+    "checked": 79,
+    "successful": 79
+  },
+  "results": [
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/3-levels-of-organisational-culture/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/3-levels-of-organisational-culture/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/5-capacities-of-high-performance-teams/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/5-capacities-of-high-performance-teams/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/action-learning/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/action-learning/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/adaptive-leadership/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/adaptive-leadership/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/adoption-curves/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/adoption-curves/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/appreciation-process/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/appreciation-process/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/basic-assumption-groups-pschodynamic-approaches/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/basic-assumption-groups-pschodynamic-approaches/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/building-capital/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/building-capital/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/change-and-culture-complexity/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/change-and-culture-complexity/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/change-curve/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/change-curve/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/co-production-the-egg-model/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/co-production-the-egg-model/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/coaching-conversations/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/coaching-conversations/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/communication-circles/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/communication-circles/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/communities-of-practice/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/communities-of-practice/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/community/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/community/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/complexity/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/complexity/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/critical-tame-and-wicked-problems/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/critical-tame-and-wicked-problems/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/cross-functional-teams-and-x-teams/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/cross-functional-teams-and-x-teams/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/cultural-dynamics-values-space/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/cultural-dynamics-values-space/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/cultural-theory-and-clumsy-solutions/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/cultural-theory-and-clumsy-solutions/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/cultural-web/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/cultural-web/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/dialogue/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/dialogue/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/ecology-of-mind/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/ecology-of-mind/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/employee-engagement/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/employee-engagement/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/ethnography/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/ethnography/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/evolutionary-biology/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/evolutionary-biology/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/four-orders-and-constellations/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/four-orders-and-constellations/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/framingreframing/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/framingreframing/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/future-search/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/future-search/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/gestalt-theory-of-change/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/gestalt-theory-of-change/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/johari-window/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/johari-window/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/learning-cycles-and-learning-styles/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/learning-cycles-and-learning-styles/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/learning-history/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/learning-history/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/learning-organisations/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/learning-organisations/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/lectures/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/lectures/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/lewins-force-field-analysis/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/lewins-force-field-analysis/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/lewins-model-of-change/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/lewins-model-of-change/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/living-systems/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/living-systems/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/maslows-hierarchy-of-needs/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/maslows-hierarchy-of-needs/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/mbti-myers-briggs-type-indicator/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/mbti-myers-briggs-type-indicator/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/mindfulness/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/mindfulness/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/multiple-cause-diagrams/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/multiple-cause-diagrams/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/neuro-science-system-1-and-system-2/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/neuro-science-system-1-and-system-2/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/nominal-group-technique/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/nominal-group-technique/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/nudge-theory/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/nudge-theory/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/open-space/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/open-space/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/open-strategy-prub/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/open-strategy-prub/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/owl-fox-donkey-sheep/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/owl-fox-donkey-sheep/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/positive-psychology/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/positive-psychology/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/power-mapping/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/power-mapping/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/presentations-and-lectures/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/presentations-and-lectures/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/process-consultation/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/process-consultation/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/public-narrative/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/public-narrative/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/public-value/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/public-value/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/push-and-pull-influencing-style/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/push-and-pull-influencing-style/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/reflective-practice/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/reflective-practice/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/results-based-accountability/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/results-based-accountability/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/social-movements/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/social-movements/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/society-4-0-from-ego-system-to-eco-system/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/society-4-0-from-ego-system-to-eco-system/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/stakeholder-analysis/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/stakeholder-analysis/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/taxonomy-of-needs/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/taxonomy-of-needs/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/the-divided-brain/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/the-divided-brain/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/the-landscapes-framework/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/the-landscapes-framework/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/the-star-model/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/the-star-model/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/the-strength-of-weak-ties/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/the-strength-of-weak-ties/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/the-tipping-point/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/the-tipping-point/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/theories-of-action/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/theories-of-action/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/transactional-analysis/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/transactional-analysis/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/transformational-coaching-the-clear-model/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/transformational-coaching-the-clear-model/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/understanding-networks/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/understanding-networks/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/understanding-people-and-performance/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/understanding-people-and-performance/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/vital-conversations-the-fab-approach/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/vital-conversations-the-fab-approach/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/world-cafe/",
+      "status": 200,
+      "final_url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/world-cafe/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/5f881de5d3bf7f632f6be1dd/NLC-thinkpiece-Systems-Leadership-GRINT.pdf",
+      "status": 200,
+      "final_url": "https://assets.publishing.service.gov.uk/media/5f881de5d3bf7f632f6be1dd/NLC-thinkpiece-Systems-Leadership-GRINT.pdf",
+      "content_type": "application/pdf",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/118357/",
+      "status": 200,
+      "final_url": "https://eprints.whiterose.ac.uk/id/eprint/118357/",
+      "content_type": "text/html; charset=utf-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://www.hks.harvard.edu/sites/default/files/centers/mrcbg/programs/cri/files/workingpaper_3_moore_khagram.pdf",
+      "status": 200,
+      "final_url": "https://www.hks.harvard.edu/sites/default/files/centers/mrcbg/programs/cri/files/workingpaper_3_moore_khagram.pdf",
+      "content_type": "application/pdf",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://dspace.mit.edu/entities/publication/17cb3493-cf0b-40dd-91f4-0d74b35c776b",
+      "status": 200,
+      "final_url": "https://dspace.mit.edu/entities/publication/17cb3493-cf0b-40dd-91f4-0d74b35c776b",
+      "content_type": "text/html; charset=utf-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "https://bsc.hks.harvard.edu/tools/podcasts/leadership-organizing-and-action/storytelling/",
+      "status": 200,
+      "final_url": "https://bsc.hks.harvard.edu/tools/podcasts/leadership-organizing-and-action/storytelling/",
+      "content_type": "text/html; charset=UTF-8",
+      "sampled_bytes": 1024
+    },
+    {
+      "url": "http://ccs.mit.edu/lh/intro.html",
+      "status": 200,
+      "final_url": "http://ccs.mit.edu/lh/intro.html",
+      "content_type": "text/html",
+      "sampled_bytes": 1024
+    }
+  ]
+}

@@ -60,6 +60,10 @@ jobs:
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
         run: node scripts/test_dependency_model.cjs && python3 scripts/validate_dependency_reader.py && node scripts/test_dependency_reader_browser.cjs
+      - name: Check the change-making guide and source register
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+        run: node scripts/test_change_readings_browser.cjs
       - name: Preserve practice test results
         if: always()
         uses: actions/upload-artifact@v4
@@ -88,6 +92,7 @@ jobs:
             validation/random-entry-all/
             validation/biographies-45/
             validation/dependency-reader/
+            validation/change-readings/
             validation/home-carry-forward/
             validation/syscoi-intake-browser/
           if-no-files-found: ignore

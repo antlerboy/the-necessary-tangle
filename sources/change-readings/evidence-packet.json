@@ -1,0 +1,226 @@
+{
+  "title": "Choosing how to intervene: six readings from The Art of Change Making",
+  "version": "0.01",
+  "observed_on": "2026-12-01",
+  "status": "Public-safe research candidate. No graph additions, acceptance decisions, or deployment implied.",
+  "canonical_request": "https://github.com/antlerboy/the-necessary-tangle/issues/2#issuecomment-7247569581",
+  "boundaries": [
+    "Six core pages substantively reviewed; 73 article destinations inventoried.",
+    "Original short exposition and links only; no Leadership Centre text, illustrations, screenshots, or full-text corpus imported.",
+    "Separate primary references are provided for every core page; partial access is recorded.",
+    "Match existing atlas IDs before integration. These are candidate reading steps, not six instructions to create nodes.",
+    "The six-step order is an editorial comparison, not documented influence, logical necessity, or an evidence-tested intervention protocol."
+  ],
+  "scenario": "Fictional case: a council proposes replacing two neighbourhood advice offices with a telephone service. Managers expect shorter queues. Some residents say they will lose a place where they can explain complicated problems. There is no observed client, measured outcome, or real consultation behind this example.",
+  "journey": {
+    "slug": "whose-change-whose-evidence",
+    "title": "Whose change, whose evidence?",
+    "question": "What would justify changing a service, and how would we know what happened?",
+    "steps": [
+      "problem-framing",
+      "needs",
+      "public-value",
+      "client",
+      "public-narrative",
+      "learning-history"
+    ]
+  },
+  "records": [
+    {
+      "id": "problem-framing",
+      "title": "Critical, tame, and wicked problems",
+      "author": "Keith Grint",
+      "core": {
+        "title": "Critical, Tame and Wicked Problems",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/critical-tame-and-wicked-problems/",
+        "date": null,
+        "locator": "Critical problems; Tame problems; Wicked problems; Elegant and Clumsy Solutions",
+        "access": "Full visible article text read."
+      },
+      "primary": {
+        "title": "Clumsy solutions for wicked problems: decision-making in uncertainty and the role of systems leadership",
+        "author": "Keith Grint",
+        "date": "2020-10-15 (GOV.UK publication collection date)",
+        "date_evidence": "https://www.gov.uk/government/publications/national-leadership-centre-research-publications – first published 15 October 2020; PDF linked under Grint's title. No separate date printed in visible PDF.",
+        "url": "https://assets.publishing.service.gov.uk/media/5f881de5d3bf7f632f6be1dd/NLC-thinkpiece-Systems-Leadership-GRINT.pdf",
+        "locator": "PDF p. 1, Public service problems and Addressing wicked problems; p. 2, Way forward",
+        "access": "All three PDF pages' extracted text read.",
+        "rights": "Author-attributed primary thinkpiece hosted by GOV.UK. No copied PDF or diagram included; no blanket claim that its third-party content is OGL."
+      },
+      "claim": "Grint distinguishes problems approached through existing expertise, urgent authoritative action, or collective work under uncertainty. His clumsy-solutions account is a pragmatic heuristic, with reversible experiments and continuing reflection rather than a fixed sequence.",
+      "interpretation": "The dispute about replacing an advice office is not settled by labelling it wicked. A telephone outage may need an immediate repair while the future service model still requires contested judgements.",
+      "task": "List one part with a known remedy, one urgent hazard, and one question on which affected groups disagree. Name the evidence that would make you change each classification.",
+      "limit": "Problem categories are used to frame responses; they do not establish that any particular leader has the right to command. The article's numerical estimate of tame problems is not treated as a measured baseline.",
+      "connection": "Editorial comparison with public value: choosing a response style does not settle which outcomes deserve public support.",
+      "atlas_ids": [
+        "approach_family_systems_leadership"
+      ]
+    },
+    {
+      "id": "needs",
+      "title": "A taxonomy of social need",
+      "author": "Jonathan Bradshaw",
+      "core": {
+        "title": "Taxonomy of Needs",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/taxonomy-of-needs/",
+        "date": null,
+        "locator": "Normative needs; Felt needs; Expressed needs; Comparative need",
+        "access": "Full visible article text read; misspellings of title/author are not reproduced as canonical names."
+      },
+      "primary": {
+        "title": "Taxonomy of social need",
+        "author": "Jonathan Bradshaw",
+        "date": "1972",
+        "url": "https://eprints.whiterose.ac.uk/id/eprint/118357/",
+        "locator": "Book chapter pp. 71–82; indexed author collection Jonathan Bradshaw on Social Policy, printed p. 3, Felt Need, Expressed Need, Comparative Need",
+        "access": "Repository metadata and rights read. Primary text at https://www.york.ac.uk/inst/spru/pubs/pdf/JRB.pdf#page=24 inspected through indexed text; direct retrieval returned 403, and chapter PDF exceeded tool size limit. Not a complete primary-text review.",
+        "rights": "Repository declares CC BY-NC-ND 2.5 for the published chapter. Link to it; do not import, relicense, or adapt the chapter/figure as atlas CC BY-SA content."
+      },
+      "claim": "Bradshaw separates expert standards, people's perceptions, demand expressed through action, and comparison with similar service recipients. He cautions that perceptions and available knowledge affect felt need, and that demand can miss need which remains unexpressed.",
+      "interpretation": "A falling advice-office queue could mean less need, a less accessible service, or problems displaced elsewhere. The waiting list alone cannot distinguish these accounts.",
+      "task": "Make four short evidence columns: the standard used, what residents say they need, what they request, and what comparable groups receive. Identify who is absent from the demand figures.",
+      "limit": "These are different constructions and measurements of need. The taxonomy does not supply a neutral total or an allocation rule. The core page's simplified normative-need wording should not be copied as Bradshaw's full position.",
+      "connection": "Editorial comparison with public value: identifying a need is distinct from authorising a proposed response.",
+      "atlas_ids": [
+        "concept_boundary_critique"
+      ]
+    },
+    {
+      "id": "public-value",
+      "title": "Public value and the strategic triangle",
+      "author": "Mark H. Moore and Sanjeev Khagram",
+      "core": {
+        "title": "Public Value",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/public-value/",
+        "date": null,
+        "locator": "The Strategic Triangle",
+        "access": "Full visible article text read."
+      },
+      "primary": {
+        "title": "On Creating Public Value: What Business Might Learn from Government about Strategic Management",
+        "author": "Mark H. Moore and Sanjeev Khagram",
+        "date": "2004-03",
+        "url": "https://www.hks.harvard.edu/sites/default/files/centers/mrcbg/programs/cri/files/workingpaper_3_moore_khagram.pdf",
+        "locator": "Abstract, PDF p. 3; the three questions about value, legitimacy/support, and operational capabilities",
+        "access": "Located primary abstract inspected through indexed HKS text. Direct PDF requests returned 403. The author-hosted 2004 What Is Public Value? PDF resolved, but had no extracted text; it is not used for claims.",
+        "rights": "No open-content licence verified. Original short paraphrase and bibliographic link only."
+      },
+      "claim": "Moore and Khagram's strategic triangle asks what public value is sought, what legitimacy and support authorise and sustain action, and what operational capabilities can deliver it. The working paper then examines the framework's application to corporate strategy.",
+      "interpretation": "A cheaper telephone service might have capacity and a persuasive performance target while lacking support for the losses it imposes. Each corner needs its own evidence.",
+      "task": "Write the proposed benefit, name whose permission and support matter, and identify the capacity needed to deliver it. Record a conflict between these three accounts instead of averaging it away.",
+      "limit": "The framework structures strategic reasoning. Its three corners neither prove that a proposal creates public value nor remove disagreement about value.",
+      "connection": "Editorial comparison with Bradshaw and Schein: unmet need, authorisation, and the identity of the client ask different questions.",
+      "atlas_ids": [
+        "concept_boundary_critique"
+      ]
+    },
+    {
+      "id": "client",
+      "title": "Who is the client in process consultation?",
+      "author": "Edgar H. Schein",
+      "core": {
+        "title": "Process Consultation",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/process-consultation/",
+        "date": null,
+        "locator": "Opening paragraph and ten principles of helping",
+        "access": "Full visible article text read."
+      },
+      "primary": {
+        "title": "The concept of client from a process consultation perspective: a guide for change agents",
+        "author": "Edgar H. Schein",
+        "date": "1997",
+        "url": "https://dspace.mit.edu/entities/publication/17cb3493-cf0b-40dd-91f4-0d74b35c776b",
+        "locator": "WP 3946-97, printed p. 1, opening discussion and Basic Types of Clients",
+        "access": "Repository record and opening primary-text indexed passage read; full PDF returned 429. Based on Schein's 12 August 1996 Academy of Management presentation, not a 2024 work despite search crawl metadata.",
+        "rights": "MIT record identifies the author and publication; no reuse licence verified. No full text or principles list copied."
+      },
+      "claim": "Schein treats the identity of the client as a problem of consultation: the person who first asks for help may not be the only client, and the goals of several clients can conflict. His opening model begins with the contact client.",
+      "interpretation": "The manager commissioning a service redesign, staff delivering advice, and residents affected by it need not share the same problem. Calling all of them stakeholders can hide obligations to each.",
+      "task": "Identify who contacted you, who works with you, and who bears consequences. Ask whose consent and understanding are needed before describing the work as help.",
+      "limit": "This located opening does not verify every category in Schein's full model or the Leadership Centre's ten-principle transcription. Do not reproduce the page's 'Always try to be careful' as a verified Schein quotation.",
+      "connection": "Editorial comparison with public narrative: mobilising people for a purpose still leaves open whom the intervention serves.",
+      "atlas_ids": [
+        "practice_lab_participative_inquiry"
+      ]
+    },
+    {
+      "id": "public-narrative",
+      "title": "Public narrative",
+      "author": "Marshall Ganz",
+      "core": {
+        "title": "Public Narrative",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/public-narrative/",
+        "date": null,
+        "locator": "Public Narrative has three core features; Further Resources",
+        "access": "Full visible article text read."
+      },
+      "primary": {
+        "title": "Storytelling",
+        "author": "Marshall Ganz, interviewed by Salimah Samji",
+        "date": "2024-12-05",
+        "date_evidence": "https://bsc.hks.harvard.edu/tools/podcasts/leadership-organizing-and-action/ – dated EP 3: Storytelling listing.",
+        "url": "https://bsc.hks.harvard.edu/tools/podcasts/leadership-organizing-and-action/storytelling/",
+        "locator": "Transcript: Ganz answers why storytelling matters; later discussion of story of self, story of us, story of now, and audience response",
+        "access": "Full visible transcript read; audio not independently played. Episode date verified against its parent series listing.",
+        "rights": "© 2026 Building State Capability footer; no open-content licence observed. Original paraphrase and links; no transcript or audio copied."
+      },
+      "claim": "Ganz distinguishes narrative's work on motivation and shared values from strategy's work on how to act. He links experiences of self and community with a present challenge and possible action, and describes learning through practice, coaching, and another person's response.",
+      "interpretation": "A service-change story needs real experiences and an invitation people can answer. An invented consensus among residents would conceal the disagreement that the earlier readings made visible.",
+      "task": "State a truthful experience behind your commitment, an experience you can reasonably say is shared, and one action listeners could choose now. Check whether a listener recognises the 'us' you have named.",
+      "limit": "The interview explains Ganz's practice; it is not an independent effectiveness evaluation. This exercise supplies no permission to use someone else's private story.",
+      "connection": "Editorial comparison with learning history: a mobilisation story and a multi-perspective account of what happened have different purposes.",
+      "atlas_ids": [
+        "practice_lab_critical_social_learning"
+      ]
+    },
+    {
+      "id": "learning-history",
+      "title": "Learning history",
+      "author": "MIT learning-history project; Art Kleiner and George Roth",
+      "core": {
+        "title": "Learning History",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/learning-history/",
+        "date": null,
+        "locator": "Opening account of interviews, participant narrative, and commentary",
+        "access": "Full visible article text read."
+      },
+      "primary": {
+        "title": "Chapter One: What is a learning history?",
+        "author": "MIT learning-history project",
+        "date": null,
+        "url": "http://ccs.mit.edu/lh/intro.html",
+        "locator": "The Jointly-Told Tale; The Two-Column Format; A Team of Insiders and Outsiders",
+        "access": "Located primary text inspected through indexed MIT excerpts. The publisher HTTP chapter was independently reachable on 1 December 2026; its HTTPS endpoint failed certificate hostname validation. No complete manual review is claimed. Publication date remains unestablished.",
+        "rights": "No affirmative reuse licence verified. Link and original short paraphrase only; no interviews, participant quotations, or manual copied."
+      },
+      "claim": "The MIT account separates participants' narrated experience from researchers' interpretation and context. It uses a jointly told account and insider–outsider research team so readers can examine differing perspectives and the researchers' choices.",
+      "interpretation": "After the advice-service trial, the queue figures and the official success account should be read alongside what staff and residents experienced. Differences are material to the inquiry, not editing defects to smooth away.",
+      "task": "Outline one episode in two columns: what participants report, and your questions or interpretation. Say why each account was selected, whose account is missing, and how participants could check their representation.",
+      "limit": "The format alone does not establish causation, representativeness, anonymity, or permission to publish interviews. The older Kleiner–Roth paper is dated 1997 by the Leadership Centre's references; that date has not been transferred to this separate chapter.",
+      "connection": "Editorial comparison with public narrative: preserve the difference between persuading people to act and learning from conflicting accounts of action.",
+      "atlas_ids": [
+        "concept_double_loop_learning",
+        "concept_bateson_learning_levels"
+      ]
+    }
+  ],
+  "rejected_or_deferred": [
+    {
+      "item": "Stakeholder Analysis",
+      "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/stakeholder-analysis/",
+      "reason": "Core page attributes its trust/agreement matrix to Peter Block but uses character judgements about people; separate primary attribution not verified in this packet. Do not generalise its prose into assessed facts about stakeholder groups."
+    },
+    {
+      "item": "All remaining article pages",
+      "reason": "Destination inventory only. No claim that all 73 have independent references or developed atlas accounts."
+    },
+    {
+      "item": "Images, diagrams, full book, and verbatim article text",
+      "reason": "No corpus reuse permission verified."
+    },
+    {
+      "item": "Canonical graph edges between journey steps",
+      "reason": "The comparison is editorial; no necessary-predecessor or historical-influence claim is evidenced."
+    }
+  ]
+}
