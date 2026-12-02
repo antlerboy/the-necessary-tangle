@@ -17,7 +17,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: antlerboy/systemsmap
-          ref: fb4954c7dcd80d2ddd6d5b8c62c2fee6d7893253
+          ref: 3a39dce30fe862ded694b797f0498e94dac746eb
           path: _systemsmap
           persist-credentials: false
       - name: Install media inspection dependency
@@ -39,16 +39,29 @@ jobs:
           ffprobe -version
       - name: Build and validate the complete public release
         run: make validate
+      - name: Check the practitioner aid before publication transforms
+        run: node --test scripts/test_method_choice_integration.cjs
       - name: Install pinned browser test runner
+        id: browser-runtime
         run: |
           npm install --prefix /tmp/practice-browser --no-save playwright@1.55.0
           /tmp/practice-browser/node_modules/.bin/playwright install --with-deps chromium
+      - name: Exercise practitioner worksheet import, saved downloads, and print
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+        run: |
+          node -e "if (typeof WebSocket !== 'function') throw new Error('The worksheet browser check needs the existing Node 22+ runtime')"
+          export METHOD_CHOICE_BROWSER="$(node -p "require('playwright').chromium.executablePath()")"
+          node sources/practice-pack/method-choice-20261201/build.mjs
+          node sources/practice-pack/method-choice-20261201/test/browser-v002.cjs
+          node sources/practice-pack/method-choice-20261201/build.mjs --publish-mode
+          node --test scripts/test_method_choice_integration.cjs
       - name: Test learner interactions, mobile layout and offline access
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
         run: node scripts/test_practice_browser.js && node scripts/test_practice_presentation.js && node scripts/test_intake_browser.js && node scripts/test_maps_browser.js && node scripts/test_library_browser.js && node scripts/test_submission_review_browser.js && node scripts/test_claim_lab_browser.js && node scripts/test_weaver_browser.js && node scripts/test_update_30_browser.js && node scripts/test_update_31_browser.js && node scripts/test_update_32_browser.js && node scripts/test_update_33_browser.js && node scripts/test_saidtosomeone_browser.js && node scripts/test_isss_wiki_browser.js && node scripts/test_readable_atlas_browser.js && node scripts/test_update_36_browser.js && node scripts/test_update_37_browser.js && node scripts/test_update_38_browser.js && node scripts/test_update_39_browser.js && node scripts/test_update_40_browser.js && node scripts/test_update_41_browser.js && node scripts/test_syscoi_intake_browser.js
       - name: Test the release 0.42 adventure in the proposed release
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.browser-runtime.outcome == 'success' }}
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
         run: node scripts/test_adventure_42_browser.cjs
@@ -64,6 +77,10 @@ jobs:
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
         run: node scripts/test_change_readings_browser.cjs
+      - name: Check Who can change what and three practical routes
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+        run: node scripts/test_change_readings_stage2_browser.cjs
       - name: Check models, assumptions, and learning routes
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
@@ -97,6 +114,9 @@ jobs:
             validation/biographies-45/
             validation/dependency-reader/
             validation/change-readings/
+            validation/change-readings-stage2/
+            validation/method-choice/
+            sources/practice-pack/method-choice-20261201/test-results/
             validation/modelling-depth-46/
             validation/home-carry-forward/
             validation/syscoi-intake-browser/

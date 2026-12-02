@@ -52,6 +52,10 @@ for original, revised in copy_edits.items():
     text = text.replace(before, after)
 HOME.write_text(text)
 if not args.reverse:
+    search_script = '<script defer src="/assets/missing-path-search.js"></script>'
+    text = HOME.read_text()
+    if search_script not in text:
+        HOME.write_text(text.replace('</body>', search_script + '</body>', 1))
     # The final overlay owns the mark after all historical build and map patches.
     from build_living_mark_images import main as build_marks
     build_marks()

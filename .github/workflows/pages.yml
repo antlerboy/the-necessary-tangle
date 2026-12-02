@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: antlerboy/systemsmap
-          ref: fb4954c7dcd80d2ddd6d5b8c62c2fee6d7893253
+          ref: 3a39dce30fe862ded694b797f0498e94dac746eb
           path: _systemsmap
           persist-credentials: false
       - name: Install pinned media inspection tools
@@ -49,13 +49,26 @@ jobs:
           "$RUNNER_TEMP/tangle-media/bin/ffprobe" -version
       - name: Build and validate the current release
         run: make validate
+      - name: Check the practitioner aid before publication transforms
+        run: node --test scripts/test_method_choice_integration.cjs
       - name: Add visit analytics to every published page
         run: python3 scripts/inject-visit-analytics.py docs
       - name: Install pinned browser test runner
+        id: browser-runtime
         run: |
           npm install --prefix /tmp/practice-browser --no-save playwright@1.55.0
           # Hosted runners already include Chromium libraries and DejaVu fonts.
           /tmp/practice-browser/node_modules/.bin/playwright install chromium
+      - name: Exercise practitioner worksheet import, saved downloads, and print
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+        run: |
+          node -e "if (typeof WebSocket !== 'function') throw new Error('The worksheet browser check needs the existing Node 22+ runtime')"
+          export METHOD_CHOICE_BROWSER="$(node -p "require('playwright').chromium.executablePath()")"
+          node sources/practice-pack/method-choice-20261201/build.mjs
+          node sources/practice-pack/method-choice-20261201/test/browser-v002.cjs
+          node sources/practice-pack/method-choice-20261201/build.mjs --publish-mode
+          node --test scripts/test_method_choice_integration.cjs
       - name: Test practice pages before publication
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
@@ -65,7 +78,7 @@ jobs:
           NODE_PATH: /tmp/practice-browser/node_modules
         run: node scripts/test_guide_editions.cjs
       - name: Test the release 0.42 adventure before publication
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.browser-runtime.outcome == 'success' }}
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
         run: node scripts/test_adventure_42_browser.cjs
@@ -89,6 +102,10 @@ jobs:
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
         run: node scripts/test_change_readings_browser.cjs
+      - name: Check Who can change what and three practical routes
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+        run: node scripts/test_change_readings_stage2_browser.cjs
       - name: Check models, assumptions, and learning routes
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
@@ -131,6 +148,9 @@ jobs:
             validation/biographies-45/
             validation/dependency-reader/
             validation/change-readings/
+            validation/change-readings-stage2/
+            validation/method-choice/
+            sources/practice-pack/method-choice-20261201/test-results/
             validation/modelling-depth-46/
             validation/intake-browser/*.json
             validation/intake-browser/*.png
@@ -226,10 +246,17 @@ jobs:
           DEPLOY_COMMIT: ${{ github.sha }}
         run: python3 scripts/prepare_live_practice_check.py
       - name: Install pinned browser test runner
+        id: browser-runtime
         run: |
           npm install --prefix /tmp/practice-browser --no-save playwright@1.55.0
           # Hosted runners already include Chromium libraries and DejaVu fonts.
           /tmp/practice-browser/node_modules/.bin/playwright install chromium
+      - name: Check the deployed practitioner route and exact public assets
+        env:
+          DEPLOY_COMMIT: ${{ github.sha }}
+        run: |
+          node sources/practice-pack/method-choice-20261201/build.mjs --publish-mode
+          node scripts/verify_method_choice_live.mjs
       - name: Install pinned live media inspection tools
         timeout-minutes: 5
         run: |
@@ -273,7 +300,7 @@ jobs:
           SYSPRAC_BASE_URL: https://transduction.systems
         run: node scripts/test_events_browser.js && node scripts/test_practice_browser.js && node scripts/test_practice_presentation.js && node scripts/test_maps_browser.js && node scripts/test_library_browser.js && node scripts/test_weaver_browser.js && node scripts/test_update_30_browser.js && node scripts/test_update_31_browser.js && node scripts/test_update_32_browser.js && node scripts/test_update_33_browser.js && node scripts/test_update_34_browser.js && node scripts/test_update_35_browser.js && node scripts/test_saidtosomeone_browser.js && node scripts/test_isss_wiki_browser.js && node scripts/test_readable_atlas_browser.js && node scripts/test_update_36_browser.js && node scripts/test_update_37_browser.js && node scripts/test_update_38_browser.js && node scripts/test_update_39_browser.js && node scripts/test_update_40_browser.js && node scripts/test_update_41_browser.js && node scripts/test_sysprac26_browser.js
       - name: Verify the live release 0.42 adventure
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.browser-runtime.outcome == 'success' }}
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
           ADVENTURE_BASE_URL: https://transduction.systems
@@ -304,6 +331,11 @@ jobs:
           NODE_PATH: /tmp/practice-browser/node_modules
           TANGLE_BASE_URL: https://transduction.systems
         run: node scripts/test_change_readings_browser.cjs
+      - name: Check Who can change what and three practical routes
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+          TANGLE_BASE_URL: https://transduction.systems
+        run: node scripts/test_change_readings_stage2_browser.cjs
       - name: Check the live models and learning routes
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
@@ -323,6 +355,9 @@ jobs:
             validation/biographies-45/
             validation/dependency-reader/
             validation/change-readings/
+            validation/change-readings-stage2/
+            validation/method-choice/
+            sources/practice-pack/method-choice-20261201/test-results/
             validation/library-browser/
             validation/encounters-live/
             validation/update-30-browser/

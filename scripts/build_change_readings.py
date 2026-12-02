@@ -42,6 +42,12 @@ def para(text):
 
 
 def marked(text, body, anchor):
+    pattern = r'<!-- ' + MARK + r' -->.*?<!-- /' + MARK + r' -->'
+    existing = list(re.finditer(pattern, text, flags=re.S))
+    assert len(existing) <= 1, 'Duplicate owned insertion block: ' + MARK
+    if existing:
+        match = existing[0]
+        return text[:match.start()] + '<!-- ' + MARK + ' -->' + body + '<!-- /' + MARK + ' -->' + text[match.end():]
     text = re.sub(r'\n?<!-- ' + MARK + r' -->.*?<!-- /' + MARK + r' -->\n?', '', text, flags=re.S)
     block = '\n<!-- ' + MARK + ' -->' + body + '<!-- /' + MARK + ' -->\n'
     if re.fullmatch(r'#[A-Za-z][\w:.-]*', anchor):
@@ -71,6 +77,9 @@ def main():
             file = DOCS / filename
             if file.exists():
                 file.write_text(re.sub(r'\n?<!-- ' + MARK + r' -->.*?<!-- /' + MARK + r' -->\n?', '', file.read_text(encoding='utf-8'), flags=re.S), encoding='utf-8')
+        if (ROOT / 'sources/change-readings-stage2/evidence-packet.json').is_file():
+            from build_change_readings_stage2 import reverse as reverse_supplement
+            reverse_supplement()
         return
     packet = json.loads((SOURCE / 'evidence-packet.json').read_text(encoding='utf-8'))
     inventory = json.loads((SOURCE / 'article-inventory.json').read_text(encoding='utf-8'))
@@ -175,9 +184,9 @@ def main():
     catalogue_path.write_text(json.dumps(catalogue, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
     teasers = [
         '<article><h3>' + link(ROUTE, 'Whose change, whose evidence?') + '</h3><p>Six readings on problems, need, public value, helping, narrative, and learning. Work through a fictional service change, then inspect the sources.</p></article>',
-        '<section class="resource-pathways"><h2>' + link(REGISTER, 'The Art of Change Making') + '</h2><p>73 article destinations, six developed readings with separate primary references, and an explicit review queue.</p></section>',
+        '<section class="resource-pathways"><h2>' + link(REGISTER, 'The Art of Change Making') + '</h2><p>73 article destinations with primary-source reading limits and the current review queue.</p></section>',
         '<p>' + link(ROUTE, 'Whose change, whose evidence?') + ' – a six-reading comparison with practical questions and source limits.</p>',
-        '<section><h2>' + link(ROUTE, '1 December 2026 · Change-making guide 1.0') + '</h2><p>Six readings, a 73-article review register, and a portable HTML guide. The guide was introduced at graph and reader release 0.45; 67 article accounts and four complete primary readings remain open.</p></section>',
+        '<section><h2>' + link(ROUTE, '1 December 2026 · Change-making guide 1.0') + '</h2><p>Six readings, a 73-article review register, and a portable HTML guide. The guide was introduced at graph and reader release 0.45. Its initial queue contained 67 article accounts; later progress is recorded in the source register. Four primary works in that guide were only partly read.</p></section>',
         '<section><h2>' + link(ROUTE, 'Companion guide 1.0 · 1 December 2026') + '</h2><p>Whose change, whose evidence? Six practical readings and a 73-destination review register, introduced with graph release 0.45.</p></section>'
     ]
     for (filename, anchor), teaser in zip(anchors, teasers):
@@ -194,10 +203,13 @@ def main():
     (DOCS / REGISTER.strip('/') / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
     for filename, heading in [('documentation/NEXT_WORK.md', '# Next work'), ('documentation/TANGLE_STATE.md', '# Current Tangle state')]:
         file = ROOT / filename
-        note = '\n## Change-making reading guide 1.0\n\nThe 1 December 2026 commission authorises a six-reading comparison and 73-destination source register. The guide is `/reading/whose-change-whose-evidence/`; the register is `/library/art-of-change-making/`. Six core pages are read. Two separate primary sources were fully readable and four were inspected with stated access limits. The remaining 67 pages remain a review queue; inventory is not substantive review. This companion adds no canonical node, profile, edge, claim, evidence, or journey and confers no editorial acceptance. It was introduced with atlas graph and reader release 0.45; later atlas releases have their own records. Source-owner-reviewed artefacts, adventure, old routes, and contribution privacy are preserved.\n\nThe packet is `sources/change-readings/`. Local source/build/browser results and publication identity are separate evidence; consult the current validation logs, Publish workflow, and deployment manifest before claiming publication. Complete independent primary reading and the remaining 67 page accounts in later bounded packets; no private corpus import is authorised.\n'
+        note = '\n## Change-making reading guide 1.0\n\nThe 1 December 2026 commission authorises a six-reading comparison and 73-destination source register. The guide is `/reading/whose-change-whose-evidence/`; the register is `/library/art-of-change-making/`. Six core pages are read. Two separate primary sources were fully readable and four were inspected with stated access limits. The initial 67-page queue is historical; later progress is recorded in the current source register. Inventory is not substantive review. This companion adds no canonical node, profile, edge, claim, evidence, or journey and confers no editorial acceptance. It was introduced with atlas graph and reader release 0.45; later atlas releases have their own records. Source-owner-reviewed artefacts, adventure, old routes, and contribution privacy are preserved.\n\nThe packet is `sources/change-readings/`. Local source/build/browser results and publication identity are separate evidence; consult the current validation logs, Publish workflow, and deployment manifest before claiming publication. Complete unresolved primary reading and use the current source register for later bounded packets; no private corpus import is authorised.\n'
         file.write_text(marked(file.read_text(encoding='utf-8'), note, heading), encoding='utf-8')
     (ROOT / 'documentation/feedback-ledger.md').write_bytes((SOURCE / 'feedback-ledger.md').read_bytes())
     print('Change-making reader: 6 developed readings, 73 inventory records; canonical graph unchanged.')
+    if (ROOT / 'sources/change-readings-stage2/evidence-packet.json').is_file():
+        from build_change_readings_stage2 import main as build_supplement
+        build_supplement()
 
 
 if __name__ == '__main__':

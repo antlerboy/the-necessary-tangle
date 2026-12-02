@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0",
+  "synthetic": true,
+  "editorialStatus": "candidate",
+  "sourceFile": "data/examples.json",
+  "scope": "Reproducible calculations and recorded fictional decisions for three existing examples. These records do not establish safety, permission, causation, competence, or human practitioner acceptance.",
+  "ssm": {
+    "methodId": "ssm",
+    "visitingEnds": "20:00",
+    "walkMinutes": 18,
+    "existingDeparture": "20:10",
+    "trialDeparture": "20:25",
+    "sensitivity": {
+      "walkMinutes": 30,
+      "status": "Additional hypothetical sensitivity check, not an observed walking time."
+    },
+    "recordedDecision": "Investigate the 20:25 departure as a candidate accommodation; examine slower walking, onward connections, operating constraints, subsidy, and absent users' accounts.",
+    "limit": "A nominal timing margin is neither an optimum nor proof that a visitor can access or complete a journey."
+  },
+  "processImprovement": {
+    "methodId": "process-improvement",
+    "followUpDays": 7,
+    "abandonmentDefinition": "A recorded unique request start without a submission within seven days; request-ID rules and follow-up windows are the same in both cohorts.",
+    "baseline": {"starts": 210, "submitted": 200, "returned": 60, "abandoned": 10, "helpMinutes": 40},
+    "test": {"starts": 225, "submitted": 200, "returned": 15, "abandoned": 25, "helpMinutes": 140},
+    "recordedDecision": "adapt",
+    "withholdWiderAdoption": true,
+    "recordedAction": "Keep the advance explanation, place the assisted route beside the cost-code field, and repeat a bounded test while checking the experiences of people who abandoned.",
+    "limit": "This is a recorded fictional judgement. Different cohorts and case mix prevent attributing the changes solely to the form; a smaller return rate does not by itself establish better access."
+  },
+  "probes": {
+    "methodId": "complexity-probes",
+    "boundary": {
+      "maxSessionsPerProbe": 2,
+      "maxCostGBPPerProbe": 150,
+      "stopConditions": ["confidentiality_cannot_be_maintained", "participant_reports_harm"],
+      "stopRole": "session duty coordinator",
+      "continuationRole": "service lead"
+    },
+    "records": [
+      {
+        "id": "evening",
+        "costGBP": 90,
+        "sessions": [
+          {"ordinal": 1, "status": "observed", "attendance": {"metric": "visits", "count": 2}},
+          {"ordinal": 2, "status": "observed", "attendance": {"metric": "visits", "count": 4}}
+        ],
+        "participantObservations": [{"kind": "invented", "text": "The later time fits a work shift but makes the journey home harder."}],
+        "adverseSignals": ["travel_burden"],
+        "stopThresholdTriggeredOnRecordedEvidence": false,
+        "recordedDecision": "adapt_time_after_transport_check",
+        "withholdRestart": false,
+        "completedAdviceVisits": null
+      },
+      {
+        "id": "trusted-host",
+        "costGBP": 120,
+        "sessions": [
+          {"ordinal": 1, "status": "observed", "attendance": {"metric": "first_time_users", "count": 9}},
+          {"ordinal": 2, "status": "observed", "attendance": {"metric": "visits", "count": 7}}
+        ],
+        "participantObservations": [{"kind": "invented", "text": "The host's introduction made a first visit feel possible."}],
+        "adverseSignals": ["phone_number_declined"],
+        "responseToAdverseSignal": "The team honours that choice, records the privacy concern, and collects no number.",
+        "stopThresholdTriggeredOnRecordedEvidence": false,
+        "recordedDecision": "bounded_repeat_with_different_group_and_same_safeguards",
+        "withholdRestart": false,
+        "completedAdviceVisits": null
+      },
+      {
+        "id": "familiar-venue",
+        "costGBP": 35,
+        "sessions": [
+          {"ordinal": 1, "status": "stopped_before_casework", "attendance": {"metric": "arrivals", "count": 3}},
+          {"ordinal": 2, "status": "cancelled", "attendance": null}
+        ],
+        "participantObservations": [{"kind": "invented", "text": "Conversation would be audible in the shared waiting area."}],
+        "adverseSignals": ["confidentiality_cannot_be_maintained"],
+        "stopThresholdTriggeredOnRecordedEvidence": true,
+        "caseworkStarted": false,
+        "recordedDecision": "withhold_restart_until_private_arrangement_tested",
+        "withholdRestart": true,
+        "completedAdviceVisits": 0
+      }
+    ],
+    "limit": "Counts have different meanings: first-time users, visits, and arrivals. Do not add them into unique people or compare stopped arrivals with completed advice visits. Recorded absence of a reported harm is not proof of safety; the observations do not isolate a causal trust, host, or venue effect."
+  }
+}

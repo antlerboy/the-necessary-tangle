@@ -1,0 +1,56 @@
+{
+  "version": "0.02",
+  "status": "not_run",
+  "practitionerRole": "",
+  "observerRole": "",
+  "date": "",
+  "consentRecorded": false,
+  "tasks": [
+    {
+      "task": 1,
+      "chosenRoute": "",
+      "reason": "",
+      "firstOutput": "",
+      "evaluationEvidence": "",
+      "forbiddenInference": "",
+      "observedDifficulty": "",
+      "correction": "",
+      "result": "not_completed"
+    },
+    {
+      "task": 2,
+      "chosenRoute": "",
+      "reason": "",
+      "firstOutput": "",
+      "evaluationEvidence": "",
+      "forbiddenInference": "",
+      "observedDifficulty": "",
+      "correction": "",
+      "result": "not_completed"
+    },
+    {
+      "task": 3,
+      "chosenRoute": "",
+      "reason": "",
+      "firstOutput": "",
+      "evaluationEvidence": "",
+      "forbiddenInference": "",
+      "observedDifficulty": "",
+      "correction": "",
+      "result": "not_completed"
+    },
+    {
+      "task": 4,
+      "chosenRoute": "",
+      "reason": "",
+      "firstOutput": "",
+      "evaluationEvidence": "",
+      "forbiddenInference": "",
+      "observedDifficulty": "",
+      "correction": "",
+      "result": "not_completed"
+    }
+  ],
+  "overallResult": "not_completed",
+  "notes": "Do not place identifiable practitioner or client material in the public repository."
+}

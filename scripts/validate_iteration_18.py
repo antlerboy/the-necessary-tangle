@@ -103,6 +103,11 @@ def public_text_payload(data: dict) -> str:
 
 
 def validate_static_links(data: dict, errors: list[str]) -> None:
+    for route in ('/coverage/named/', '/coverage/unfix-32/'):
+        text = read('docs' + route + 'index.html')
+        canonicals = re.findall(r'<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"', text)
+        if canonicals != ['https://transduction.systems' + route]:
+            errors.append('Coverage canonical must identify its readable page: ' + route)
     public_ids = {
         node.get("id")
         for node in data.get("nodes", [])

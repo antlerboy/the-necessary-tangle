@@ -1,0 +1,1346 @@
+{
+  "schema_version": 1,
+  "title": "Who can change what? Twelve further Art of Change Making readings",
+  "edition": "1.0",
+  "date": "2026-12-02",
+  "public_safe": true,
+  "status": "Developed core accounts with scoped primary inspection and editorial applications; human editorial acceptance remains open.",
+  "intake": "Twelve previously queued destinations from the existing 73-article inventory. No canonical graph or first-guide content changes.",
+  "rights": "Original accounts and exercises follow the project content licence. Linked third-party works retain their own rights; no raw article corpus, diagrams, books, questionnaires, recordings, or datasets are reproduced.",
+  "reading_scope": "All twelve core pages were read as visible article prose. Figures and embedded recordings are not included in that claim. Seventeen separate primary sources have individually stated reading scopes; partial inspection is not full-work reading.",
+  "records": [
+    {
+      "id": "co-production-the-egg-model",
+      "title": "Co-production: the egg model",
+      "core": {
+        "id": "lc_co-production-the-egg-model",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/co-production-the-egg-model/",
+        "title": "Co-production – The Egg Model",
+        "authors": [],
+        "author_note": "These surnames are the displayed attribution. The linked report supplies the full names; the article does not identify a separate page writer.",
+        "date": null,
+        "date_note": "No article publication date is displayed. The 2026 copyright footer and 2017 upload directory are not publication-date evidence for this article or the report.",
+        "locator": "Opening account; Social Capital; Accepting Responsibility; Transformative Co-production; Further Resources",
+        "accessed_utc": "2026-12-02T13:27:15Z",
+        "reading_status": "Full visible article text read",
+        "rights": "Leadership Centre copyright footer; no affirmative open-content licence observed. Original commentary and links only; no diagram reproduced.",
+        "verification_notes": "The Further Resources link opens the 26-page OPM report dated March 2013. The article's language of passing responsibility is not treated as sufficient evidence that control, resources, or support have been shared.",
+        "publisher": "Leadership Centre",
+        "theory_attribution_as_displayed": [
+          "Alakeson",
+          "Bunnin",
+          "Miller"
+        ]
+      },
+      "primary_sources": [
+        {
+          "id": "opm2013_alakeson_bunnin_miller",
+          "title": "Coproduction of health and wellbeing outcomes: the new paradigm for effective health and social care",
+          "authors": [
+            "Vidhya Alakeson",
+            "Antonia Bunnin",
+            "Clive Miller"
+          ],
+          "date": "2013-03",
+          "url": "https://www.leadershipcentre.org.uk/artofchangemaking/wp-content/uploads/2017/01/Coproduction-of-health-and-wellbeing-outcomes-March-2013.pdf",
+          "locator": "Printed pp. 1–4 and 12–17: Figure 1, p. 4; Grid 1, p. 13; support and culture, pp. 15–17. PDF page number = printed page number + 2.",
+          "reading_status": "Selected sections read; not the whole report",
+          "scope_read": "The specified sections and captions were read; other sections were sampled. Figure labels were checked as text. Rendered image inspection is unverified.",
+          "rights": "OPM report hosted by the Leadership Centre. No affirmative reproduction licence observed. Only attribution, bibliographic metadata, and original commentary are supplied.",
+          "limitations": "Exploratory 2012 roundtable account, not current clinical guidance or a controlled effectiveness test. The cited 2007 OPM account remains unread.",
+          "inspection_level": "partial"
+        }
+      ],
+      "account": "Co-production asks what people, their relationships, and organisations each contribute to an outcome. The Leadership Centre's egg model makes those contributions visible, but its instruction to pass responsibility to service users needs care. The linked OPM report connects people's knowledge with professional knowledge and examines how assessment, planning, and delivery can change. Its care-planning grid separates influence over identifying needs from influence over the response: sharing one doesn't establish that the other is shared. It also discusses support, unequal power, and people's different wishes about involvement. An editorial use is to trace one real decision from the person's desired outcome to the resources and authority needed to act. That exposes arrangements which invite unpaid effort while leaving every consequential choice with the provider. Participation is then assessed through changed decisions, not attendance.",
+      "claims": [
+        {
+          "id": "coproduction_contributions",
+          "text": "The report's Figure 1 includes organisational resources, service users, families, friends, and community connections around outcomes.",
+          "source_ids": [
+            "opm2013_alakeson_bunnin_miller"
+          ],
+          "locators": [
+            "Printed p. 4, Figure 1 and following paragraphs"
+          ],
+          "status": "direct evidence",
+          "limit": "This identifies proposed contributions; it doesn't establish the size or causal effect of each contribution."
+        },
+        {
+          "id": "coproduction_two_decisions",
+          "text": "Its care-planning grid distinguishes control of needs assessment from control of care planning.",
+          "source_ids": [
+            "opm2013_alakeson_bunnin_miller"
+          ],
+          "locators": [
+            "Printed pp. 12–13, Grid 1 and surrounding explanation"
+          ],
+          "status": "direct evidence",
+          "limit": "Adapting those axes to a council service is editorial use, not a tested transfer reported by the authors."
+        },
+        {
+          "id": "coproduction_support_test",
+          "text": "A practical review should ask what decision power and support accompany any new responsibility.",
+          "source_ids": [
+            "lc_co-production-the-egg-model",
+            "opm2013_alakeson_bunnin_miller"
+          ],
+          "locators": [
+            "LC: Accepting Responsibility and Transformative Co-production",
+            "OPM: printed pp. 15–17"
+          ],
+          "status": "interpretation",
+          "limit": "This is the atlas's review question, not a legal allocation of responsibility or clinical advice."
+        }
+      ],
+      "practical_use": {
+        "question": "What can people actually change about the service and the outcome it is meant to support?",
+        "when_useful": "A service wants to redesign an ongoing relationship and can change consequential decisions, resources, or working arrangements.",
+        "when_not": "The provider has fixed every material decision and only wants people to carry out its plan, or participation would be made a condition of basic access.",
+        "steps": [
+          "Ask a person affected to name a desired outcome in their own terms; record a different professional aim separately.",
+          "Choose one decision about identifying the need and one about acting on it. Name who currently decides each, and what can genuinely change.",
+          "List the time, money, information, access arrangements, and organisational action each proposed contribution would require. Don't assume family or community help is available.",
+          "Agree a small, revisable change with a named provider obligation as well as any voluntary contribution from the person.",
+          "Return to the person after the change. Record what decision changed, whose work increased, and what they want to revise."
+        ],
+        "failure_case": "An advice hub calls a redesign co-production because residents complete new online forms, while the hub keeps its timetable fixed and gives no alternative to people who can't use the forms.",
+        "check": "Can an affected person point to a consequential choice they influenced and the support that made it usable? A consultation response alone doesn't answer that."
+      },
+      "comparison_notes": [
+        "A World Cafe can generate and connect perspectives, but its conversation format doesn't itself share the decisions or resources required for co-production.",
+        "Stakeholder mapping can inform whom a provider approaches; co-production also asks whether affected people can define the outcome and change the working relationship."
+      ],
+      "unresolved": [
+        "The first appearance and precise genealogy of the egg metaphor are not established. The 2007 source cited by the 2013 report remains unread.",
+        "The 2013 health-policy and service-effectiveness claims have not been refreshed and aren't presented as current policy or medical advice."
+      ],
+      "journey": "participation"
+    },
+    {
+      "id": "stakeholder-analysis",
+      "title": "Stakeholder analysis: trust and agreement",
+      "core": {
+        "id": "lc_stakeholder-analysis",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/stakeholder-analysis/",
+        "title": "Stakeholder Analysis",
+        "authors": [],
+        "author_note": "Peter Block is the displayed framework attribution; a separate page writer isn't named.",
+        "date": null,
+        "date_note": "No article publication date is displayed; the copyright footer is not used as one.",
+        "locator": "Trust and Agreement; the five category headings; Further Resources",
+        "accessed_utc": "2026-12-02T13:27:15Z",
+        "reading_status": "Full visible article text read; linked resource checked",
+        "rights": "Leadership Centre copyright footer; no affirmative open-content licence observed. No source matrix image reproduced.",
+        "verification_notes": "The axes are trust and agreement, not power and interest. The Further Resources link opens a six-page Political Skills Model document organised around a different framework, so it is not treated as primary verification of Block's matrix.",
+        "publisher": "Leadership Centre",
+        "theory_attribution_as_displayed": [
+          "Peter Block"
+        ]
+      },
+      "primary_sources": [
+        {
+          "id": "block2016_ch6_preview",
+          "title": "The Empowered Manager, second edition, chapter 6: Negotiating with Allies and Adversaries",
+          "authors": [
+            "Peter Block"
+          ],
+          "date": "2016-11",
+          "date_note": "November 2016 is the date displayed by the O'Reilly book page. This is the second edition, not a claim to have read the 1987 edition.",
+          "url": "https://www.oreilly.com/library/view/the-empowered-manager/9781119282402/c06.xhtml",
+          "locator": "Public chapter-opening preview, from the chapter heading to the heading The Critical Skills: Negotiating Agreement and Negotiating Trust",
+          "reading_status": "Public excerpt read; whole chapter unavailable in this view",
+          "scope_read": "The complete visible opening discusses interdependence, advocacy without alienating others, and negotiating projects positively. The preview ends as the trust/agreement section begins; the category details are not visible.",
+          "rights": "Wiley book preview on O'Reilly; full access is offered behind membership. No affirmative open licence observed. No paywall or registration was bypassed.",
+          "limitations": "The excerpt supports the relational and negotiation setting, but doesn't independently verify every category, prescription, or quotation on the LC page. The 1987 text remains a bibliographic lead.",
+          "inspection_level": "partial"
+        }
+      ],
+      "account": "This particular stakeholder analysis separates disagreement about a proposal from trust in a working relationship. In the Leadership Centre account, someone can oppose a proposal while remaining trusted; support for a proposal can coexist with low trust. That distinction can stop a team treating every challenge as disloyalty. The inspected opening of Block's later book chapter places negotiation within interdependence and argues for advocacy that doesn't disregard others. It doesn't expose the whole matrix, so the five-category detail remains attributed to the LC account rather than independently verified against the original book. Use the framework as a provisional description of a relationship around a specified decision. Ask people what they think, separate observed behaviour from inferred motives, and expect the map to change. It is especially easy to misuse these labels as a list of good and bad people.",
+      "claims": [
+        {
+          "id": "stakeholders_axes",
+          "text": "The LC account distinguishes trust from agreement and includes trusted people who disagree.",
+          "source_ids": [
+            "lc_stakeholder-analysis"
+          ],
+          "locators": [
+            "Trust and Agreement; Opponents"
+          ],
+          "status": "direct evidence",
+          "limit": "This establishes what the LC page says, not an independent validation of the categories."
+        },
+        {
+          "id": "stakeholders_interdependence",
+          "text": "Block's public chapter opening frames negotiation as interdependent advocacy which must take others' interests seriously.",
+          "source_ids": [
+            "block2016_ch6_preview"
+          ],
+          "locators": [
+            "Chapter 6, visible opening paragraphs"
+          ],
+          "status": "direct evidence",
+          "limit": "Only the preview was read; no claim of full-book verification is made."
+        },
+        {
+          "id": "stakeholders_provisional_map",
+          "text": "Treat a placement as a revisable hypothesis about a relationship, not a personality diagnosis.",
+          "source_ids": [
+            "lc_stakeholder-analysis",
+            "block2016_ch6_preview"
+          ],
+          "locators": [
+            "LC: Trust and Agreement and category descriptions",
+            "Block: chapter 6 opening"
+          ],
+          "status": "interpretation",
+          "limit": "This is an editorial guard against reifying the labels; it isn't a psychometric assessment."
+        }
+      ],
+      "practical_use": {
+        "question": "Are we mistaking disagreement with our proposal for a damaged relationship?",
+        "when_useful": "A team needs to negotiate a specific proposed change with people it already works with.",
+        "when_not": "The purpose is to rank people's worth, infer motives from silence, or exclude affected people because they have little influence over the sponsor.",
+        "steps": [
+          "Write the exact proposal at the top of the map; don't map vague support for the organisation.",
+          "For each necessary relationship, record separately what the person has said about the proposal and what observed conduct supports your judgement of trust.",
+          "Leave unknown positions unknown. Ask the person how they see the proposal before assigning a category.",
+          "Ask a trusted critic for the strongest reason the proposal could fail. Record one change you will make or one disagreement you will retain openly.",
+          "Review the map after the next conversation, and keep sensitive judgements out of a broadly shared stakeholder list."
+        ],
+        "failure_case": "A project labels a residents' representative an adversary because she rejects reduced opening hours, although she has consistently honoured commitments and supplied accurate evidence.",
+        "check": "Does the map preserve the difference between a challenge to the proposal and evidence of unreliable conduct, and has the person had a chance to correct your inference?"
+      },
+      "comparison_notes": [
+        "This trust/agreement matrix isn't a power/interest grid. Renaming one as the other erases the variable the method is meant to expose.",
+        "It addresses negotiation within relationships. Gaventa's power analysis asks additional questions about who sets agendas and who can enter the decision space, including people absent from the team's network."
+      ],
+      "unresolved": [
+        "The 1987 book and complete second-edition chapter have not been read. Exact first-edition wording and locators for the five categories remain unverified.",
+        "The LC category descriptions contain moralising judgements; they are not adopted as factual diagnoses of actual people.",
+        "The LC Further Resources link doesn't substantiate the framework attributed on this page."
+      ],
+      "journey": "participation"
+    },
+    {
+      "id": "power-mapping",
+      "title": "Power mapping: actors, agendas, and access",
+      "core": {
+        "id": "lc_power-mapping",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/power-mapping/",
+        "title": "Power Mapping",
+        "authors": [],
+        "author_note": "No author is displayed. A MindTools label appears below an image; it is not treated as proof of authorship of the whole article.",
+        "date": null,
+        "date_note": "No publication date is displayed.",
+        "locator": "Opening account; Drawing the map; MindTools label; placeholder text below embedded video",
+        "accessed_utc": "2026-12-02T13:27:15Z",
+        "reading_status": "Full visible article text read; image not reproduced and embedded video not watched",
+        "rights": "Leadership Centre copyright footer; third-party image attribution is incomplete. Original commentary and links only; no image or video imported.",
+        "verification_notes": "The article represents people as circles and influence as connecting lines. It leaves lorem ipsum text in place and gives no named theoretical author or primary bibliography. The separate Gaventa reading below is a critical comparator, not the source of this diagram.",
+        "publisher": "Leadership Centre",
+        "theory_attribution_as_displayed": []
+      },
+      "primary_sources": [
+        {
+          "id": "gaventa2006_powercube",
+          "title": "Finding the Spaces for Change: A Power Analysis",
+          "authors": [
+            "John Gaventa"
+          ],
+          "date": "2006-11",
+          "date_note": "The PDF identifies IDS Bulletin 37(6), November 2006, pp. 23–33. Later online dates shown by Wiley and the IDS platform are kept distinct from this issue date.",
+          "url": "https://www.powercube.net/wp-content/uploads/2009/12/finding_spaces_for_change.pdf",
+          "doi": "10.1111/j.1759-5436.2006.tb00320.x",
+          "locator": "Printed pp. 25–29, Figure 1 and sections 3.1–3.3; pp. 30–31, section 4 and conclusion; p. 32 note 8",
+          "reading_status": "Article main text read; notes and references checked",
+          "scope_read": "Main text, printed pp. 23–31; notes and references, pp. 32–33. Figure and table labels checked as text; rendered image inspection unverified.",
+          "rights": "PDF identifies copyright Institute of Development Studies, 2006. Publicly readable at the IDS-associated Powercube site; no affirmative reproduction licence was established for this PDF. Original commentary and links only.",
+          "limitations": "An analytical account with applications, not a formula for predicting influence or a controlled evaluation of participation methods. Its primary focus is the public sphere, which note 8 explicitly calls incomplete.",
+          "inspection_level": "visible main text"
+        },
+        {
+          "id": "gaventa_mcgee2026_powercube20",
+          "title": "Analysing power for change: Powercube@20 and beyond",
+          "authors": [
+            "John Gaventa",
+            "Rosemary McGee"
+          ],
+          "date": "2026-11-30",
+          "url": "https://www.ids.ac.uk/opinions/analysing-power-for-change-powercube20-and-beyond/",
+          "locator": "IDS' contribution to power analysis; In 2026, power is changing; author disclaimer",
+          "reading_status": "Full opinion article read",
+          "scope_read": "The complete dated author article, excluding linked case studies and recordings. It reviews the framework's origin and discusses changing sites and forms of power.",
+          "rights": "IDS-hosted author opinion, copyright footer. No affirmative open-content licence observed. No photo, embedded content, or linked case study is reproduced.",
+          "limitations": "A retrospective by proponents, not independent proof of effectiveness. Its linked empirical studies were not read. Current examples are not reused as verified facts about particular institutions.",
+          "inspection_level": "visible main text"
+        }
+      ],
+      "account": "The Leadership Centre's map makes a useful first question visible: who appears able to influence whom? Circle sizes and line strengths, however, can look measured when they are only participants' estimates. Gaventa offers a separate lens which asks where decisions occur, how entry and agendas are controlled, and which assumptions make some demands hard to voice. His power cube connects forms, spaces, and levels of power; it isn't the origin claimed for the LC diagram. Its practical value here is to challenge an actor map which contains only recognised decision makers. A residents' group may reach an influential councillor yet still be unable to alter a contract, frame the meeting question, or obtain the information used to decide. The map should therefore expose hypotheses, missing voices, and routes to test, rather than certify who really has power.",
+      "claims": [
+        {
+          "id": "power_lc_actor_map",
+          "text": "The LC sketch represents estimated influence through circle size and line strength, without a stated measurement procedure.",
+          "source_ids": [
+            "lc_power-mapping"
+          ],
+          "locators": [
+            "Drawing the map"
+          ],
+          "status": "direct evidence",
+          "limit": "The absence of a procedure in this short article doesn't establish that every power-mapping approach lacks one."
+        },
+        {
+          "id": "power_dimensions",
+          "text": "Gaventa links forms, spaces, and levels of power, warning that the categories are contextual and interconnected.",
+          "source_ids": [
+            "gaventa2006_powercube"
+          ],
+          "locators": [
+            "Printed pp. 25–29, Figure 1 and sections 3.1–3.3"
+          ],
+          "status": "direct evidence",
+          "limit": "This supports a distinct comparator, not a claim that all power analysis derives from this article."
+        },
+        {
+          "id": "power_not_checklist",
+          "text": "The paper rejects using the cube as a checklist or prescriptive preference for a particular participation space.",
+          "source_ids": [
+            "gaventa2006_powercube"
+          ],
+          "locators": [
+            "Printed p. 31, concluding discussion"
+          ],
+          "status": "direct evidence",
+          "limit": "The article doesn't tell a practitioner which change strategy will succeed in a new case."
+        }
+      ],
+      "practical_use": {
+        "question": "Which decision can our proposed conversation actually influence, and who can keep an issue off its agenda?",
+        "when_useful": "A partnership can name influential people but cannot explain why participation repeatedly leaves the outcome unchanged.",
+        "when_not": "The map would be used to claim objective scores of people's power, expose a vulnerable person's informal relationships, or substitute for asking those affected.",
+        "steps": [
+          "Name one decision and trace the formal authority, money, information, and implementation needed to change it.",
+          "Draw a provisional actor map. Beside each claimed influence, record an observed example or mark it as untested.",
+          "Ask who sets the agenda and invitation, what is decided elsewhere, and which concerns people think it is unsafe or pointless to raise.",
+          "Ask an absent or less-heard group what the map misses, using a safe route which doesn't require them to disclose private connections publicly.",
+          "Choose one modest test of a claimed route to influence, record the response, and revise the map without treating refusal as proof of personal hostility."
+        ],
+        "failure_case": "A partnership repeatedly invites residents to a friendly workshop, but funding conditions and the decision timetable were fixed in a separate forum which residents cannot address.",
+        "check": "Can the team name an actual decision, a plausible route to changing it, and evidence which could disprove its map?"
+      },
+      "comparison_notes": [
+        "An actor-influence map and the Powercube answer different questions. Combining their questions is an editorial practice; no equivalence or historical lineage is asserted.",
+        "Trust and agreement concern a relationship around a proposal. Agenda control and exclusion may operate even when everyone present trusts one another.",
+        "Gaventa and McGee's 30 November 2026 retrospective argues that the framework must respond to changing sites and forms of power. It is a freshness cue and a further reading, not independent validation of this exercise."
+      ],
+      "unresolved": [
+        "The LC diagram's original source, author, date, and precise relationship to the MindTools label are not established.",
+        "The embedded video has not been watched; no claim about its contents is made.",
+        "The Powercube's application to the fictional advice-service case is editorial and hasn't been validated with participants."
+      ],
+      "journey": "participation"
+    },
+    {
+      "id": "world-cafe",
+      "title": "World Café: connecting conversations",
+      "core": {
+        "id": "lc_world-cafe",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/world-cafe/",
+        "title": "World Cafe",
+        "authors": [],
+        "author_note": "Juanita Brown is the displayed attribution. The Further Resources paragraph also names David Isaacs; neither the page nor this packet claims Brown alone originated the whole practice.",
+        "date": null,
+        "date_note": "No article publication date is displayed.",
+        "locator": "Designing a World Cafe; Running a World Cafe; Further Resources",
+        "accessed_utc": "2026-12-02T13:27:15Z",
+        "reading_status": "Full visible article text read; linked official method and principles checked; embedded video not watched",
+        "rights": "Leadership Centre copyright footer; no affirmative open-content licence observed for this page. No image or embedded video reproduced.",
+        "verification_notes": "The official method allows contextual adaptation and says a table host may or may not stay. This is more qualified than the LC recipe that each table has a host.",
+        "publisher": "Leadership Centre",
+        "theory_attribution_as_displayed": [
+          "Juanita Brown"
+        ]
+      },
+      "primary_sources": [
+        {
+          "id": "worldcafe_method_official",
+          "title": "World Cafe Method",
+          "authors": [
+            "The World Café Community Foundation"
+          ],
+          "date": null,
+          "date_note": "Undated method page; copyright year isn't used as a publication date.",
+          "url": "https://theworldcafe.com/key-concepts-resources/world-cafe-method/",
+          "locator": "Five basic components, especially Small-Group Rounds, Questions, and Harvest",
+          "reading_status": "Full method page read",
+          "scope_read": "All five components and closing contextual qualification. Linked resources, book, courses, recordings, and testimonials were not read or attended.",
+          "rights": "Official page links CC BY 4.0. Its separate use-policy wording also mentions share-alike, creating an unresolved wording inconsistency. This packet uses only original commentary and links; no logo or individual author's book material is copied. Policy: https://theworldcafe.com/copyright-use-policies/",
+          "limitations": "A method description from its steward, not evidence that the format will produce consensus, representative views, or an implementable decision.",
+          "inspection_level": "visible main text"
+        },
+        {
+          "id": "worldcafe_principles_official",
+          "title": "Design Principles",
+          "authors": [
+            "The World Café Community Foundation"
+          ],
+          "date": null,
+          "date_note": "Undated principles page, checked on 2 December 2026.",
+          "url": "https://theworldcafe.com/key-concepts-resources/design-principles/",
+          "locator": "Principles 1–7, especially context, contribution, diverse perspectives, and sharing discoveries",
+          "reading_status": "Full principles page read",
+          "scope_read": "All seven principles and the closing note about capturing the harvest. Quoted epigraph and linked book aren't used as evidence.",
+          "rights": "Same official-site rights notice as the method page. No image, epigraph, logo, or book excerpt is reproduced.",
+          "limitations": "The principles articulate an intended practice. They don't independently establish equal participation, psychological safety, or outcome effectiveness in a particular event.",
+          "inspection_level": "visible main text"
+        }
+      ],
+      "account": "World Café connects small-group conversations by moving participants between tables and bringing discoveries back to the whole gathering. The Leadership Centre offers a compact running order; the official method emphasises adaptation to purpose and context, and permits rather than requires a continuing table host. Its design principles make the question, invitation, contribution, listening, and harvest part of the method, so copying the furniture and timed rotations is insufficient. The official principles also allow contribution through listening; speaking shouldn't be made a compulsory demonstration of engagement. An editorial use is to explore different experiences of an advice service and identify questions a redesign must answer. The host still needs to explain how the resulting material will affect a decision. Conversation can reveal disagreements and possibilities; it doesn't turn those present into representatives of everyone affected or make a proposal jointly owned.",
+      "claims": [
+        {
+          "id": "cafe_rounds",
+          "text": "The official method connects small-group rounds, context-specific questions, movement, and a shared harvest; a continuing table host is optional.",
+          "source_ids": [
+            "worldcafe_method_official"
+          ],
+          "locators": [
+            "Components 3–5"
+          ],
+          "status": "direct evidence",
+          "limit": "Its basic format is adaptable, not a universal rule that every event must use identical timings."
+        },
+        {
+          "id": "cafe_listening",
+          "text": "The official contribution principle allows participants to contribute by listening rather than speaking.",
+          "source_ids": [
+            "worldcafe_principles_official"
+          ],
+          "locators": [
+            "Principle 4: Encourage Everyone's Contribution"
+          ],
+          "status": "direct evidence",
+          "limit": "Permission to listen doesn't by itself remove access barriers or inequalities of influence."
+        },
+        {
+          "id": "cafe_decision_boundary",
+          "text": "A host should state how the harvest can affect a decision without treating attendance as consent or representativeness.",
+          "source_ids": [
+            "worldcafe_method_official",
+            "worldcafe_principles_official"
+          ],
+          "locators": [
+            "Method: Questions and Harvest",
+            "Principles 1 and 7"
+          ],
+          "status": "interpretation",
+          "limit": "This is the atlas's practical accountability test; the pages don't specify a formal decision or representation procedure."
+        }
+      ],
+      "practical_use": {
+        "question": "What can different experiences reveal about this situation before we settle on a response?",
+        "when_useful": "There is a genuinely open question, useful diversity of experience, and a credible way to return the conversation's findings to participants and decision makers.",
+        "when_not": "An urgent operational instruction must be settled, a negotiation requires named parties' authority, or the sponsor only wants a discussion to legitimise a fixed decision.",
+        "steps": [
+          "State the open question, the decisions already fixed, and who will respond to the findings. Invite people because of relevant experience, and record whose experience will still be absent.",
+          "Check access, language, hearing, mobility, and the option to listen or contribute differently before choosing the room and table movement.",
+          "Use successive questions to uncover experience, connect differences, and identify unresolved choices. Choose table-host arrangements for this purpose rather than treating one recipe as compulsory.",
+          "Keep a visible distinction between a participant's report, a recurring theme, a disagreement, and a proposed action. Return the harvest for correction.",
+          "Publish or return a short response saying what will change, what won't, and who owns the next decision, subject to participants' agreed privacy boundaries."
+        ],
+        "failure_case": "A council advertises a friendly café about access, then reports a handful of repeated table notes as community consensus while recording neither absences nor objections.",
+        "check": "Could a participant correct the harvest and see what happened to an objection, including an objection to the sponsor's preferred option?"
+      },
+      "comparison_notes": [
+        "A World Cafe is a conversation design, not a transfer of decision rights. It can support a co-production process without establishing that co-production has occurred.",
+        "Power analysis should precede claims that an inviting room is an equal decision space. The invitation, question, and response arrangements may still be controlled elsewhere.",
+        "The source's table-host flexibility is a useful counterexample to presenting any short method recipe as the sole authentic form."
+      ],
+      "unresolved": [
+        "The Leadership Centre's embedded video and the Brown/Isaacs book have not been watched or read in full.",
+        "The official site's licence prose and linked deed aren't worded consistently. No copied assets or book extracts are included, so resolving a reproduction licence isn't needed for this original commentary and linking packet.",
+        "The fictional application has not been tested with participants; accessibility and power must be checked in the actual setting."
+      ],
+      "journey": "participation"
+    },
+    {
+      "id": "action-learning",
+      "title": "Action learning",
+      "core": {
+        "id": "lc_action-learning",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/action-learning/",
+        "title": "Action Learning",
+        "authors": [],
+        "theory_attribution_as_displayed": [
+          "Reg Revans"
+        ],
+        "date": null,
+        "date_note": "No individual article publication or modification date is visible. The copyright footer year is not an article date.",
+        "locator": "Article introduction; 'The Process'; 'Further Resources'.",
+        "accessed_utc": "2026-12-02T13:27:36Z",
+        "reading_status": "Full visible article text read; diagram and embedded video not inspected.",
+        "rights": "Footer: © 2026 The Leadership Centre. No affirmative open-content licence observed. Link and original paraphrase only.",
+        "verification_notes": "The heading names Revans as the theorist; it is not an explicit article byline. Five process bullets and the IFAL video link were inspected. No claim to have watched the video.",
+        "publisher": "Leadership Centre",
+        "author_note": "Named thinkers are theory attributions, not an established article byline."
+      },
+      "primary_sources": [
+        {
+          "id": "revans-1983-origins-nature-2011-reprint",
+          "title": "Action Learning: Its Origins and Nature",
+          "authors": [
+            "Reg Revans"
+          ],
+          "date": "1983",
+          "publication_note": "Chapter written for the 1983 first edition; inspected in Mike Pedler (ed.), Action Learning in Practice, fourth edition, Gower, 2011, pp. 5–13. The preview explicitly identifies the chapter's origin.",
+          "url": "https://api.pageplace.de/preview/DT0400.9781317185772_A26655862/preview-9781317185772_A26655862.pdf#page=34",
+          "locator": "Chapter 1, especially pp. 6–10 on recognised ignorance and problems/puzzles, and pp. 12–13 on the set and the field of action.",
+          "reading_status": "Selected chapter passages read in publisher preview; not the whole book or complete chapter.",
+          "scope_read": "Opening pp. 5–6; selected passages pp. 7–13, including the two programme criteria and discussion-versus-action distinction. Printed page numbers differ from PDF page numbers by 28.",
+          "rights": "Publisher preview states all rights reserved. No reproduction licence inferred; original paraphrase and link only.",
+          "limitations": "A founder's definition and argument, not comparative outcome evidence. Later schools of action learning need not use every condition in the same way.",
+          "inspection_level": "partial"
+        }
+      ],
+      "account": "Action learning gives a person a live problem to work on with peers, then returns the discussion to the consequences of action. The Leadership Centre lists real issues, questioning, listening, reflection, and action. Revans makes the distinction sharper: a set is not principally a marketplace of ready-made answers. Its members can help one another expose what they do not yet understand. In his account, the set and the field of action belong together; a discussion that never reaches practice does not meet his definition. This does not abolish expertise: technical knowledge may still be needed. The useful test is whether the problem-holder can name an action, undertake it with appropriate authority, and bring back evidence that might change the group's understanding. Agreement or an enjoyable meeting is not that evidence.",
+      "claims": [
+        {
+          "id": "action-learning-c1",
+          "text": "The core page combines peer inquiry with planned action on a real issue.",
+          "source_ids": [
+            "lc_action-learning"
+          ],
+          "locators": [
+            "Introduction and 'The Process'"
+          ],
+          "status": "direct evidence",
+          "limit": "This is a short practitioner description, not an effectiveness study."
+        },
+        {
+          "id": "action-learning-c2",
+          "text": "Revans requires both a questioning set and a field in which action occurs.",
+          "source_ids": [
+            "revans-1983-origins-nature-2011-reprint"
+          ],
+          "locators": [
+            "Chapter 1, pp. 12–13"
+          ],
+          "status": "direct evidence",
+          "limit": "A statement of Revans's definition, not a rule established for all later variants."
+        },
+        {
+          "id": "action-learning-c3",
+          "text": "A return meeting should examine what happened after action, including contrary evidence.",
+          "source_ids": [
+            "revans-1983-origins-nature-2011-reprint"
+          ],
+          "locators": [
+            "Chapter 1, pp. 9–10 and 12"
+          ],
+          "status": "interpretation",
+          "limit": "The proposed review procedure is an editorial application."
+        }
+      ],
+      "practical_use": {
+        "question": "What can this person actually do before the next meeting that might test the group's understanding?",
+        "when_useful": "A problem-holder faces uncertainty, can act on part of the situation, and can return to peers with consequences.",
+        "when_not": "The task already has a reliable technical answer, or the group can discuss but nobody can act. Use the relevant expertise or change the arrangement first.",
+        "steps": [
+          "Choose one live issue and identify the person who owns the next decision; distinguish what they can change from what requires another person's authority.",
+          "Let peers ask questions before offering prescriptions. Separate missing technical facts from assumptions about what is happening.",
+          "Write one bounded action, the permission it requires, an observation that would support the current explanation, and one that would challenge it.",
+          "Carry out the action, then reconvene with the observations. Record what changed in the account of the problem as well as what changed in practice."
+        ],
+        "failure_case": "The set produces an attractive recommendation, but the problem-holder cannot implement it; at the next meeting the same account is repeated as if it had been tested.",
+        "check": "Can a participant point to a completed action, an observed consequence, and a question that remains open?"
+      },
+      "comparison_notes": "Reflective practice examines how understanding changes during or after action. Action learning adds a recurring peer arrangement and, in Revans's definition, responsibility for action in the field.",
+      "unresolved": [
+        "The 1982 Origins and Growth of Action Learning and the complete 2011 edited volume were not read.",
+        "No comparative outcome study was inspected; do not promise that a set improves performance merely by following these steps.",
+        "The core article's diagram and video remain uninspected."
+      ],
+      "journey": "learning"
+    },
+    {
+      "id": "reflective-practice",
+      "title": "Reflective practice",
+      "core": {
+        "id": "lc_reflective-practice",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/reflective-practice/",
+        "title": "Reflective Practice",
+        "authors": [],
+        "theory_attribution_as_displayed": [
+          "Donald Schon"
+        ],
+        "date": null,
+        "date_note": "No individual article date is visible; the footer year identifies copyright only.",
+        "locator": "Opening explanation of reflection IN/ON action; 'Process'.",
+        "accessed_utc": "2026-12-02T13:27:36Z",
+        "reading_status": "Full visible article text read; image not inspected.",
+        "rights": "Footer: © 2026 The Leadership Centre. No affirmative open-content licence observed. Link and original paraphrase only.",
+        "verification_notes": "No explicit article byline observed. The page describes reflection-in-action as an instinctive response; Schön's own interview distinguishes it from unreflective skilled action.",
+        "publisher": "Leadership Centre",
+        "author_note": "Named thinkers are theory attributions, not an established article byline."
+      },
+      "primary_sources": [
+        {
+          "id": "schon-bennett-1996-reflective-conversation",
+          "title": "Reflective Conversation with Materials",
+          "authors": [
+            "Donald A. Schön (interviewee)",
+            "John L. Bennett (interviewer)"
+          ],
+          "date": "1996",
+          "publication_note": "Chapter 9 in Terry Winograd (ed.), Bringing Design to Software, Addison-Wesley. Stanford HCI hosts the chapter text; its header identifies © Addison-Wesley, 1996.",
+          "url": "https://hci.stanford.edu/publications/bds/9-schon.html",
+          "locator": "First Schön answer distinguishing everyday knowing-in-action from reflection; subsequent paragraphs on reflection-on-action and reflection-on-practice; later Growltiger example.",
+          "reading_status": "Full visible interview text read, including editorial introduction, captions, and suggested readings; figures themselves not inspected.",
+          "scope_read": "All visible chapter text. The 1983 and 1988 book editions listed in the chapter were not read as part of this packet.",
+          "rights": "© Addison-Wesley, 1996. No open reproduction licence observed; no figures, interview transcript, or lengthy quotation copied.",
+          "limitations": "First-person explanation illustrated by design cases, not experimental proof that any reflective exercise improves outcomes. Historical product anecdotes were not independently verified and are not used as factual evidence here.",
+          "inspection_level": "visible main text"
+        }
+      ],
+      "account": "Reflective practice is more than replaying an event or trusting experience. The Leadership Centre distinguishes reflection during action from looking back afterwards, but its description of the former as instinctive needs qualification. In his own interview, Schön separates everyday skilled knowing from the reflection that can occur when a surprise interrupts it. A practitioner notices a mismatch, interprets it, and changes what they do while the situation is still unfolding. Pausing afterwards can also expose the assumptions that framed the problem; repeated reflection can question habits of practice. A useful exercise therefore needs something that can answer back: a result, an artefact, an observation, or a user's response. A fluent retrospective story is insufficient if it leaves the original interpretation beyond challenge. The exercise below is an editorial application, not a validated protocol.",
+      "claims": [
+        {
+          "id": "reflective-practice-c1",
+          "text": "Schön distinguishes skilled knowing-in-action from reflection prompted by surprise.",
+          "source_ids": [
+            "schon-bennett-1996-reflective-conversation"
+          ],
+          "locators": [
+            "Chapter 9, first Schön answer"
+          ],
+          "status": "direct evidence",
+          "limit": "This is Schön's explanation; it should not be replaced with the core page's instinct-only description."
+        },
+        {
+          "id": "reflective-practice-c2",
+          "text": "His account also distinguishes reflection-on-action and reflection-on-practice.",
+          "source_ids": [
+            "schon-bennett-1996-reflective-conversation"
+          ],
+          "locators": [
+            "Chapter 9, paragraphs following the Figure 9.1 caption"
+          ],
+          "status": "direct evidence",
+          "limit": "The distinctions are not a claim that all reflective activity follows a fixed sequence."
+        },
+        {
+          "id": "reflective-practice-c3",
+          "text": "A debrief should allow evidence to challenge the initial framing.",
+          "source_ids": [
+            "schon-bennett-1996-reflective-conversation"
+          ],
+          "locators": [
+            "Chapter 9, discussion of reframing and the Growltiger example"
+          ],
+          "status": "interpretation",
+          "limit": "This is the packet's proposed practical use, not a tested causal finding."
+        }
+      ],
+      "practical_use": {
+        "question": "What surprised us, and what would make our first explanation less convincing?",
+        "when_useful": "A practitioner can inspect an unexpected result while acting or soon afterwards, with enough room to revise the response.",
+        "when_not": "Reflection is being used to justify a settled decision, or a review cannot admit that its initial framing was mistaken.",
+        "steps": [
+          "Name a specific surprise and retain the observation or artefact that made it visible. Separate this observation from your first explanation.",
+          "State the assumption that made the result surprising; offer at least one different interpretation.",
+          "Identify a reversible next move and what response would help distinguish the interpretations.",
+          "Review the response. Later, ask whether the same assumption appears across other cases, rather than converting one event into a universal lesson."
+        ],
+        "failure_case": "A debrief is an eloquent explanation of why the team was right; no observation is allowed to change the story.",
+        "check": "Can someone identify an observation that changed the next move or the meaning assigned to the problem?"
+      },
+      "comparison_notes": "Action learning organises peer inquiry and subsequent action. Reflective practice can occur inside one person's work and can change the framing before the action is over; a retrospective meeting is only one possible setting.",
+      "unresolved": [
+        "The Reflective Practitioner (1983) and Educating the Reflective Practitioner were not read in full; use the inspected 1996 interview for the claims here.",
+        "The core page's instinctive-response shorthand is recorded as a discrepancy, not silently attributed to Schön.",
+        "No independent outcome evaluation of the proposed exercise was undertaken."
+      ],
+      "journey": "learning"
+    },
+    {
+      "id": "learning-cycles-and-learning-styles",
+      "title": "Learning cycles and learning styles",
+      "core": {
+        "id": "lc_learning-cycles-and-learning-styles",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/learning-cycles-and-learning-styles/",
+        "title": "Learning Cycles and Learning Styles",
+        "authors": [],
+        "theory_attribution_as_displayed": [
+          "David Kolb (Learning Cycles)",
+          "Honey and Mumford (Learning Styles)"
+        ],
+        "date": null,
+        "date_note": "No individual article date is visible. Copyright 2026 does not establish publication date.",
+        "locator": "'Learning Cycles'; 'Learning Styles'; four style bullets; placeholder paragraphs below embedded videos.",
+        "accessed_utc": "2026-12-02T13:27:36Z",
+        "reading_status": "Full visible article text read; diagram and embedded videos not inspected.",
+        "rights": "Footer: © 2026 The Leadership Centre. No affirmative open-content licence observed. No diagram or questionnaire copied.",
+        "verification_notes": "The two theory attributions are headings, not clear page bylines. Two lorem-ipsum placeholder paragraphs remain visible. The article joins a learning process to a preference questionnaire; these are distinct claims.",
+        "publisher": "Leadership Centre",
+        "author_note": "Named thinkers are theory attributions, not an established article byline."
+      },
+      "primary_sources": [
+        {
+          "id": "kolb-kolb-2017-educators",
+          "title": "Experiential Learning Theory as a Guide for Experiential Educators in Higher Education",
+          "authors": [
+            "Alice Y. Kolb",
+            "David A. Kolb"
+          ],
+          "date": "2017",
+          "publication_note": "Experiential Learning & Teaching in Higher Education, 1(1), pp. 7–44. Journal metadata also available at https://nsuworks.nova.edu/elthe/vol1/iss1/7/.",
+          "url": "https://learningfromexperience.com/downloads/research-library/experiential-learning-theory-guide-for-higher-education-educators.pdf",
+          "locator": "Learning cycle and teaching around it, pp. 11–18; 'Learning Style', pp. 21–22; 'Learning Flexibility', pp. 24–25.",
+          "reading_status": "Selected sections read; not the complete 38-page article or 1984 book.",
+          "scope_read": "Four-mode integration, teaching around the cycle, rejection of fixed-trait matching as their model, and learning flexibility. The authors' claims about outcomes elsewhere in the article were not evaluated.",
+          "rights": "© 2017 Southern Utah University Press. Author-hosted public PDF; no general reproduction licence inferred. No assessment items, typology diagram, or instrument copied.",
+          "limitations": "A proponents' theoretical and practical account. It should not be mistaken for independent validation of a questionnaire or the comparative effectiveness of a course.",
+          "inspection_level": "partial"
+        },
+        {
+          "id": "pashler-etal-2008-styles-evidence",
+          "title": "Learning Styles: Concepts and Evidence",
+          "authors": [
+            "Harold Pashler",
+            "Mark McDaniel",
+            "Doug Rohrer",
+            "Robert Bjork"
+          ],
+          "date": "2008",
+          "publication_note": "Psychological Science in the Public Interest, 9(3), pp. 105–119; DOI 10.1111/j.1539-6053.2009.01038.x. The journal issue is dated 2008; the DOI and author-hosted filename contain 2009.",
+          "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/Pashler_McDaniel_Rohrer_Bjork_2009_PSPI.pdf",
+          "locator": "'Existence of Study Preferences' and 'The Learning-Styles Hypothesis', pp. 108–109; 'Interactions as the Key Test', pp. 109–110; appropriate-method negative studies, p. 112; conclusions, pp. 116–117.",
+          "reading_status": "Selected definitions, evidence criteria, empirical-study discussion, and conclusions read; not all intervening discussion or references.",
+          "scope_read": "The distinction between expressed preference and an instructional matching benefit; necessary interaction design; qualified negative conclusions.",
+          "rights": "Author-laboratory public copy of a copyrighted journal paper. No open reproduction licence inferred; link and original paraphrase only.",
+          "limitations": "A dated evidence assessment, not a claim that preferences do not exist or that every conceivable style model has been disproved. Its criteria require assessment of a particular classification and intervention.",
+          "inspection_level": "partial"
+        },
+        {
+          "id": "massa-mayer-2006-ati",
+          "title": "Testing the ATI hypothesis: Should multimedia instruction accommodate verbalizer-visualizer cognitive style?",
+          "authors": [
+            "Laura J. Massa",
+            "Richard E. Mayer"
+          ],
+          "date": "2006",
+          "publication_note": "Learning and Individual Differences, 16, pp. 321–335; DOI 10.1016/j.lindif.2006.10.001.",
+          "url": "https://doi.org/10.1016/j.lindif.2006.10.001",
+          "access_url": "https://people.cs.vt.edu/~shaffer/CS6604S15/Papers/Validity_2006.pdf",
+          "locator": "Abstract, p. 321; discussion §§5.1–5.2, pp. 333–334.",
+          "reading_status": "Abstract and specified discussion sections read from a university-hosted paper copy; not all methods/results tables.",
+          "scope_read": "Three electronics-lesson experiments and the stated limit of generalising from their verbal/pictorial help-screen design.",
+          "rights": "© 2006 Elsevier Inc., all rights reserved. University-hosted reading copy is not a general reuse licence; no paper text or tables copied.",
+          "limitations": "These experiments concern verbalizer/visualizer measures and an electronics lesson. They do not directly test Honey and Mumford's four labels, every Kolb instrument, or all teaching adaptations.",
+          "inspection_level": "partial"
+        }
+      ],
+      "account": "A learning cycle can organise a sequence without classifying a learner. The Leadership Centre combines Kolb's experiential process with Honey and Mumford's preference labels, so the claims need separating. Kolb and Kolb's later account integrates experience, reflection, conceptualisation, and experimentation; they explicitly distinguish flexibility from fixed-trait matching. Preference is a different matter from instructional benefit. Pashler and colleagues specify the comparison needed to establish a matching claim: differently classified learners, random allocation, alternative methods, and a common outcome measure. Massa and Mayer's electronics-lesson experiments found no support for matching verbal or pictorial help to the assessed styles; that narrow result does not disprove all adaptations. For a practitioner, the cycle supplies design questions. It does not establish that a questionnaire tells each person how they must be taught.",
+      "claims": [
+        {
+          "id": "learning-cycles-and-learning-styles-c1",
+          "text": "The core page joins Kolb's process to Honey and Mumford's preference categories.",
+          "source_ids": [
+            "lc_learning-cycles-and-learning-styles"
+          ],
+          "locators": [
+            "'Learning Cycles' and 'Learning Styles'"
+          ],
+          "status": "direct evidence",
+          "limit": "The page supplies no outcome study validating instructional matching."
+        },
+        {
+          "id": "learning-cycles-and-learning-styles-c2",
+          "text": "Kolb and Kolb distinguish flexible use of learning modes from fixed-trait matching.",
+          "source_ids": [
+            "kolb-kolb-2017-educators"
+          ],
+          "locators": [
+            "pp. 21–22 and 24–25"
+          ],
+          "status": "direct evidence",
+          "limit": "This is their model's stated position, not independent proof of its effectiveness."
+        },
+        {
+          "id": "learning-cycles-and-learning-styles-c3",
+          "text": "Expressed preference alone does not demonstrate a benefit from matched instruction.",
+          "source_ids": [
+            "pashler-etal-2008-styles-evidence"
+          ],
+          "locators": [
+            "pp. 108–110"
+          ],
+          "status": "direct evidence",
+          "limit": "The claim concerns evidence for an instructional prescription; it does not deny preferences."
+        },
+        {
+          "id": "learning-cycles-and-learning-styles-c4",
+          "text": "Massa and Mayer found no matching advantage in their electronics-lesson experiments.",
+          "source_ids": [
+            "massa-mayer-2006-ati"
+          ],
+          "locators": [
+            "§5.2, pp. 333–334"
+          ],
+          "status": "direct evidence",
+          "limit": "Task, participants, measures, and implementations bound the finding; it is not a universal result about every model."
+        }
+      ],
+      "practical_use": {
+        "question": "What opportunities will everyone have to experience, inspect, explain, and try the task again?",
+        "when_useful": "Designing a learning sequence that currently stops at an experience, a discussion, a lecture, or an unexamined attempt.",
+        "when_not": "A label is being used to restrict access to activities or to replace assessment of the actual task, prior knowledge, or access requirements.",
+        "steps": [
+          "Specify an observable task the learner should be able to perform; keep its success criteria the same across the learning activities.",
+          "Offer a relevant experience or worked case, then ask learners to record observations before supplying an explanation.",
+          "Compare those observations with a concept and at least one alternative explanation; make the reasoning inspectable.",
+          "Let learners try a revised approach, then assess transfer with the stated criteria. Review which activity helped and which needs changing without assigning permanent learner types."
+        ],
+        "failure_case": "A trainer sorts people into four types, gives each a preferred activity, and treats satisfaction with the session as proof of better learning.",
+        "check": "Can learners perform the intended task, and has that been assessed independently of how much they liked the format?"
+      },
+      "comparison_notes": "A cycle is a process proposal; a style questionnaire is an assessment; matching is a causal instructional claim. Evidence for one does not establish the other two. Kolb and Kolb also dispute treating their dynamic model as fixed-trait matching.",
+      "unresolved": [
+        "Honey and Mumford's original questionnaire and manual were not inspected; no instrument items are reproduced.",
+        "Kolb's 1984 chapter was located on the author's site but was image-only in the available retrieval; it was not read and is not the evidence used here.",
+        "This is not an up-to-date systematic review of every learning-style intervention. The dated evidence sources and their scopes remain explicit.",
+        "Two lorem-ipsum paragraphs remain in the core page, and its videos and diagrams were not inspected."
+      ],
+      "journey": "learning"
+    },
+    {
+      "id": "maslows-hierarchy-of-needs",
+      "title": "Maslow's hierarchy of needs",
+      "core": {
+        "id": "lc_maslows-hierarchy-of-needs",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/maslows-hierarchy-of-needs/",
+        "title": "Maslow's Hierarchy of Needs: A Theory of Human Motivation",
+        "authors": [],
+        "theory_attribution_as_displayed": [
+          "Abraham Maslow"
+        ],
+        "date": null,
+        "date_note": "No individual article date is visible. Footer copyright year is not publication evidence.",
+        "locator": "Opening account of deficit needs and movement to self-actualisation.",
+        "accessed_utc": "2026-12-02T13:27:36Z",
+        "reading_status": "Full visible article text read; pyramid image and embedded MACAT video not inspected.",
+        "rights": "Footer: © 2026 The Leadership Centre. No affirmative open-content licence observed. No pyramid or video copied.",
+        "verification_notes": "No explicit article byline observed. The successive-fulfilment wording is stronger than Maslow's own qualifications about relative satisfaction and exceptions.",
+        "publisher": "Leadership Centre",
+        "author_note": "Named thinkers are theory attributions, not an established article byline."
+      },
+      "primary_sources": [
+        {
+          "id": "maslow-1943-motivation",
+          "title": "A Theory of Human Motivation",
+          "authors": [
+            "A. H. Maslow"
+          ],
+          "date": "1943",
+          "publication_note": "Psychological Review, 50, pp. 370–396. York University's Classics in the History of Psychology transcription identifies the original publication and an August 2000 web posting.",
+          "url": "https://psychclassics.yorku.ca/Maslow/motivation.htm",
+          "locator": "I. Introduction, pp. 370–372; III. Further Characteristics of the Basic Needs, especially 'The degree of fixity' and 'Degree of relative satisfaction', pp. 386–389; summary, pp. 394–396.",
+          "reading_status": "Selected main-text sections and relevant notes read; not a full-paper or bibliography inspection.",
+          "scope_read": "Theory's provisional status and clinical basis; exceptions to ordering; simultaneous partial satisfaction; summary limitations. Selected basic-needs passages were also inspected.",
+          "rights": "University-hosted historical transcription. No current reproduction licence or jurisdiction-specific public-domain conclusion established; original paraphrase and link only.",
+          "limitations": "A historical theoretical proposal drawing heavily on clinical experience, not a validated workplace diagnostic, universal sequence, or current clinical guidance. Historical pathologising claims are not adopted here.",
+          "inspection_level": "partial"
+        }
+      ],
+      "account": "The Leadership Centre presents needs as a succession: once a lower deficit is met, attention moves upwards. Maslow's 1943 paper is less rigid. It proposes a hierarchy of relative priority, but explicitly allows exceptions and simultaneous partial satisfaction. It also presents a research programme, drawing heavily on clinical experience, rather than a settled predictive law. That changes a practitioner's use of it. Instead of placing a person on a pyramid, ask what conditions are making a particular activity difficult, and let the person challenge the categories. A change in working arrangements may matter more than a motivational explanation. This account does not validate a universal hierarchy or infer someone's motives from their behaviour. The questions below use the framework as a prompt for inquiry, not a diagnostic or an eligibility rule.",
+      "claims": [
+        {
+          "id": "maslows-hierarchy-of-needs-c1",
+          "text": "Maslow explicitly qualifies the order and rejects an all-or-none progression.",
+          "source_ids": [
+            "maslow-1943-motivation"
+          ],
+          "locators": [
+            "III, 'The degree of fixity' and 'Degree of relative satisfaction', pp. 386–389"
+          ],
+          "status": "direct evidence",
+          "limit": "These qualifications do not validate the hierarchy; they correct an over-rigid rendition of his proposal."
+        },
+        {
+          "id": "maslows-hierarchy-of-needs-c2",
+          "text": "He describes the theory as a programme for future research with limited sound data.",
+          "source_ids": [
+            "maslow-1943-motivation"
+          ],
+          "locators": [
+            "I. Introduction, pp. 370–372"
+          ],
+          "status": "direct evidence",
+          "limit": "A statement of the proposal's 1943 status, not a review of all subsequent research."
+        },
+        {
+          "id": "maslows-hierarchy-of-needs-c3",
+          "text": "Use needs as questions about conditions, rather than assigning a person a level.",
+          "source_ids": [
+            "maslow-1943-motivation"
+          ],
+          "locators": [
+            "III, exceptions and partial satisfaction, pp. 386–389"
+          ],
+          "status": "interpretation",
+          "limit": "This is an editorial safeguard for the exercise, not a tested Maslovian intervention."
+        }
+      ],
+      "practical_use": {
+        "question": "What practical condition is obstructing this activity, according to the person concerned?",
+        "when_useful": "A group is explaining low participation or apparent disengagement solely as an attitude, without examining working conditions.",
+        "when_not": "The framework is being used to diagnose a person, rank service eligibility, or claim that creativity and learning are impossible until every lower need is fully met.",
+        "steps": [
+          "Describe the activity and the observed difficulty without assigning a motive or a position on a hierarchy.",
+          "Invite the person to identify conditions that would make participation easier; allow them to decline personal disclosure and to reject the categories.",
+          "Distinguish a practical constraint the organisation can change from an interpretation of the person's inner state.",
+          "Change one feasible condition, then review participation and the person's account. Do not treat improvement as proof that the whole hierarchy is true."
+        ],
+        "failure_case": "A manager infers that someone cannot pursue meaningful work until a lower category is completely satisfied, and withholds an opportunity the person wanted.",
+        "check": "Did the person's own explanation change the proposed action, and was a practical condition actually addressed?"
+      },
+      "comparison_notes": "The learning cycle organises activities; the needs framework raises questions about conditions. Neither supplies a justified permanent learner label or a direct reading of another person's motives.",
+      "unresolved": [
+        "No comprehensive subsequent validation or cross-cultural evidence review was undertaken.",
+        "The core page's pyramid image and MACAT video remain uninspected.",
+        "The historical paper's clinical and cultural assertions are not adopted as contemporary diagnoses or general laws."
+      ],
+      "journey": "learning"
+    },
+    {
+      "id": "the-strength-of-weak-ties",
+      "title": "The strength of weak ties",
+      "core": {
+        "id": "lc_the-strength-of-weak-ties",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/the-strength-of-weak-ties/",
+        "title": "The Strength of Weak Ties",
+        "authors": [],
+        "date": null,
+        "date_note": "No article date is shown in the visible prose. The 2026 footer is not publication-date evidence. The named theorist is not treated as the article's byline.",
+        "locator": "Article heading; opening account of finding work; Strong Ties and Weak Ties paragraphs",
+        "accessed_utc": "2026-12-02T13:27:58Z",
+        "reading_status": "Complete visible article prose read; images and embedded video not used as evidence",
+        "rights": "Footer identifies the Leadership Centre. No affirmative open-content licence observed; link and original paraphrase only.",
+        "verification_notes": "Actual destination read. The catalogue description was not used. The video was not played and is not represented as reviewed.",
+        "publisher": "Leadership Centre",
+        "theory_attribution_as_displayed": [
+          "Mark Granovetter"
+        ],
+        "author_note": "Named thinkers are theory attributions, not an established article byline."
+      },
+      "primary_sources": [
+        {
+          "id": "granovetter_1973_weak_ties",
+          "title": "The Strength of Weak Ties",
+          "authors": [
+            "Mark S. Granovetter"
+          ],
+          "date": "1973-05-01",
+          "url": "https://cpi.stanford.edu/_media/pdf/Reference%20Media/Granovetter_1973_Social%20Networks.pdf",
+          "canonical_url": "https://doi.org/10.1086/225469",
+          "locator": "American Journal of Sociology 78(6), pp. 1360–1380; inspected pp. 1360–1361, 1364–1365, and 1373",
+          "reading_status": "Partial primary reading",
+          "scope_read": "Publisher abstract plus indexed text from the Stanford-hosted paper: strength definition and footnotes, bridge/local-bridge argument, and opening community-organisation discussion. Full PDF was not visually readable through the available tools.",
+          "rights": "Copyright 1973 University of Chicago. Hosted scan includes restrictive JSTOR terms. No full text or diagrams copied into this packet; redistribution rights not established.",
+          "limitations": "The bridge argument is conditional, and the paper initially assumes positive, symmetric ties. Selected sections do not constitute a full-paper review.",
+          "inspection_level": "partial"
+        },
+        {
+          "id": "rajkumar_et_al_2022_weak_ties",
+          "title": "A causal test of the strength of weak ties",
+          "authors": [
+            "Karthik Rajkumar",
+            "Guillaume Saint-Jacques",
+            "Iavor Bojinov",
+            "Erik Brynjolfsson",
+            "Sinan Aral"
+          ],
+          "date": "2022-09-16",
+          "date_note": "Print issue date; institutional record also gives online publication 15 September 2022.",
+          "url": "https://ide.mit.edu/wp-content/uploads/2022/09/abl4476.pdf",
+          "canonical_url": "https://doi.org/10.1126/science.abl4476",
+          "locator": "Science 377(6612), pp. 1304–1310; results and measurement pp. 1305–1309; generalisation and interference limits pp. 1309–1310",
+          "reading_status": "Main paper text read",
+          "scope_read": "All seven printed pages' article text and extracted figure captions read. Visual charts, supplementary methods/tables, replication code, and individual-level data were not independently inspected or reproduced. Preceding unrelated article residue on p. 1304 excluded.",
+          "rights": "Copyright 2022 authors; exclusive licensee AAAS, some rights reserved. MIT-hosted author/institutional copy read; no paper, charts, or data reproduced.",
+          "limitations": "Recommendation experiments and instrumental-variable estimates concern exposed LinkedIn users. Industry heterogeneity is measured using job applications because follow-up was insufficient for long-term transmissions. Supplementary assumptions and replication were not independently audited.",
+          "inspection_level": "visible main text"
+        }
+      ],
+      "account": "The Leadership Centre presents weak ties as connections beyond the close circles whose members often know the same people. Granovetter's inspected argument makes the structural qualification explicit: weak ties are not automatically bridges. A contact matters here when it connects otherwise separated circles, rather than merely adding another name. His initial model also assumes positive, symmetric relationships. A later LinkedIn study complicates any rule to seek the weakest possible connection. Rajkumar and colleagues distinguish mutual-friend structure from messaging intensity and report different patterns for those measures. Their industry comparison concerns job applications, not demonstrated long-term job transmissions. For a public-service partnership, the useful question is which necessary knowledge is missing from the current circle, and who can open a route to it. Neither paper establishes that an acquaintance will share reliable knowledge, possess decision authority, or improve a local partnership's outcomes.",
+      "claims": [
+        {
+          "id": "weak_ties_core",
+          "text": "The core page contrasts overlapping close circles with weak connections that can bridge circles.",
+          "source_ids": [
+            "lc_the-strength-of-weak-ties"
+          ],
+          "locators": [
+            "Strong Ties and Weak Ties paragraphs"
+          ],
+          "status": "direct evidence",
+          "limit": "A short introductory account, not evidence that every weak tie is useful."
+        },
+        {
+          "id": "weak_ties_bridge_condition",
+          "text": "The inspected original explicitly distinguishes a weak tie from a bridge and states model assumptions.",
+          "source_ids": [
+            "granovetter_1973_weak_ties"
+          ],
+          "locators": [
+            "pp. 1361 and 1364–1365"
+          ],
+          "status": "direct evidence",
+          "limit": "Selected sections; the model's conditional statements are not universal empirical laws."
+        },
+        {
+          "id": "weak_ties_outcome_limit",
+          "text": "The later paper limits its industry comparison to applications and separates two measures of tie strength.",
+          "source_ids": [
+            "rajkumar_et_al_2022_weak_ties"
+          ],
+          "locators": [
+            "pp. 1309–1310"
+          ],
+          "status": "direct evidence",
+          "limit": "No direct inference to public-service collaboration, trust, or delivery outcomes."
+        }
+      ],
+      "practical_use": {
+        "authorship": "Original editorial exercise; untested fictional application",
+        "question": "Who can connect this service team to knowledge it cannot currently reach?",
+        "when_useful": "The same contacts keep supplying the same account of a recurring service problem.",
+        "when_not": "The missing requirement is a legal decision, reliable capacity, or a trusted continuing relationship rather than a new information route.",
+        "steps": [
+          "Name one unanswered practical question.",
+          "List the circles already represented.",
+          "Find a willing contact outside those circles and ask who has direct experience.",
+          "Check the new information before changing the service."
+        ],
+        "failure_case": "A fictional team adds many contacts who all attend the same meetings; its missing frontline knowledge remains missing.",
+        "check": "Can the team show a new, checked information route rather than a larger contact count?"
+      },
+      "comparison_notes": "Weak ties describe access between circles. A community of practice concerns sustained joint learning; a one-off introduction does not establish it.",
+      "unresolved": [
+        "Full 1973 paper and embedded core-page media remain unreviewed.",
+        "No local public-service outcome test of the proposed exercise has been conducted.",
+        "The 2022 supplementary materials and empirical replication remain unreviewed."
+      ],
+      "journey": "collective-action"
+    },
+    {
+      "id": "communities-of-practice",
+      "title": "Communities of practice",
+      "core": {
+        "id": "lc_communities-of-practice",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/communities-of-practice/",
+        "title": "Communities of Practice",
+        "authors": [],
+        "date": null,
+        "date_note": "No article date or article byline is shown in visible prose; the theorists named below the heading are attribution, not verified authorship.",
+        "locator": "Opening explanation, Life Cycle of a CoP heading, and Further Resources",
+        "accessed_utc": "2026-12-02T13:27:58Z",
+        "reading_status": "Complete visible article prose read; life-cycle graphic and linked brochure not inspected",
+        "rights": "Footer identifies the Leadership Centre. No affirmative open-content licence observed; original paraphrase and links only.",
+        "verification_notes": "Core page describes informal sharing and points to a patient-safety brochure. The brochure was not read and no effectiveness claim is taken from its existence.",
+        "publisher": "Leadership Centre",
+        "theory_attribution_as_displayed": [
+          "Jean Lave",
+          "Etienne Wenger"
+        ],
+        "author_note": "Named thinkers are theory attributions, not an established article byline."
+      },
+      "primary_sources": [
+        {
+          "id": "wenger_trayner_2015_introduction",
+          "title": "An introduction to communities of practice: a brief overview of the concept and its uses",
+          "authors": [
+            "Etienne Wenger-Trayner",
+            "Beverly Wenger-Trayner"
+          ],
+          "date": "2015-06",
+          "date_note": "Page labels June 2015 and supplies a 2015 citation. The current page also contains later reading references; no separate revision date verified.",
+          "url": "https://wenger-trayner.dreamhosters.com/introduction-to-communities-of-practice/",
+          "locator": "What are communities of practice?; Where does the concept come from?; Myths about communities of practice",
+          "reading_status": "Full author introduction read",
+          "scope_read": "Complete current HTML article body, examples, myths, and reading list read. Linked books, guidebook, and patient-safety material not read.",
+          "rights": "Author website with no affirmative reproduction licence observed in inspected article text. Cite and link; no copied article, diagram, or book content included.",
+          "limitations": "An author explanation of the concept and its uses; not an independent causal evaluation. Its 2015 date does not establish that today's HTML is an unchanged 2015 edition.",
+          "inspection_level": "visible main text"
+        }
+      ],
+      "account": "The core page describes learning around matters that participants care about and sharing know-how across formal structures. Wenger-Trayner's author introduction gives a more discriminating test: a shared domain, relationships through which people learn together, and a developing repertoire of practice must combine. A mailing list, a job title, or an engaging meeting is insufficient by itself. The introduction also corrects an easy over-reading of informality: communities can be formally supported and can need cultivation. Their work may produce new practices rather than simply circulate existing information. For a service team, this suggests starting with a recurring problem practitioners genuinely need to handle and checking whether their joint work changes what they do afterwards. The label gives no assurance of participation or quality. Differences need to remain discussable, and a community does not replace the teams and networks that perform other necessary work.",
+      "claims": [
+        {
+          "id": "cop_three_elements",
+          "text": "The author introduction requires a domain, community interaction, and shared practice in combination.",
+          "source_ids": [
+            "wenger_trayner_2015_introduction"
+          ],
+          "locators": [
+            "What are communities of practice?"
+          ],
+          "status": "direct evidence",
+          "limit": "A conceptual test, not a validated score or outcome guarantee."
+        },
+        {
+          "id": "cop_formality",
+          "text": "The introduction rejects the claim that a genuine community must always be informal or self-organising.",
+          "source_ids": [
+            "wenger_trayner_2015_introduction"
+          ],
+          "locators": [
+            "Myths about communities of practice"
+          ],
+          "status": "direct evidence",
+          "limit": "Formal recognition alone does not create a community."
+        },
+        {
+          "id": "cop_practice_test",
+          "text": "Checking changes in practice is a more useful local exercise than treating forum membership as success.",
+          "source_ids": [
+            "wenger_trayner_2015_introduction"
+          ],
+          "locators": [
+            "What are communities of practice?; Myths: measurement and technology"
+          ],
+          "status": "interpretation",
+          "limit": "This packet's editorial application; not a tested evaluation design."
+        }
+      ],
+      "practical_use": {
+        "authorship": "Original editorial exercise; untested fictional application",
+        "question": "What do members need to learn together, and what would they do differently afterwards?",
+        "when_useful": "Practitioners repeatedly face a related problem and can compare experience over time.",
+        "when_not": "The immediate need is a single authorised decision or a fixed delivery team's accountable work.",
+        "steps": [
+          "Choose one recurring practice problem with members.",
+          "Bring contrasting anonymised examples.",
+          "Try one agreed change between meetings.",
+          "Return with what happened and revise the shared resource."
+        ],
+        "failure_case": "A fictional forum grows its mailing list while members never bring cases or test changes.",
+        "check": "Can members identify a specific practice they changed and challenge accounts that do not fit?"
+      },
+      "comparison_notes": "The core's informal knowledge-sharing emphasis is narrower than the author introduction, which includes formal cultivation, innovation, and disagreement.",
+      "unresolved": [
+        "The core page's life-cycle graphic, linked patient-safety brochure, and cited books remain unread.",
+        "No independent learner or practitioner validation of this exercise has occurred."
+      ],
+      "journey": "collective-action"
+    },
+    {
+      "id": "adaptive-leadership",
+      "title": "Adaptive leadership",
+      "core": {
+        "id": "lc_adaptive-leadership",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/adaptive-leadership/",
+        "title": "Adaptive Leadership",
+        "authors": [],
+        "date": null,
+        "date_note": "Visible page names Heifetz without a byline or article date. The 2026 footer is not the date of this account or of the theory.",
+        "locator": "Technical and Adaptive Challenges paragraphs; going to the balcony and managing hungers paragraph",
+        "accessed_utc": "2026-12-02T13:27:58Z",
+        "reading_status": "Complete visible article prose read",
+        "rights": "Footer identifies the Leadership Centre; no affirmative open-content licence observed. Original paraphrase and links only.",
+        "verification_notes": "The page's two selected components are not treated as a complete account of Heifetz and Laurie's later-inspected six principles.",
+        "publisher": "Leadership Centre",
+        "theory_attribution_as_displayed": [
+          "Heifetz"
+        ],
+        "author_note": "Named thinkers are theory attributions, not an established article byline."
+      },
+      "primary_sources": [
+        {
+          "id": "heifetz_laurie_1997_work",
+          "title": "The work of leadership",
+          "authors": [
+            "Ronald A. Heifetz",
+            "Donald L. Laurie"
+          ],
+          "date": "1997-01",
+          "date_note": "January–February 1997, Harvard Business Review 75(1), pp. 124–134, verified against PubMed PMID10174450. The publisher's December 2001 page is a later version, not this original date.",
+          "url": "https://center-for-leadership.org/wp-content/uploads/2016/09/4_WorkLeadership.pdf",
+          "bibliographic_url": "https://pubmed.ncbi.nlm.nih.gov/10174450/",
+          "locator": "Get on the Balcony p. 125; Identify the Adaptive Challenge p. 126; Regulate Distress p. 127; Maintain Disciplined Attention p. 128; closing discussion p. 134",
+          "reading_status": "Partial primary reading",
+          "scope_read": "Bibliographic abstract read plus indexed primary text from the specified printed pages. The PDF parser returned no text and screenshot tools supplied no inspectable image, so neither full-paper nor visual reading is claimed.",
+          "rights": "Harvard Business Review original on a public leadership-centre host. Reproduction permission not verified; no paper, illustration, or table reproduced.",
+          "limitations": "The article offers experienced-based leadership principles and cases, not a controlled effectiveness trial. Selected pages do not establish all arguments or risks in the complete paper.",
+          "inspection_level": "partial"
+        }
+      ],
+      "account": "The Leadership Centre contrasts challenges addressable with existing expertise and challenges requiring work beyond familiar responses. Its two highlighted moves are stepping back to see patterns and managing the leader's desire for control. The inspected Heifetz–Laurie text sharpens the distinction: adaptive work involves changes in values, habits, relationships, and priorities that those affected must undertake. A technical component can still need skilled expert work. Their account asks who must change, what people might lose, and which conflicts reveal the work being avoided. The paper offers six principles, including pacing distress and maintaining attention, rather than only the core page's pair. Applied to a service redesign, this means separating the repair an expert can deliver from the continuing changes the people involved must work through. It does not justify withholding necessary expertise or manufacturing distress. This practical use is an editorial application of a partly read source, not an effectiveness claim.",
+      "claims": [
+        {
+          "id": "adaptive_core_pair",
+          "text": "The core highlights stepping back to see the whole situation and managing a leader's need for control.",
+          "source_ids": [
+            "lc_adaptive-leadership"
+          ],
+          "locators": [
+            "Final explanatory paragraph"
+          ],
+          "status": "direct evidence",
+          "limit": "Two selected moves, not a complete primary-source method."
+        },
+        {
+          "id": "adaptive_changes",
+          "text": "The inspected primary text locates adaptive work in changes to values, practices, relationships, and responsibilities.",
+          "source_ids": [
+            "heifetz_laurie_1997_work"
+          ],
+          "locators": [
+            "p. 126 and closing p. 134; bibliographic abstract"
+          ],
+          "status": "direct evidence",
+          "limit": "Do not classify every unfamiliar task as adaptive."
+        },
+        {
+          "id": "adaptive_distress",
+          "text": "The primary account asks leaders to pace work so that people are neither protected from all pressure nor overwhelmed.",
+          "source_ids": [
+            "heifetz_laurie_1997_work"
+          ],
+          "locators": [
+            "Regulate Distress, p. 127"
+          ],
+          "status": "direct evidence",
+          "limit": "Not a permission to impose harm; no local intervention has been evaluated here."
+        }
+      ],
+      "practical_use": {
+        "authorship": "Original editorial exercise; untested fictional application",
+        "question": "Which part can expertise repair, and which part requires people to change their work?",
+        "when_useful": "A technical repair repeatedly leaves a conflict about responsibilities or priorities unresolved.",
+        "when_not": "Urgent expert action is required and delay would simply leave a known defect untreated.",
+        "steps": [
+          "Name the expert repair and its owner.",
+          "Name a separate unresolved change in everyday work.",
+          "Ask those affected what they stand to lose.",
+          "Try a bounded change and review its effects together."
+        ],
+        "failure_case": "A fictional manager calls a faulty referral form an adaptive challenge and delays fixing it.",
+        "check": "Does the diagnosis preserve necessary expert action while naming who must learn or negotiate what?"
+      },
+      "comparison_notes": "Unlike weak-tie analysis, this account asks what learning and losses the work entails. A new contact alone cannot do that adaptive work for others.",
+      "unresolved": [
+        "Full primary paper, original 1994 book, and later versions were not read.",
+        "No independent empirical assessment of these leadership principles or local exercise was conducted."
+      ],
+      "journey": "collective-action"
+    },
+    {
+      "id": "cultural-theory-and-clumsy-solutions",
+      "title": "Cultural theory and clumsy solutions",
+      "core": {
+        "id": "lc_cultural-theory-and-clumsy-solutions",
+        "url": "https://www.leadershipcentre.org.uk/artofchangemaking/theory/cultural-theory-and-clumsy-solutions/",
+        "title": "Cultural Theory and Clumsy Solutions",
+        "authors": [],
+        "date": null,
+        "date_note": "No visible article date or byline. Named theorists are attribution; no first-use or origin date inferred.",
+        "locator": "Cultural Theory paragraphs and four named orientations; Clumsy Solutions paragraph",
+        "accessed_utc": "2026-12-02T13:27:58Z",
+        "reading_status": "Complete visible article prose read; embedded RSA conversation not played",
+        "rights": "Footer identifies the Leadership Centre. No affirmative open-content licence observed. Original paraphrase and links only.",
+        "verification_notes": "The prose spells Thomson once while the heading names Michael Thompson. This spelling was not used to create a new author identity. Embedded interview remains unreviewed.",
+        "publisher": "Leadership Centre",
+        "theory_attribution_as_displayed": [
+          "Douglas and Thompson",
+          "Michael Thompson"
+        ],
+        "author_note": "Named thinkers are theory attributions, not an established article byline."
+      },
+      "primary_sources": [
+        {
+          "id": "verweij_2022_2023_retrospective",
+          "title": "Clumsy solutions and climate change: A retrospective",
+          "authors": [
+            "Marco Verweij"
+          ],
+          "date": "2022-10-27",
+          "date_note": "First online publication 27 October 2022; citation issue is WIREs Climate Change 14(1), e804 (2023). This retrospective date is not an origin date for cultural theory or clumsy solutions.",
+          "url": "https://wires.onlinelibrary.wiley.com/doi/10.1002/wcc.804",
+          "locator": "Section 2 and 2.1; final paragraphs of section 3; section 4; endnotes 4–5",
+          "reading_status": "Full article body read",
+          "scope_read": "Current HTML article body, abstract, conclusion, endnotes, and author/data statements read. Cited climate studies and the older 2006 paper were not independently read in full.",
+          "rights": "Publisher labels Open Access. A specific reuse licence was not verified in the inspected text; this packet still includes only original paraphrase and links.",
+          "limitations": "An originating author's retrospective assessment, not independent validation of all claims. Climate-governance examples do not establish a universal design rule or current policy facts. The author acknowledges that combining perspectives need not succeed and that conscious design/maintenance requires further research.",
+          "inspection_level": "visible main text"
+        }
+      ],
+      "account": "The Leadership Centre sets out four contrasting orientations towards social organisation and describes the search for responses that engage more than one of them. Verweij's retrospective makes clumsiness a challenge to a single governing rationale. Its hypothesis is that successful responses to complex issues combine all four ways of organising, while each alone misses something the others see. This is not an instruction to split every difference. Agreement on one action can rest on different reasons, while argument continues about consequences. The author explicitly says that not every combination works, that stakeholders need not all endorse it, and that some can lose materially. A service partnership can therefore use the account to expose arguments absent from its preferred proposal and develop an option they genuinely change. Labelling people as fixed types would obscure the institutional relations the theory addresses. The exercise remains a proposal for inquiry; the retrospective says that reliable conscious design and maintenance of clumsy arrangements needs more research.",
+      "claims": [
+        {
+          "id": "clumsy_core_plurality",
+          "text": "The core contrasts hierarchical, egalitarian, individualistic, and fatalistic orientations.",
+          "source_ids": [
+            "lc_cultural-theory-and-clumsy-solutions"
+          ],
+          "locators": [
+            "Cultural Theory paragraphs"
+          ],
+          "status": "direct evidence",
+          "limit": "The page is an introductory typology, not a diagnosis of particular people."
+        },
+        {
+          "id": "clumsy_no_guarantee",
+          "text": "The retrospective explicitly rejects guaranteed success, unanimous endorsement, and material benefit for every actor.",
+          "source_ids": [
+            "verweij_2022_2023_retrospective"
+          ],
+          "locators": [
+            "Section 2.1"
+          ],
+          "status": "direct evidence",
+          "limit": "These are qualifications within the author's theory, not an independent effectiveness evaluation."
+        },
+        {
+          "id": "clumsy_design_limit",
+          "text": "The author identifies a continuing research gap in consciously designing and maintaining clumsy arrangements.",
+          "source_ids": [
+            "verweij_2022_2023_retrospective"
+          ],
+          "locators": [
+            "Section 4, final paragraphs"
+          ],
+          "status": "direct evidence",
+          "limit": "Do not present this editorial exercise as a validated design method."
+        }
+      ],
+      "practical_use": {
+        "authorship": "Original editorial exercise; untested fictional application",
+        "question": "Which serious argument would change the preferred proposal if it were heard?",
+        "when_useful": "A contested service proposal repeatedly advances one rationale while treating others as obstacles.",
+        "when_not": "A typology would substitute for hearing affected people or obscure an immediate, evidenced duty to act.",
+        "steps": [
+          "State the preferred proposal and its rationale.",
+          "Find an absent argument in participants' own words.",
+          "Develop a changed option and record who may lose.",
+          "Keep disagreement visible when testing the option."
+        ],
+        "failure_case": "A fictional partnership collects four labelled opinions, then adopts its original proposal unchanged.",
+        "check": "Can participants show what the neglected argument changed, without claiming consensus or guaranteed success?"
+      },
+      "comparison_notes": "A compromise divides concessions. This account asks whether different governing rationales actually alter the response, with consequences still open to dispute.",
+      "unresolved": [
+        "Older 2006 original paper located through publisher metadata/abstract but not read in full: https://onlinelibrary.wiley.com/doi/10.1111/j.1540-8159.2005.09566.x-i1 .",
+        "Embedded RSA discussion remains unreviewed.",
+        "No independent appraisal of the retrospective's climate-policy predictions or local exercise has been conducted."
+      ],
+      "journey": "collective-action"
+    }
+  ],
+  "reading_counts": {
+    "core_visible_prose": 12,
+    "separate_primary_sources": 17,
+    "primary_visible_main_texts": 8,
+    "primary_partial_inspections": 9,
+    "note": "Visible main text excludes uninspected figures, supplements, linked works, or embedded recordings; it does not mean a whole book was read."
+  }
+}

@@ -21,7 +21,7 @@ async function main() {
         const mime = { '.html': 'text/html', '.js': 'application/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp' };
         res.setHeader('Content-Type', mime[path.extname(file)] || 'application/octet-stream');
         res.end(fs.readFileSync(file));
-      } catch { res.writeHead(404); res.end(); }
+      } catch { res.writeHead(404, { 'Content-Type': 'text/html' }); res.end(fs.readFileSync(path.join(root, '404.html'))); }
     });
     await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
     base = 'http://127.0.0.1:' + server.address().port;
@@ -93,6 +93,35 @@ async function main() {
   await page.goto(base + '/');
   assert.equal(await page.locator('.atlas-finder #homeMetrics .metric').count(), 4);
   await plain.close();
+  const missing = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const missingPage = await missing.newPage();
+  const missingErrors = [];
+  missingPage.on('pageerror', error => missingErrors.push(error.message));
+  await missingPage.goto(base + '/systemspractice');
+  await missingPage.waitForURL(url => url.pathname === '/' && url.hash.includes('view=browse'));
+  await missingPage.waitForFunction(() => document.querySelector('#browseSearch')?.value.toLowerCase() === 'systems practice');
+  assert.equal(await missingPage.locator('#view-browse.active').count(), 1);
+  assert.ok(await missingPage.locator('#browseCards a').count() > 0, 'The recovered address must produce actual search results');
+  await missingPage.goto(base + '/missing/deep-service-route.html');
+  await missingPage.waitForURL(url => url.pathname === '/' && url.hash.includes('q=missing'));
+  await missingPage.waitForFunction(() => document.querySelector('#browseSearch')?.value === 'missing deep service route');
+  assert.deepEqual(missingErrors, []);
+  report.checks.push({ missingPathAutomaticSearch: true, compactNamedPathResolved: true, nestedPathAndExtension: true, noPageErrors: true });
+  await missing.close();
+  const coverage = await browser.newContext();
+  const coveragePage = await coverage.newPage();
+  for (const width of [1440, 390]) {
+    await coveragePage.setViewportSize({ width, height: 900 });
+    for (const route of ['/coverage/named/', '/coverage/unfix-32/']) {
+      const response = await coveragePage.goto(base + route);
+      assert.equal(response.status(), 200);
+      assert.equal(await coveragePage.locator('link[rel="canonical"]').count(), 1);
+      assert.equal(await coveragePage.locator('link[rel="canonical"]').getAttribute('href'), 'https://transduction.systems' + route);
+      assert.equal(await coveragePage.locator('main h1').count(), 1);
+    }
+  }
+  report.checks.push({ coverageCanonicalTargets: ['/coverage/named/', '/coverage/unfix-32/'], bothTargetsReadable: true, widths: [1440, 390] });
+  await coverage.close();
   report.status = 'passed';
 }
 main().catch(error => { report.status = 'failed'; report.error = error.stack; process.exitCode = 1; }).finally(async () => {
