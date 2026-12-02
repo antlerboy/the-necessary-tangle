@@ -89,6 +89,10 @@ jobs:
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
         run: node scripts/test_change_readings_browser.cjs
+      - name: Check Who can change what and three practical routes
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+        run: node scripts/test_change_readings_stage2_browser.cjs
       - name: Check models, assumptions, and learning routes
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
@@ -131,6 +135,7 @@ jobs:
             validation/biographies-45/
             validation/dependency-reader/
             validation/change-readings/
+            validation/change-readings-stage2/
             validation/modelling-depth-46/
             validation/intake-browser/*.json
             validation/intake-browser/*.png
@@ -304,6 +309,11 @@ jobs:
           NODE_PATH: /tmp/practice-browser/node_modules
           TANGLE_BASE_URL: https://transduction.systems
         run: node scripts/test_change_readings_browser.cjs
+      - name: Check Who can change what and three practical routes
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+          TANGLE_BASE_URL: https://transduction.systems
+        run: node scripts/test_change_readings_stage2_browser.cjs
       - name: Check the live models and learning routes
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
@@ -323,6 +333,7 @@ jobs:
             validation/biographies-45/
             validation/dependency-reader/
             validation/change-readings/
+            validation/change-readings-stage2/
             validation/library-browser/
             validation/encounters-live/
             validation/update-30-browser/

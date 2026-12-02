@@ -262,6 +262,7 @@ validate: build-base
 	python3 scripts/validate_readable_atlas.py
 	python3 scripts/validate_dependency_reader.py
 	python3 scripts/test_portable_guide_publication.py
+	python3 scripts/validate_change_readings_stage2.py
 
 apply-missing-entry-reports:
 	python3 scripts/apply_missing_entry_reports_27.py

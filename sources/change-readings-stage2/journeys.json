@@ -1,0 +1,57 @@
+{
+  "edition": "1.0",
+  "title": "Who can change what?",
+  "description": "Readings and practical routes through participation, learning, and collective action.",
+  "date": "2026-12-02",
+  "status": "Original editorial applications; not evaluated intervention protocols. Human editorial acceptance remains open.",
+  "journeys": [
+    {
+      "id": "participation",
+      "title": "Who gets to alter the decision?",
+      "question": "Before inviting people to a meeting, establish what they can change and who can refuse the result.",
+      "case": "Fictional case: a council proposes to replace a walk-in advice office with appointments and a digital form. It plans a consultation after choosing the operating model. Residents, advice workers, and partner charities have different access to the people making the decision. Some use the service precisely because they can't complete a form unaided.",
+      "steps": [
+        {"reading": "stakeholder-analysis", "task": "Write down one relationship using trust and agreement separately. Mark both as your current judgement, then record what the other person actually says. Separately identify their formal authority. Someone can disagree with the proposal, be trusted, and hold little power. Keep personal trust judgements private; share the decision questions rather than a named list of allies and opponents.", "output": "A provisional relationship description, with an observation that could change it."},
+        {"reading": "power-mapping", "task": "Name the decision, the forum where it will be made, and the people who can keep alternatives off its agenda. Identify one affected group absent from that forum. Compare these questions with drawing actors as circles and their estimated influence as lines; the drawing alone can't show how its own categories or agenda were chosen.", "output": "One access or agenda question to verify with an absent group."},
+        {"reading": "co-production-the-egg-model", "task": "List what residents and frontline workers could change in defining the problem, designing the response, and doing the work. State who controls the budget and the final decision. If the operating model is already fixed, say that before inviting people to help design it.", "output": "A decision boundary: changeable, constrained, and who owns each constraint."},
+        {"reading": "world-cafe", "task": "If a conversation would help, choose a question participants can genuinely work on. Allow listening and declining to contribute; agree what can be recorded or shared, and ask before attributing comments. Plan how insights will reach an accountable decision, including dissent and unresolved proposals. Attendance isn't consent to the proposal or representative support. A well-run conversation can't grant authority that its organisers don't have.", "output": "An invitation, a record of differences, and an agreed next decision route."}
+      ],
+      "comparison": "Block's trust/agreement distinctions concern a relationship as someone perceives it. A power analysis asks who can shape access, agendas, and decisions. Co-production asks what people actually do and control. World Café offers a conversational process. None of these establishes the legitimacy of the others.",
+      "worksheet": ["The decision and its accountable owner", "What participants can alter", "Who is affected but absent", "Whose account could change the map", "How disagreement will be recorded", "What happens after the conversation"],
+      "stop_rule": "Don't call a fixed decision co-produced. If participants can't alter the stated subject, narrow the invitation honestly or change the decision boundary before convening.",
+      "check": "Can an affected person tell from the invitation what they can change, how their disagreement will survive, and who must respond?"
+    },
+    {
+      "id": "learning",
+      "title": "What would count as learning here?",
+      "question": "Choose what people need to learn from the work, then decide what evidence would show a change.",
+      "case": "Fictional case: an advice service trains staff for a new referral process. Managers want to assign everyone a learning style, deliver matching training, and count completion. Staff report that unfamiliar cases still fall between agencies. Some want more practice; others say the referral rule itself is wrong.",
+      "steps": [
+        {"reading": "action-learning", "task": "Choose a real, bounded problem that a participant can act on. Agree what is theirs to change, then ask questions before proposing solutions. Record an action and what the participant will bring back. Keep a route for required expertise or urgent escalation; a questioning set doesn't replace either.", "output": "One owned problem, an action within authority, and an observation to return with."},
+        {"reading": "reflective-practice", "task": "Take one difficult handover. Reconstruct what the practitioner noticed and changed while it was happening, then compare that with their later explanation. Ask what surprised them and whether their framing changed. Treat these as accounts to examine, not proof that an instinct was correct.", "output": "A before/during/after account that preserves uncertainty and an alternative reading."},
+        {"reading": "learning-cycles-and-learning-styles", "task": "Use a cycle to make space for an example, reflection, an explanation, and a further attempt. Don't allocate a learner to a fixed type or claim that matching teaching to a preferred style will improve learning. Ask learners about access and preferences, and check performance on the intended task.", "output": "A practice task and feedback criterion, independent of a personality or style label."},
+        {"reading": "maslows-hierarchy-of-needs", "task": "Ask what conditions help or obstruct this person's participation, without diagnosing their needs from a hierarchy. Allow several motives and constraints at once. Compare attendance, reported confidence, and what someone can actually do; they answer different questions.", "output": "A learner's stated constraint or request, with an agreed response rather than an inferred rank."}
+      ],
+      "comparison": "Revans makes an owned problem and action central to inquiry. Schön examines knowing and reframing in practice. A learning cycle can organise an exercise; a style-matching claim needs separate evidence. Maslow's account of motivation doesn't provide a test that allocates individual learners to levels. These accounts don't validate a training programme merely because its activities resemble them.",
+      "worksheet": ["What the practitioner needs to do", "A realistic task they can attempt", "What the observer will look for", "A competing explanation for apparent improvement", "Access or support the learner requests", "What changes after feedback"],
+      "stop_rule": "Don't withhold an opportunity because a model assigns someone a type or a level. Where the difficulty concerns an unsafe task or a decision outside the learner's authority, arrange the appropriate supervision or decision route.",
+      "check": "Could the learner demonstrate the intended task in a fresh case, and could the assessment reveal that the training didn't help?"
+    },
+    {
+      "id": "collective-action",
+      "title": "How will knowledge cross the boundary?",
+      "question": "Separate access to people, shared practice, adaptive work, and ways of justifying a proposal.",
+      "case": "Fictional case: a council, a charity, and a housing provider repeatedly lose the thread of residents' referrals. They propose a partnership network. Some staff already exchange useful workarounds, some decision-makers rarely speak, and organisations disagree about whether the problem is a rule, a resource gap, or a threat to their remit.",
+      "steps": [
+        {"reading": "the-strength-of-weak-ties", "task": "Draw the relationships through which one piece of useful information actually travelled. Identify a connection to a different circle and a plausible missing connection. Don't infer a bridge from how often people meet: check what access or information the link supplies.", "output": "One observed route, one candidate bridge, and a way to test its usefulness."},
+        {"reading": "communities-of-practice", "task": "Ask whether people share a domain, interact, and develop a practice together. Request a worked example, story, or artefact they use and revise. A contact list or a forum with the right title isn't enough evidence. Give practitioners time and access to discuss the work, then see what develops.", "output": "An example of shared practice, or an explicit finding that the proposed group doesn't yet have one."},
+        {"reading": "adaptive-leadership", "task": "Separate a question for existing expertise from changes that require people to learn, adjust commitments, or face loss. State whose loss you are inferring and ask them. Keep a named technical task with its expert owner; uncertainty isn't a reason to abandon available knowledge.", "output": "A technical task and a distinct learning or authority question, with different owners if needed."},
+        {"reading": "cultural-theory-and-clumsy-solutions", "task": "Collect materially different justifications for the proposal, including accounts that its designers dislike. Examine a possible arrangement against those arguments and its practical consequences. Don't allocate people to permanent cultural types or call any compromise clumsy. Record what can't be reconciled and who bears it.", "output": "A contested proposal with differences, consequences, and a question that could falsify its promise."}
+      ],
+      "comparison": "A useful bridge can connect separate circles without creating a community of practice. A community can improve shared work without holding the authority to change a referral rule. Adaptive work concerns learning and adjustment; clumsy-solution arguments concern how different forms of organising and justification can shape an arrangement. Moving from one account to another adds a question, not a demonstrated causal chain.",
+      "worksheet": ["The actual information or practice to carry", "Who can supply access to another circle", "Evidence of shared practice", "The technical work and its owner", "An adjustment or loss that needs inquiry", "A disagreement the arrangement must retain"],
+      "stop_rule": "Don't infer that more connections will improve outcomes. If no one can say what must cross the boundary, or act on it once it arrives, specify that before building the network.",
+      "check": "Can a useful item of knowledge reach someone who can act, and can the partners explain what would show that the arrangement isn't helping?"
+    }
+  ]
+}

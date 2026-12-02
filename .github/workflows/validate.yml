@@ -64,6 +64,10 @@ jobs:
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
         run: node scripts/test_change_readings_browser.cjs
+      - name: Check Who can change what and three practical routes
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+        run: node scripts/test_change_readings_stage2_browser.cjs
       - name: Check models, assumptions, and learning routes
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
@@ -97,6 +101,7 @@ jobs:
             validation/biographies-45/
             validation/dependency-reader/
             validation/change-readings/
+            validation/change-readings-stage2/
             validation/modelling-depth-46/
             validation/home-carry-forward/
             validation/syscoi-intake-browser/

@@ -64,8 +64,8 @@ async function main() {
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Guide overflows at ' + width);
     await page.goto(base + '/library/art-of-change-making/', { waitUntil: 'networkidle' });
     assert.equal(await page.locator('ul.connections > li').count(), 73);
-    assert.equal(await page.getByRole('link', { name: 'Read the account, practical question, and sources', exact: true }).count(), 6);
-    assert.ok((await page.locator('main').textContent()).includes('remaining 67'));
+    assert.equal(await page.getByRole('link', { name: 'Read the account, application, and source limits', exact: true }).count(), 18);
+    assert.ok((await page.locator('main').textContent()).includes('remaining 55'));
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Register overflows at ' + width);
     await page.goto(base + '/library/?collection=Art%20of%20Change%20Making', { waitUntil: 'networkidle' });
     await page.waitForFunction(() => document.querySelector('#result-count')?.textContent.startsWith('73 of '));

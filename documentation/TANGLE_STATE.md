@@ -9,10 +9,16 @@ The source packet is sources/modelling-depth-46/. Canonical IDs, prior intake, h
 <!-- change-readings-20261201 -->
 ## Change-making reading guide 1.0
 
-The 1 December 2026 commission authorises a six-reading comparison and 73-destination source register. The guide is `/reading/whose-change-whose-evidence/`; the register is `/library/art-of-change-making/`. Six core pages are read. Two separate primary sources were fully readable and four were inspected with stated access limits. The remaining 67 pages remain a review queue; inventory is not substantive review. This companion adds no canonical node, profile, edge, claim, evidence, or journey and confers no editorial acceptance. It was introduced with atlas graph and reader release 0.45; later atlas releases have their own records. Source-owner-reviewed artefacts, adventure, old routes, and contribution privacy are preserved.
+The 1 December 2026 commission authorises a six-reading comparison and 73-destination source register. The guide is `/reading/whose-change-whose-evidence/`; the register is `/library/art-of-change-making/`. Six core pages are read. Two separate primary sources were fully readable and four were inspected with stated access limits. The initial 67-page queue is historical; later progress is recorded in the current source register. Inventory is not substantive review. This companion adds no canonical node, profile, edge, claim, evidence, or journey and confers no editorial acceptance. It was introduced with atlas graph and reader release 0.45; later atlas releases have their own records. Source-owner-reviewed artefacts, adventure, old routes, and contribution privacy are preserved.
 
-The packet is `sources/change-readings/`. Local source/build/browser results and publication identity are separate evidence; consult the current validation logs, Publish workflow, and deployment manifest before claiming publication. Complete independent primary reading and the remaining 67 page accounts in later bounded packets; no private corpus import is authorised.
+The packet is `sources/change-readings/`. Local source/build/browser results and publication identity are separate evidence; consult the current validation logs, Publish workflow, and deployment manifest before claiming publication. Complete unresolved primary reading and use the current source register for later bounded packets; no private corpus import is authorised.
 <!-- /change-readings-20261201 -->
+
+<!-- change-readings-stage2-20261202 -->
+## Who can change what? Reading supplement 1.0
+
+Twelve additional Art of Change Making core accounts, three editorial practical routes, and per-source primary reading limits are generated from sources/change-readings-stage2/. The first six-reading guide and canonical graph are unchanged by this projection. The current register is 18 developed core accounts and 55 queued. These figures do not confer human editorial acceptance or establish full primary-book/paper reading. Publication identity and actual live checks are separate evidence.
+<!-- /change-readings-stage2-20261202 -->
 
 <!-- biographies_107_45 -->
 ## Previous research and reader edition 0.45
