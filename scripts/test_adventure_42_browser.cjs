@@ -68,7 +68,8 @@ const root=path.resolve(__dirname,'../docs'),out=path.resolve(__dirname,'../vali
       assert.equal(await home.locator('#v0-42 h2 a').getAttribute('href'),'/42/');
       assert(await home.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'History overflow');
       assert(await home.getByRole('link',{name:'Open updates',exact:true}).isVisible());
-      const popupPromise=home.context().waitForEvent('page');await home.locator('#v0-42 h2 a').click({modifiers:['Control']});const popup=await popupPromise;await popup.waitForURL('**/42/');await popup.waitForFunction(()=>!document.getElementById('command').disabled);await popup.close();
+      // The game can record ?place= before the popup's initial load is observed.
+      const popupPromise=home.context().waitForEvent('page');await home.locator('#v0-42 h2 a').click({modifiers:['Control']});const popup=await popupPromise;await popup.waitForURL(url=>url.origin===new URL(base).origin&&url.pathname==='/42/');await popup.waitForFunction(()=>!document.getElementById('command').disabled);await popup.close();
       await home.locator('#v0-42 h2 a').click();await home.waitForURL('**/42/**');await home.waitForFunction(()=>!document.getElementById('command').disabled);assert(await home.getByRole('heading',{name:'An adventure in the Tangle',exact:true}).isVisible());
       await home.goto(base+'/versions/');await home.screenshot({path:path.join(out,'version-history-'+width+'.png'),fullPage:true});
     }
