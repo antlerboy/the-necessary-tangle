@@ -143,9 +143,18 @@ def change_guide_teaser(filename):
     file = DOCS / filename
     if not file.exists():
         return ''
-    match = re.search(r'\n<!-- change-readings-20261201 -->.*?<!-- /change-readings-20261201 -->\n',
-                      file.read_text(encoding='utf-8'), flags=re.S)
-    return match.group(0) if match else ''
+    text = file.read_text(encoding='utf-8')
+    matches = list(re.finditer(r'<!-- (change-readings-(?:20261201|stage2-20261202)) -->.*?<!-- /\1 -->', text, flags=re.S))
+    if not matches:
+        return ''
+    for previous, following in zip(matches, matches[1:]):
+        assert not text[previous.end():following.start()].strip(), 'Companion blocks must remain adjacent at their shared insertion point'
+    start, end = matches[0].start(), matches[-1].end()
+    if start and text[start - 1] == '\n':
+        start -= 1
+    if end < len(text) and text[end] == '\n':
+        end += 1
+    return text[start:end]
 
 
 def main():
