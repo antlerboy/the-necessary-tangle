@@ -80,6 +80,11 @@ async function main() {
     await page.goto(base + ROUTE, { waitUntil: 'networkidle' });
     assert.equal(await page.getByRole('link', { name: 'Open updates', exact: true }).getAttribute('href'), 'https://github.com/antlerboy/the-necessary-tangle/issues/2');
     assert.equal(await page.getByRole('link', { name: 'Suggest a correction with its source', exact: true }).getAttribute('href'), '/#view=contribute');
+    const download = await context.request.get(base + ROUTE + 'portable-guide.html');
+    assert.ok(download.ok(), 'Portable guide must be downloadable');
+    const exported = await download.text();
+    assert.ok(exported.includes('<meta name="tangle-export" content="offline">'));
+    assert.ok(!/<script\b/i.test(exported), 'Published offline export must contain no scripts');
     assert.deepEqual(errors, []);
     report.checks.push({ width, readings: 6, source_disclosures: 12, destinations: 73, keyboard: 'source disclosure opened with Enter', history: 'back', source_limits: 'visible', discovery: 'home, journeys, source library', overflow: 'none', page_errors: errors });
     await context.close();
