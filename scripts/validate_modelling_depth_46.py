@@ -11,6 +11,7 @@ from urllib.parse import unquote, urlsplit
 
 from apply_modelling_depth_46 import ROOT, DOCS, SOURCE, PACKET, MARK, ROWS, load, restore, apply_packet, fingerprint
 from apply_iteration_17 import parse
+from build_syscoi_intake import MANIFEST as SYSCOI_MANIFEST, OWNER as SYSCOI_OWNER
 from reconcile_feedback_observations import graph_identity
 
 PRIVATE = re.compile(r'(?i)(sharepoint|graph\.microsoft|mail\.google|sandbox:/|file://|localhost|127\.0\.0\.1|\b[a-z]:[\\/]|[?&](?:token|sig|access_token)=)')
@@ -79,7 +80,13 @@ def validate_graph(data, packet):
         assert data.get(key) == baseline.get(key), 'Out-of-scope data changed: ' + key
     assert data['meta']['public_entry_count'] == 1290
     assert data['meta']['profile_count'] == len(data['profiles']) == 439
-    assert data['meta']['source_count'] == len(data['sources']) == 1114
+    # Edition 0.46 shipped with 1,069 other sources and 45 SysCoI intake rows.
+    # Some posts reuse an existing source, so count their identities only once.
+    release_sources = {sid for sid, row in indexes['sources'].items() if row.get('intake_owner') != SYSCOI_OWNER}
+    intake_sources = {f"src_syscoi_post_{post['post_id']}" for post in load(SYSCOI_MANIFEST)['posts']}
+    assert len(release_sources) == 1069, '0.46 source count changed outside the SysCoI register'
+    assert indexes['sources'].keys() == release_sources | intake_sources, 'SysCoI source identities differ from the register'
+    assert data['meta']['source_count'] == len(data['sources'])
     assert data['meta']['edge_count'] == len(data['edges']) == 3589
     assert data['meta']['evidence_count'] == len(data['evidence']) == 478
     assert data['meta']['journey_count'] == len(data['journeys']) == 33
