@@ -145,9 +145,15 @@ def main():
     generated += [ROOT / 'documentation/NEXT_WORK.md', ROOT / 'documentation/TANGLE_STATE.md']
     before = digest(protected + generated)
     subprocess.run([sys.executable, str(ROOT / 'scripts/build_change_readings_stage2.py')], check=True)
-    assert before == digest(protected + generated), 'Supplement generation is not idempotent'
+    after = digest(protected + generated)
+    assert before == after, 'Supplement generation changed: ' + repr([path for path in before if before[path] != after[path]])
     subprocess.run([sys.executable, str(ROOT / 'scripts/build_change_readings.py')], check=True)
     assert before == digest(protected + generated), 'First-guide rebuild must preserve the supplement and its register'
+    # The graph release regenerates history after both guide projections. That
+    # real build order must retain both companion blocks without repair later.
+    from version_history import build as build_history
+    build_history(ROOT, json.loads((DOCS / 'reader-edition.json').read_text(encoding='utf-8'))['reader_release'])
+    assert before == digest(protected + generated), 'History rebuild must preserve both reading companions'
     result = {'status': 'passed', 'core_accounts_added': 12, 'practical_routes': 3, 'sources': source_count, 'scoped_claims': claim_count, 'internal_links_checked': links_checked, 'register': {'developed': 18, 'queued': 55, 'total': 73}, 'repeat_and_first_guide_composition': 'unchanged', 'canonical_graph_and_first_guide': 'byte hashes unchanged', 'portable_publication_fixtures': 3, 'automatic_resources_in_offline_export': 0, 'evidence_packet_sha256': hashlib.sha256((SOURCE / 'evidence-packet.json').read_bytes()).hexdigest()}
     (OUT / 'structure.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8')
     print(json.dumps(result))

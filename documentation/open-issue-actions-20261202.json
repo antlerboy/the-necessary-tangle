@@ -1,0 +1,132 @@
+[
+  {
+    "number": 96,
+    "title": "Corpus pass: SysPrac26 — source review, practice insights, and Tangle connections",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/96",
+    "comments": 1,
+    "labels": [],
+    "status": "45-source review and 18 public caption-text addendum; item dispositions, rights, and substantive adoption remain open"
+  },
+  {
+    "number": 79,
+    "title": "[Source] Michael C. Jackson vs. Dave Snowden — Building on 2023 U Hull lecture and discussion",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/79",
+    "comments": 1,
+    "labels": [
+      "site-submission",
+      "awaiting-curator-review"
+    ],
+    "status": "Source proposal awaiting curator review; no new canonical adoption in this packet"
+  },
+  {
+    "number": 78,
+    "title": "Participation: Michael C. Jackson and the Systems Sciences",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/78",
+    "comments": 0,
+    "labels": [],
+    "status": "Contributor application and proposed assertions; source verification and curator decision remain"
+  },
+  {
+    "number": 71,
+    "title": "Participation: Systems Sciences",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/71",
+    "comments": 0,
+    "labels": [],
+    "status": "Domain-steward application; no appointment or grant recorded"
+  },
+  {
+    "number": 68,
+    "title": "[Source] International Encyclopedia of Systems and Cybernetics",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/68",
+    "comments": 0,
+    "labels": [],
+    "status": "Source registered; no full encyclopedia review or exact entry locator recorded"
+  },
+  {
+    "number": 12,
+    "title": "Corpus pass: Principia Cybernetica and canonical public source register",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/12",
+    "comments": 0,
+    "labels": [
+      "research"
+    ],
+    "status": "Registered source representation exists; completion against every named register requirement not independently accepted"
+  },
+  {
+    "number": 11,
+    "title": "Map v2: richer layers, usable zoom and emergent neighbourhoods",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/11",
+    "comments": 0,
+    "labels": [
+      "enhancement",
+      "research"
+    ],
+    "status": "Map implementation and usability gates retained; current release/live checks required"
+  },
+  {
+    "number": 10,
+    "title": "Governance: membership roles, access and agent-assisted contributions",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/10",
+    "comments": 0,
+    "labels": [
+      "governance"
+    ],
+    "status": "Application and role policy implemented; appointments and granular permission decision remain human"
+  },
+  {
+    "number": 8,
+    "title": "Discovery pass: relevant SharePoint and company knowledge, with public-source replacement",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/8",
+    "comments": 0,
+    "labels": [],
+    "status": "Private discovery and public-source replacement remain bounded separate work"
+  },
+  {
+    "number": 7,
+    "title": "Lineage model: map practitioner influence constellations, teaching and collaboration",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/7",
+    "comments": 0,
+    "labels": [],
+    "status": "Typed lineages and constellations exist; gold-standard substantive research continues"
+  },
+  {
+    "number": 6,
+    "title": "Comparator pass: prior maps, bodies of knowledge and the Castellani complexity map critique",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/6",
+    "comments": 2,
+    "labels": [],
+    "status": "Approved comparators implemented; larger reconciliation programme open"
+  },
+  {
+    "number": 5,
+    "title": "Archive pass: SysCoI and model.report as historical evidence and discovery corpora",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/5",
+    "comments": 0,
+    "labels": [],
+    "status": "Bounded ingestion exists; archive-wide programme open"
+  },
+  {
+    "number": 4,
+    "title": "Corpus pass: relevant Monoskop material for systems | cybernetics | complexity",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/4",
+    "comments": 0,
+    "labels": [],
+    "status": "Discovery and selected coverage; complete corpus guide open"
+  },
+  {
+    "number": 3,
+    "title": "Corpus pass: Foundational Papers in Complexity Science",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/3",
+    "comments": 0,
+    "labels": [],
+    "status": "Partial corpus representation; full reading programme open"
+  },
+  {
+    "number": 2,
+    "title": "Running feedback for the next iteration",
+    "url": "https://github.com/antlerboy/the-necessary-tangle/issues/2",
+    "comments": 102,
+    "labels": [],
+    "status": "Running feedback; finite implementation plus open corpus and acceptance work"
+  }
+]

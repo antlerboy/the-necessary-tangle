@@ -94,11 +94,23 @@ def build(root: Path, reader_release: str):
     target = docs / 'versions/index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
     previous = target.read_text(encoding='utf-8') if target.exists() else ''
-    companion_teaser = re.search(r'\n<!-- change-readings-20261201 -->.*?<!-- /change-readings-20261201 -->\n', previous, flags=re.S)
+    # Both reading companions share this insertion point. Retain their exact
+    # order and whitespace when a later graph release rebuilds the history.
+    companion_teasers = list(re.finditer(r'<!-- (change-readings-(?:20261201|stage2-20261202)) -->.*?<!-- /\1 -->', previous, flags=re.S))
+    companion_teaser = ''
+    if companion_teasers:
+        for earlier, later in zip(companion_teasers, companion_teasers[1:]):
+            assert not previous[earlier.end():later.start()].strip(), 'Companion history blocks must remain adjacent'
+        start, end = companion_teasers[0].start(), companion_teasers[-1].end()
+        if start and previous[start - 1] == '\n':
+            start -= 1
+        if end < len(previous) and previous[end] == '\n':
+            end += 1
+        companion_teaser = previous[start:end]
     target.write_text('''<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Version history | The Necessary Tangle</title><meta name="description" content="Dated editions of The Necessary Tangle, with links to the readings, the text adventure, and release accounts."><link rel="canonical" href="https://transduction.systems/versions/"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/assets/readable-atlas.css"><style>.version-history article{border-top:1px solid #d8d0c0;padding:1.3rem 0;scroll-margin-top:1rem}.version-history h2{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:baseline;margin:.25rem 0 .8rem}.release-title{font-size:1.12rem;font-weight:normal}.release-date,.release-actions{font: .86rem/1.6 system-ui,sans-serif}.current{display:inline-block;margin-left:.7rem;padding:.1rem .5rem;background:#f1eadf;color:#682028;border-radius:3px}.version-history article>p{margin-block:.55rem}#openUpdates{position:fixed;right:0;bottom:0;width:44px;height:44px;z-index:99999}#openUpdates:after{content:"";position:absolute;right:8px;bottom:8px;width:5px;height:5px;background:#862719;border-radius:50%;box-shadow:0 0 0 1px white}#openUpdates:focus-visible{outline:3px solid #ffbf47;outline-offset:-3px}</style></head><body class="readable-atlas"><a class="skip-link" href="#main">Skip to content</a><header><a class="brand" href="/">The Necessary Tangle</a><nav aria-label="Main navigation"><a href="/">Atlas</a><a href="/42/">Adventure</a><a href="/updates/">Updates</a><a href="/entries/">Entries</a></nav></header><main id="main"><h1>Version history</h1><p>Each edition records what changed in the atlas. The current reader edition is v''' + escape(reader_release) + '''.</p><div class="version-history">''' + ''.join(cards) + '''</div></main><footer><p>Curated by Benjamin P Taylor. <a href="/updates/">Dated updates and release accounts</a> · <a href="https://github.com/antlerboy/the-necessary-tangle/blob/main/CHANGELOG.md">Full changelog</a>.</p></footer><a id="openUpdates" href="https://github.com/antlerboy/the-necessary-tangle/issues/2" aria-label="Open updates"></a></body></html>''', encoding='utf-8')
     if companion_teaser:
         content = target.read_text(encoding='utf-8')
-        target.write_text(content.replace('</h1>', '</h1>' + companion_teaser.group(0), 1), encoding='utf-8')
+        target.write_text(content.replace('</h1>', '</h1>' + companion_teaser, 1), encoding='utf-8')
     sitemap = docs / 'sitemap.xml'
     content = sitemap.read_text(encoding='utf-8')
     if 'https://transduction.systems/versions/' not in content:

@@ -1,5 +1,10 @@
 # Feedback ledger
 
+## Current action reconciliation, 2 December 2026
+
+See `documentation/discussion-actions-20261202.md` and its 102-comment inventory for the current finite implementation and explicit remaining obligations. The current source projection is graph/reader 0.46, 439 developed profiles, and 33 canonical journeys; 851 canonical identities still lack profiles. The change-making register now has 18 developed accounts and 55 queued. Older figures below are dated historical observations, not current totals. Exact-head CI, publication, live behaviour, and human acceptance require their own evidence.
+
+
 ## Running-feedback reconciliation, 1 December 2026
 
 The issue body and all 102 distinct comment bodies in issue 2 were read for

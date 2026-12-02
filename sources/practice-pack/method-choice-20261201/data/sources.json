@@ -1,0 +1,172 @@
+{
+  "beer": {
+    "title": "Brain of the Firm",
+    "authors": "Stafford Beer",
+    "year": 1994,
+    "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/brain-of-the-firm-978-0-471-94839-1",
+    "locator": "Publisher confirms the book and viable-systems subject. Do not invent page references from an unread edition.",
+    "distinction": "Examine operational autonomy, coordination, cohesion, adaptation, and identity at a stated recursive level. A VSM diagnosis is not an organisation chart or a claim that every function needs a department.",
+    "rights": "Link and original paraphrase only; no diagram or book excerpt licensed by this check.",
+    "status": "Checked 2026-12-01. Publisher bibliographic entry and description checked; full book and page-level concepts not reviewed. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "checkland": {
+    "title": "Soft Systems Methodology in Action",
+    "authors": "Peter Checkland and Jim Scholes",
+    "year": 1999,
+    "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/soft-systems-methodology-in-action-978-0-471-98605-8",
+    "locator": "Also see Checkland's own SSM chapter listed in Rational Analysis for a Problematic World Revisited (2001).",
+    "distinction": "Build and compare purposeful activity models from declared worldviews to learn about a situation. A conceptual activity model is not a factual map of the organisation or a solution that follows mechanically from CATWOE.",
+    "rights": "Link and original paraphrase only; no teaching diagram or CATWOE worksheet copied.",
+    "status": "Checked 2026-12-01. Publisher bibliographic entry checked; full text not reviewed; catalogue page totals/date differ. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "ulrich": {
+    "title": "A mini-primer of critical systems heuristics",
+    "authors": "Werner Ulrich",
+    "year": 2018,
+    "url": "https://www.wulrich.com/csh.html",
+    "locator": "The author describes 12 boundary questions and distinguishes cooperative reflection from emancipatory critique; he warns against treating CSH as a self-contained methodology.",
+    "distinction": "Make the judgements determining relevant facts, values, expertise, and affected interests open to challenge. Is/ought comparisons do not discover an objectively correct boundary or guarantee inclusion through a checklist.",
+    "rights": "Link and original paraphrase only. Some downloadable works have non-commercial conditions; public access is not a commercial republication licence.",
+    "status": "Checked 2026-12-01. Author mini-primer text checked; 12-question framework and limits described there. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "sterman": {
+    "title": "Business Dynamics: Systems Thinking and Modeling for a Complex World; MIT 15.871 readings",
+    "authors": "John D. Sterman; teaching with Hazhir Rahmandad",
+    "year": 2000,
+    "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/pages/readings/",
+    "locator": "Author's course directs learners to chapter 5 for causal loop diagrams, chapter 6 for stock-and-flow structure, and chapter 7 for linking feedback to accumulation.",
+    "distinction": "Specify accumulation, rates, feedback, delays, units, and a time horizon. A causal loop diagram alone is not a simulation, and fitting a behaviour curve does not prove the hypothesised mechanism.",
+    "rights": "Link and original synthetic model only. MIT page includes third-party images used with permission; their permissions must not be assumed transferable.",
+    "status": "Checked 2026-12-01. Author-taught course reading list checked; full Business Dynamics text not reviewed. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "altshuller": {
+    "title": "Introduction to TRIZ, excerpted from 40 Principles",
+    "authors": "Genrikh Altshuller; introduction by Lev Shulyak",
+    "year": null,
+    "url": "https://aitriz.org/documents/articles/40p_triz.pdf",
+    "locator": "PDF pages 3–4 discuss engineering and physical contradictions; the Institute also hosts a jointly authored TRIZ Body of Knowledge.",
+    "distinction": "An engineering contradiction improves one parameter while worsening another; a physical contradiction demands opposite properties of the same element. Separation principles and a contradiction matrix are different tools. A service-work analogy needs explicit testing.",
+    "rights": "Link and original paraphrase only. No matrix, principle illustrations, or commercial training material copied; founder website was inaccessible through this tool.",
+    "status": "Checked 2026-12-01. Institute-hosted authored introduction PDF checked, including contradiction distinctions; full book not reviewed. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "rosenhead": {
+    "title": "Rational Analysis for a Problematic World Revisited: Problem Structuring Methods for Complexity, Uncertainty and Conflict",
+    "authors": "Jonathan Rosenhead and John Mingers (editors and chapter authors)",
+    "year": 2001,
+    "url": "https://catalogimages.wiley.com/images/db/pdf/9780471495239.excerpt.pdf",
+    "locator": "Chapter 1, A New Paradigm of Analysis, introduces the family; publisher contents separately identify SODA, SSM, Strategic Choice, robustness analysis, and drama theory.",
+    "distinction": "PSMs help people structure contested situations and make commitments under uncertainty. They are a family, not one procedure; SSM, SODA, and Strategic Choice retain their own concepts and procedures. Do not convert a preference score into consensus.",
+    "rights": "Link and original paraphrase only; publisher excerpt is marked copyrighted material.",
+    "status": "Checked 2026-12-01. Publisher-hosted chapter 1 checked; full book not reviewed. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "snowden": {
+    "title": "The Aggregative error",
+    "authors": "Dave Snowden",
+    "year": 2012,
+    "url": "https://thecynefin.co/the-aggregative-error/",
+    "locator": "Author gives principles for multiple safe-to-fail interventions; companion author article https://thecynefin.co/safe-fail-probes/ was also verified.",
+    "distinction": "Use several bounded interventions based on different plausible explanations, monitor what emerges, and retain the ability to dampen or amplify patterns. A probe is not a miniature roll-out of a predetermined answer or proof of general causal effect.",
+    "rights": "Link and original synthetic probe card only; no branded framework diagram, method pack, or commercial tool reproduced.",
+    "status": "Checked 2026-12-01. Author article text checked; commercial method pack not reviewed. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "foerster": {
+    "title": "Ethics and Second-Order Cybernetics, in Understanding Understanding",
+    "authors": "Heinz von Foerster",
+    "year": 2003,
+    "url": "https://link.springer.com/chapter/10.1007/0-387-21722-3_14",
+    "locator": "Publisher contents also identify Cybernetics of Cybernetics, pp. 283–286; book DOI 10.1007/b97451.",
+    "distinction": "Include the observer's distinctions and participation in the account. This changes the responsibilities and questions of an inquiry; it is not a standalone diagnosis algorithm, proof that all accounts are equally useful, or an exemption from evidence.",
+    "rights": "Bibliographic link and original interpretive exercise only; full passage not accessed or licensed.",
+    "status": "Checked 2026-12-01. Publisher chapter identity, pages, and rights checked; full chapter not accessed. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "ashby": {
+    "title": "An Introduction to Cybernetics",
+    "authors": "W. Ross Ashby",
+    "year": 1956,
+    "url": "https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf",
+    "locator": "Sections 11/6–11/11, printed pp. 206–211, set out requisite variety and regulation; chapter 13 discusses regulation of very large systems and constraints.",
+    "distinction": "Relate distinguishable disturbances, available responses, and acceptable outcomes under stated assumptions. Headcounts or counts of options are not automatically a variety measure, and matching counts alone cannot show that the right response reaches the right disturbance in time.",
+    "rights": "Estate permits non-profit educational/research reproduction with its copyright statement; this package uses only a link and original paraphrase, avoiding reliance on that limited permission.",
+    "status": "Checked 2026-12-01. Estate-authorised primary text sections 11/6–11/11 and rights notice checked. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "oshry": {
+    "title": "Seeing Systems: Unlocking the Mysteries of Organizational Life",
+    "authors": "Barry Oshry",
+    "year": 2007,
+    "url": "https://www.penguinrandomhouse.com/books/574996/seeing-systems-by-barry-oshry/",
+    "locator": "Publisher verifies book identity and scope; do not invent page-level references without the edition.",
+    "distinction": "Examine patterns associated with top, middle, bottom, and customer conditions. These are situated relationships, not fixed personality types or a way to diagnose an absent colleague's motives. A reflective exercise is not a licensed Power Lab or Organisation Workshop.",
+    "rights": "Link and original synthetic reflection only; no proprietary simulation scripts or facilitator materials used.",
+    "status": "Checked 2026-12-01. Publisher/distributor bibliographic entry and description checked; full book not reviewed. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "bateson": {
+    "title": "Steps to an Ecology of Mind",
+    "authors": "Gregory Bateson",
+    "year": 2000,
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo3620295.html",
+    "locator": "Publisher contents identify The Logical Categories of Learning and Communication, A Theory of Play and Fantasy, Cybernetic Explanation, and Form, Substance and Difference.",
+    "distinction": "Attend to patterns of relationship, context, and levels of learning. Treat a proposed pattern as an inquiry to test, not a diagnosis of individuals. Do not call any two conflicting demands a double bind or turn learning levels into a maturity scale.",
+    "rights": "Link and original interpretive exercise only; no essay text or diagrams reproduced.",
+    "status": "Checked 2026-12-01. Publisher bibliographic entry and essay titles checked; full essays not reviewed. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "churchman": {
+    "title": "Wicked Problems (guest editorial within Free for All)",
+    "authors": "C. West Churchman",
+    "year": 1967,
+    "url": "https://doi.org/10.1287/mnsc.14.4.B141",
+    "locator": "For fuller study: The Systems Approach and Its Enemies, Basic Books, 1979, ISBN 0465083420. Its online publisher page/full text was not verified; do not claim to have reviewed it.",
+    "distinction": "Question what has been excluded when an analyst makes a problem manageable and who bears the untreated consequences. This is an orientation for challenging closure, not a fixed method that can certify a whole-system optimum.",
+    "rights": "Link and original paraphrase only; no book scan or editorial text republished.",
+    "status": "Checked 2026-12-01. Publisher item retrieved via search; primary editorial scan located; full 1979 book not reviewed. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "ackoff": {
+    "title": "Creating the Corporate Future: Plan or Be Planned For",
+    "authors": "Russell L. Ackoff",
+    "year": 1981,
+    "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/creating-the-corporate-future-978-0-471-09009-0",
+    "locator": "Publisher contents verify Formulating the Mess, Ends Planning I: Idealized Design, means planning, resource planning, and implementation/control sections.",
+    "distinction": "Work on interacting problems as a mess and use an idealised design to expose present constraints and design choices. A wish list without feasibility constraints, participation, resource planning, and implementation is not the complete planning method.",
+    "rights": "Link and original synthetic design exercise only; no book passages or training tools copied.",
+    "status": "Checked 2026-12-01. Publisher bibliographic entry and contents checked; full book not reviewed. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "meadows": {
+    "title": "Leverage Points: Places to Intervene in a System",
+    "authors": "Donella H. Meadows",
+    "year": 1999,
+    "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+    "locator": "The author explicitly presents a developing invitation to broader inquiry rather than a recipe; use the full essay's cautions alongside the list.",
+    "distinction": "Compare candidate changes to parameters, information, rules, goals, and paradigms while examining the mechanism and direction of effect. The ordered list does not predict the highest return or authorise ignoring feasible lower-level changes.",
+    "rights": "Link and original synthetic comparison only; no essay text or list graphic republished.",
+    "status": "Checked 2026-12-01. Author essay checked on project/estate website, including cautions. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "nhs": {
+    "title": "Model for Improvement: Testing Changes",
+    "authors": "Institute for Healthcare Improvement",
+    "year": null,
+    "url": "https://www.ihi.org/library/model-for-improvement/testing-changes",
+    "locator": "Public page sets out planning, doing, studying, acting, and testing under varied conditions.",
+    "distinction": "Use an explicit prediction, small test, observations, study, and next action when a change can be tested locally. A PDSA sequence can improve local learning; it does not by itself establish impact attribution or resolve contested purposes.",
+    "rights": "Link and original synthetic worksheet only; no diagram or named example copied.",
+    "status": "Checked 2026-12-01. IHI PDSA text checked; nhs is an integration alias, not NHS authorship; proposed NHS URL inaccessible. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "magenta": {
+    "title": "The Magenta Book",
+    "authors": "HM Treasury and the Evaluation Task Force",
+    "year": 2026,
+    "url": "https://www.gov.uk/government/publications/the-magenta-book",
+    "locator": "The current official page provides main guidance and Annex A analytical methods. Do not cite the superseded 2020 edition as current.",
+    "distinction": "Choose process, impact, and value-for-money questions and an evaluation design that can support the intended inference. A before/after improvement is not automatically attributable to the intervention.",
+    "rights": "Link-only use here; inspect the individual document's licence and exclusions before copying its text or figures.",
+    "status": "Checked 2026-12-01. Official landing page/version dates checked; full May 2026 guidance and annex not reviewed. Package concepts/examples are editorial interpretations, not quotations or endorsement."
+  },
+  "or": {
+    "title": "About operational research",
+    "authors": "The Operational Research Society",
+    "year": null,
+    "url": "https://www.theorsociety.com/about-or/",
+    "locator": "What is Operational Research? and Who uses operational research? sections.",
+    "distinction": "Optimisation is one OR approach. Use it for a stated objective, constraints, decision variables, and defensible data; the optimum is conditional on that model. OR also includes problem structuring and simulation; do not equate the whole field with optimisation.",
+    "rights": "Link and original explanation only; no source text, images, or case study copied.",
+    "status": "Checked 2026-12-01. Official professional-society introductory text opened successfully; this is not a technical optimisation manual."
+  }
+}

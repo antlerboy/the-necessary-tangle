@@ -6,6 +6,14 @@ Sixteen existing entries gain developed accounts with located public sources; si
 
 The source packet is sources/modelling-depth-46/. Canonical IDs, prior intake, historical editions, source-owner approvals, and adventure mechanics are preserved. The change-making guide remains edition 1.0 with its unfinished 67-account queue. Publication and live verification are separate evidence.
 <!-- /modelling_depth_46 -->
+<!-- change-readings-stage2-20261202 -->
+## Who can change what? Reading supplement 1.0
+
+Twelve additional Art of Change Making core accounts, three editorial practical routes, and per-source primary reading limits are generated from sources/change-readings-stage2/. The first six-reading guide and canonical graph are unchanged by this projection. The current register is 18 developed core accounts and 55 queued. These figures do not confer human editorial acceptance or establish full primary-book/paper reading. Publication identity and actual live checks are separate evidence.
+
+The current 2 December publication packet follows Benjamin's explicit request to publish Transduction and check the running feedback actions. It includes the history-preservation repair, the staged method-choice aid, the missing-path search repair, and an updated maintained events pin. The bounded implementation and still-open corpus, rights, and human-review obligations are recorded in documentation/discussion-actions-20261202.md. Complete exact-head source/browser gates, normal publication, and independent live checks before claiming it is public.
+<!-- /change-readings-stage2-20261202 -->
+
 <!-- change-readings-20261201 -->
 ## Change-making reading guide 1.0
 
@@ -13,12 +21,6 @@ The 1 December 2026 commission authorises a six-reading comparison and 73-destin
 
 The packet is `sources/change-readings/`. Local source/build/browser results and publication identity are separate evidence; consult the current validation logs, Publish workflow, and deployment manifest before claiming publication. Complete unresolved primary reading and use the current source register for later bounded packets; no private corpus import is authorised.
 <!-- /change-readings-20261201 -->
-
-<!-- change-readings-stage2-20261202 -->
-## Who can change what? Reading supplement 1.0
-
-Twelve additional Art of Change Making core accounts, three editorial practical routes, and per-source primary reading limits are generated from sources/change-readings-stage2/. The first six-reading guide and canonical graph are unchanged by this projection. The current register is 18 developed core accounts and 55 queued. These figures do not confer human editorial acceptance or establish full primary-book/paper reading. Publication identity and actual live checks are separate evidence.
-<!-- /change-readings-stage2-20261202 -->
 
 <!-- biographies_107_45 -->
 ## Previous research and reader edition 0.45

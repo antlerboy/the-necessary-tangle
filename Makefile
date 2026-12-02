@@ -1,6 +1,7 @@
 .PHONY: build build-base apply-current apply-practice apply-missing-entry-reports validate serve clean
 
 build: build-base apply-current apply-practice apply-september apply-intake apply-maps apply-library apply-missing-entry-reports apply-submission-review apply-claim-lab apply-weaver apply-update-30 apply-update-31 apply-update-32 apply-update-33 apply-update-34 apply-saidtosomeone apply-update-35 apply-cybernetic-readings apply-isss-wiki apply-update-36 apply-update-37 apply-update-38 apply-update-39 apply-update-40 apply-update-41 apply-readable-atlas apply-syscoi-intake apply-complexity-eight-days apply-sysprac26 apply-making-things-change apply-adventure-42 apply-reader-opening apply-first-pass-depth-44 apply-biographies-45 apply-feedback-observations apply-change-readings apply-modelling-depth-46
+	$(MAKE) apply-method-choice
 
 # Historical validators assert historical release identifiers. Rebuild that
 # baseline, run its gates, then apply and validate the current release.
@@ -263,6 +264,7 @@ validate: build-base
 	python3 scripts/validate_dependency_reader.py
 	python3 scripts/test_portable_guide_publication.py
 	python3 scripts/validate_change_readings_stage2.py
+	$(MAKE) validate-method-choice
 
 apply-missing-entry-reports:
 	python3 scripts/apply_missing_entry_reports_27.py
@@ -429,3 +431,10 @@ apply-change-readings:
 .PHONY: apply-modelling-depth-46
 apply-modelling-depth-46:
 	python3 scripts/apply_modelling_depth_46.py
+
+.PHONY: apply-method-choice validate-method-choice
+apply-method-choice:
+	node scripts/build_method_choice.mjs
+
+validate-method-choice:
+	node scripts/validate_method_choice.mjs
