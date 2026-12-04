@@ -2388,6 +2388,192 @@
       ]
     },
     {
+      "post_id": 29665,
+      "post_url": "https://stream.syscoi.com/2026/12/01/mental-models-context-and-regulation-taylor-2026/",
+      "title": "Mental models, context, and regulation – Taylor (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-01T07:45:00Z",
+      "modified_local": "2026-11-30T16:57:28",
+      "content_sha256": "ed6c18911229a0a93bc670301fa59ea3d8b8fd22ae904b64773eb92176d32acc",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://stream.syscoi.com/2026/12/01/mental-models-context-and-regulation-taylor-2026/",
+      "original_urls": [
+        "https://syscoi.wordpress.com/wp-content/uploads/2026/11/2026-11-25-the-mental-model-for-mental-models-v0.02-bt.pdf",
+        "https://syscoi.wordpress.com/wp-content/uploads/2026/11/2026-11-25-mental-models-context-and-regulation-v0.16-bt.pdf"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Benjamin P Taylor"
+      ],
+      "description": "Benjamin P Taylor introduces two linked papers: a short guide to using the phrase ‘mental model’ and a longer working paper on models, context, and regulation. The accompanying article distinguishes successful prediction of another person’s actions from evidence of the mechanism that person actually uses. It connects that distinction to drawing service models, Rosen’s account of modelling, reasoning and navigation, and results concerning regulation. The two papers are retained together as one grouped reading resource.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/12/01/mental-models-context-and-regulation-taylor-2026/",
+          "locator": "Public article, introduction and the two linked guides; prior public-reading record confirms both PDF texts and the Rosen diagram.",
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-30T16:57:28",
+          "content_sha256": "ed6c18911229a0a93bc670301fa59ea3d8b8fd22ae904b64773eb92176d32acc",
+          "observed_at": "2026-12-04T17:10:19.007Z",
+          "post_url": "https://stream.syscoi.com/2026/12/01/mental-models-context-and-regulation-taylor-2026/",
+          "original_urls": [
+            "https://syscoi.wordpress.com/wp-content/uploads/2026/11/2026-11-25-the-mental-model-for-mental-models-v0.02-bt.pdf",
+            "https://syscoi.wordpress.com/wp-content/uploads/2026/11/2026-11-25-mental-models-context-and-regulation-v0.16-bt.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29672,
+      "post_url": "https://stream.syscoi.com/2026/12/01/sigmund-freud-project-for-a-scientific-psychology-selection-3-5/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 3.5",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-01T10:25:01Z",
+      "modified_local": "2026-12-01T05:26:19",
+      "content_sha256": "77fee56afe7ab1ad458493c2e4335a23902c891cdbbccaca4f4552f72dc38387",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/12/01/sigmund-freud-project-for-a-scientific-psychology-selection-3-5/",
+      "original_urls": [
+        "https://www.academia.edu/community/V9EY6Q",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/12/01/sigmund-freud-project-for-a-scientific-psychology-selection-3-5/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "Jon Awbrey reproduces the concluding passage on primary and secondary psychical processes from Sigmund Freud’s 1895 Project for a Scientific Psychology. Freud proposes that ego inhibition moderates wishful investment and enables the use of indications of reality, distinguishing moderated secondary processes from hallucination and unmoderated defensive processes. This is an excerpt of historical theoretical writing, not contemporary neuroscience evidence.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/12/01/sigmund-freud-project-for-a-scientific-psychology-selection-3-5/",
+          "locator": "The Primary and Secondary Processes in Ψ (concl.); 1954 English translation, pp. 388–389.",
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-01T05:26:19",
+          "content_sha256": "77fee56afe7ab1ad458493c2e4335a23902c891cdbbccaca4f4552f72dc38387",
+          "observed_at": "2026-12-04T17:10:19.971Z",
+          "post_url": "https://stream.syscoi.com/2026/12/01/sigmund-freud-project-for-a-scientific-psychology-selection-3-5/",
+          "original_urls": [
+            "https://www.academia.edu/community/V9EY6Q",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/12/01/sigmund-freud-project-for-a-scientific-psychology-selection-3-5/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29680,
+      "post_url": "https://stream.syscoi.com/2026/12/02/the-anticommunication-imperative-a-tribute-to-herbert-brun-richards-2010/",
+      "title": "The anticommunication imperative: a tribute to Herbert Brün – Richards (2010)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-02T13:58:56Z",
+      "modified_local": "2026-12-02T08:58:56",
+      "content_sha256": "c1804c9d40baa7faa7e21153f1b3041027e1c0c01810fffac5ba9cd49841e036",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://www.jlombardi.net/pdf/richards_anticommunication.pdf",
+      "original_urls": [
+        "https://www.jlombardi.net/pdf/richards_anticommunication.pdf"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Laurence D. Richards"
+      ],
+      "description": "Laurence D. Richards brings Herbert Brün’s anticommunication into conversation with Gordon Pask’s asynchronicity. Benjamin P Taylor’s introduction illustrates the argument with a poem whose meaning is not prescribed in advance: the reader’s attempts to make sense of it can make new thoughts and communications possible. The paper also asks what role the arts can play when established conventions make familiar communication easy but constrain novelty.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/12/02/the-anticommunication-imperative-a-tribute-to-herbert-brun-richards-2010/",
+          "locator": "Public SysCoI introduction and bibliographic attribution; linked paper, Cybernetics & Human Knowing 17(1–2), 11–24 (2010).",
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-02T08:58:56",
+          "content_sha256": "c1804c9d40baa7faa7e21153f1b3041027e1c0c01810fffac5ba9cd49841e036",
+          "observed_at": "2026-12-04T17:10:20.957Z",
+          "post_url": "https://stream.syscoi.com/2026/12/02/the-anticommunication-imperative-a-tribute-to-herbert-brun-richards-2010/",
+          "original_urls": [
+            "https://www.jlombardi.net/pdf/richards_anticommunication.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29682,
+      "post_url": "https://stream.syscoi.com/2026/12/02/sigmund-freud-project-for-a-scientific-psychology-selection-4-1/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 4.1",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-02T16:20:57Z",
+      "modified_local": "2026-12-02T11:28:33",
+      "content_sha256": "1dec4ff6abb5d56f18d995047c17f35efa7fb43ac39e729912d70b85451037b1",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/12/02/sigmund-freud-project-for-a-scientific-psychology-selection-4-1/",
+      "original_urls": [
+        "https://www.academia.edu/community/5Na2jv",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/12/02/sigmund-freud-project-for-a-scientific-psychology-selection-4-1/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "Jon Awbrey reproduces the opening passage on cognitive and reproductive thought from Freud’s 1895 Project for a Scientific Psychology. Freud considers a partial correspondence between a wished-for memory and perception, proposing that judgement analyses a perceptual complex into a relatively constant thing and variable activity or attribute. This is historical theoretical writing, not evidence for a present-day neuroscientific mechanism.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/12/02/sigmund-freud-project-for-a-scientific-psychology-selection-4-1/",
+          "locator": "Cognitive and Reproductive Thought; 1954 English translation, pp. 389–390.",
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-02T11:28:33",
+          "content_sha256": "1dec4ff6abb5d56f18d995047c17f35efa7fb43ac39e729912d70b85451037b1",
+          "observed_at": "2026-12-04T17:10:21.788Z",
+          "post_url": "https://stream.syscoi.com/2026/12/02/sigmund-freud-project-for-a-scientific-psychology-selection-4-1/",
+          "original_urls": [
+            "https://www.academia.edu/community/5Na2jv",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/12/02/sigmund-freud-project-for-a-scientific-psychology-selection-4-1/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        }
+      ]
+    },
+    {
       "post_id": 29688,
       "post_url": "https://stream.syscoi.com/2026/12/02/recognising-oshry-human-systems-practice-proposal-for-the-scio-competency-framework-taylor-2026/",
       "title": "Recognising Oshry human systems practice (proposal for the SCiO Competency Framework) – Taylor (2026)",
@@ -2429,6 +2615,110 @@
             "https://syscoi.wordpress.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
             "https://stream.syscoi.com/2025/05/21/what-lies-beneath-oshry-2025/",
             "https://transduction.systems/entries/person_barry_oshry/"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29691,
+      "post_url": "https://stream.syscoi.com/2026/12/03/sigmund-freud-project-for-a-scientific-psychology-selection-4-2/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 4.2",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-03T08:26:40Z",
+      "modified_local": "2026-12-03T03:28:29",
+      "content_sha256": "259c76f5a5640d689af467bd4162c677084becdbd79fcef986d6318d64fa58ac",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/12/03/sigmund-freud-project-for-a-scientific-psychology-selection-4-2/",
+      "original_urls": [
+        "https://www.academia.edu/community/VXxJNm",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/12/03/sigmund-freud-project-for-a-scientific-psychology-selection-4-2/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "Jon Awbrey reproduces Freud’s account of cognitive and reproductive thought in the 1895 Project for a Scientific Psychology. Freud describes thinking prompted by a mismatch between wished-for and perceived complexes and considers how a remembered movement might bring about the perception sought. This excerpt is historical theoretical writing, not a verified contemporary neuroscientific explanation.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/12/03/sigmund-freud-project-for-a-scientific-psychology-selection-4-2/",
+          "locator": "Cognitive and Reproductive Thought (cont.); 1954 English translation, pp. 390–391.",
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-03T03:28:29",
+          "content_sha256": "259c76f5a5640d689af467bd4162c677084becdbd79fcef986d6318d64fa58ac",
+          "observed_at": "2026-12-04T17:10:22.741Z",
+          "post_url": "https://stream.syscoi.com/2026/12/03/sigmund-freud-project-for-a-scientific-psychology-selection-4-2/",
+          "original_urls": [
+            "https://www.academia.edu/community/VXxJNm",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/12/03/sigmund-freud-project-for-a-scientific-psychology-selection-4-2/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29699,
+      "post_url": "https://stream.syscoi.com/2026/12/04/sigmund-freud-project-for-a-scientific-psychology-selection-4-3/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 4.3",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-04T10:08:46Z",
+      "modified_local": "2026-12-04T05:10:12",
+      "content_sha256": "ed0f257d37c0c4414a4bc60be0ac68104a60559f00a94606831892386f13657b",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/12/04/sigmund-freud-project-for-a-scientific-psychology-selection-4-3/",
+      "original_urls": [
+        "https://www.academia.edu/community/l7PqRN",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/12/04/sigmund-freud-project-for-a-scientific-psychology-selection-4-3/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "Jon Awbrey reproduces the concluding passage on cognitive and reproductive thought from Freud’s 1895 Project for a Scientific Psychology. Freud distinguishes aim-directed reproductive thought from a succession of associations, discussing the interaction of fixed facilitations and changing cathexes and the role of unpleasant paths in directing recall. This is historical theoretical writing, not verified contemporary neuroscientific evidence.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/12/04/sigmund-freud-project-for-a-scientific-psychology-selection-4-3/",
+          "locator": "Cognitive and Reproductive Thought (concl.); 1954 English translation, pp. 391–392.",
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-04T05:10:12",
+          "content_sha256": "ed0f257d37c0c4414a4bc60be0ac68104a60559f00a94606831892386f13657b",
+          "observed_at": "2026-12-04T17:10:23.765Z",
+          "post_url": "https://stream.syscoi.com/2026/12/04/sigmund-freud-project-for-a-scientific-psychology-selection-4-3/",
+          "original_urls": [
+            "https://www.academia.edu/community/l7PqRN",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/12/04/sigmund-freud-project-for-a-scientific-psychology-selection-4-3/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
           ]
         }
       ]
