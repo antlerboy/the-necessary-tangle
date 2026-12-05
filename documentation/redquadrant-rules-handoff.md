@@ -13,7 +13,8 @@ Necessary Tangle 0.22 candidate. Integrate after that candidate is reviewed.
   `#rule-256` on transduction.systems.
 
 The full list is present in the HTML without JavaScript. Its text is checked
-against the supplied list from the Tangle changes thread. The earlier header
+against the maintained JSON. The September 2026 issue preserves the earlier
+wording. The 5 December editorial pass changed the texts, not the numbers. The earlier header
 implementation remains in `site-enhancements.js` for traceability, with its
 initialisation removed. The maintained component reads local data, selects a
 rule on load and on button activation, avoids immediate repetition, and
@@ -61,7 +62,7 @@ CSS, keeping the text readable and the button easy to focus and activate.
   data-rq-rules data-rules-source="/assets/redquadrant-rules.json"
   data-rules-page="https://transduction.systems/little-redquadrant-rules/">
   <p data-rule-text aria-live="polite">Little RedQuadrant rule #1:
-    Start with purpose. A project plan without purpose is decorative administration.</p>
+    Know why you’re here and act accordingly. Say what you’re trying to change before you write the programme plan.</p>
   <button type="button" data-rule-next hidden>Another rule</button>
   <a data-rule-link href="https://transduction.systems/little-redquadrant-rules/#rule-1">This rule</a>
   <a href="https://transduction.systems/little-redquadrant-rules/">All 256 rules</a>

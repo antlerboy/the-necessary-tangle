@@ -3,9 +3,7 @@
 
   const interactiveSelector = "a, button, input, select, textarea, summary, [role='button']";
   const actionSelector = '.open-card, .open-journey, [data-view-link], a[href]';
-  const RULES_COMMENT_API = 'https://api.github.com/repos/antlerboy/the-necessary-tangle/issues/comments/5465271322';
-  const RULES_CACHE_KEY = 'necessary-tangle:little-rq-rules:v1';
-  const RULES_CACHE_MAX_AGE = 7 * 24 * 60 * 60 * 1000;
+  const RULES_SOURCE_URL = '/assets/redquadrant-rules.json';
   const RULES_PAGE = '/little-redquadrant-rules/';
   const MARK_MANIFEST_URL = 'assets/living-marks/manifest.json?v=0.20.3-reader-scio';
 
@@ -117,42 +115,13 @@
     document.head.appendChild(style);
   }
 
-  function parseRulesBody(body) {
-    const matches = [...String(body || '').matchAll(/^\s*(\d{1,3})\.\s*\t?(.+?)\s*$/gm)];
-    return matches
-      .map((match) => ({ number: Number(match[1]), text: match[2].trim() }))
-      .filter((rule) => rule.number >= 1 && rule.number <= 256 && rule.text);
-  }
-
-  function readRulesCache() {
-    try {
-      const cached = JSON.parse(localStorage.getItem(RULES_CACHE_KEY) || 'null');
-      if (!cached || !Array.isArray(cached.rules) || cached.rules.length !== 256) return null;
-      if (Date.now() - Number(cached.savedAt || 0) > RULES_CACHE_MAX_AGE) return null;
-      return cached.rules;
-    } catch (_) {
-      return null;
-    }
-  }
-
-  function writeRulesCache(rules) {
-    try {
-      localStorage.setItem(RULES_CACHE_KEY, JSON.stringify({ savedAt: Date.now(), rules }));
-    } catch (_) { /* caching is optional */ }
-  }
-
   async function loadRules() {
-    const cached = readRulesCache();
-    if (cached) return cached;
-    const response = await fetch(RULES_COMMENT_API, {
-      headers: { Accept: 'application/vnd.github+json' },
-      cache: 'no-cache'
-    });
+    const response = await fetch(RULES_SOURCE_URL, { cache: 'no-cache' });
     if (!response.ok) throw new Error(`Rules source returned ${response.status}`);
-    const payload = await response.json();
-    const rules = parseRulesBody(payload.body);
-    if (rules.length !== 256) throw new Error(`Expected 256 rules, found ${rules.length}`);
-    writeRulesCache(rules);
+    const { rules } = await response.json();
+    if (!Array.isArray(rules) || rules.length !== 256 || rules.some((rule, i) => rule.number !== i + 1 || typeof rule.text !== 'string' || !rule.text.trim())) {
+      throw new Error('Invalid local rules data');
+    }
     return rules;
   }
 
@@ -183,10 +152,7 @@
     }).catch(() => {
       button.textContent = 'little RedQuadrant rules';
       button.disabled = true;
-      shell.querySelector('.rule-all').textContent = 'view the source';
-      shell.querySelector('.rule-all').href = 'https://github.com/antlerboy/the-necessary-tangle/issues/2#issuecomment-5465271322';
-      shell.querySelector('.rule-all').target = '_blank';
-      shell.querySelector('.rule-all').rel = 'noopener';
+      shell.querySelector('.rule-all').textContent = 'read all 256 rules';
     });
   }
 

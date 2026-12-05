@@ -134,8 +134,11 @@ def main():
                     assert identity in (journeys if query['view'] == ['journeys'] else nodes), (path, url)
             elif u.fragment:
                 assert u.fragment in Page(target).ids, (path, url)
-    # Public punctuation follows Benjamin's instruction; canonical wording is otherwise identical.
-    assert Page(DOCS / pages[2]).rules == {r['number']: r['text'].replace('—', ', ').replace('–', '-') for r in rules['rules']}
+    # The current editorial copy requires exact wording and punctuation everywhere.
+    page = DOCS / pages[2]
+    assert Page(page).rules == {r['number']: r['text'] for r in rules['rules']}
+    assert json.loads((ROOT / 'sources/redquadrant-rules.json').read_text()) == rules
+    assert 'Little RedQuadrant rule #1: ' + rules['rules'][0]['text'] in page.read_text()
     css = (DOCS / 'assets/learning-pages.css').read_text()
     assert all(s in css for s in (':focus-visible', 'prefers-reduced-motion', 'prefers-color-scheme:dark', '@media print', '760px'))
     index = (DOCS / 'index.html').read_text()

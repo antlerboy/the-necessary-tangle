@@ -1,4 +1,13 @@
 # Next work
+
+## Little RedQuadrant rules editorial pass, 5 December 2026
+
+Benjamin asked for a voice edit of the 256 rules and replacement of their
+working copies. Keep numbers and permalinks, the page without JavaScript,
+and the random controls. Keep earlier wording in the historical records.
+Check the canonical source, rendered page, and both receiving sites against
+the same 256 texts, then verify publication on all three sites. No atlas
+content or navigation changes are in scope.
 <!-- modelling_depth_46 -->
 ## Current packet: models, assumptions, and decisions 0.46
 
