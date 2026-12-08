@@ -2867,6 +2867,58 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29736,
+      "post_url": "https://stream.syscoi.com/2026/12/08/sigmund-freud-project-for-a-scientific-psychology-selection-5-3/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 5.3",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-08T17:28:06Z",
+      "modified_local": "2026-12-08T12:30:14",
+      "content_sha256": "f5ce706ea88a4bc20bf0de84344b2b0072e16787b27aa0f326a406665ee06add",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/12/08/sigmund-freud-project-for-a-scientific-psychology-selection-5-3/",
+      "original_urls": [
+        "https://www.academia.edu/community/ldo3nK",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/12/08/sigmund-freud-project-for-a-scientific-psychology-selection-5-3/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "Jon Awbrey reproduces Freud’s discussion of how a person cognizes a fellow human being by distinguishing relatively constant features from perceptions that can be understood through memories of their own body, movement, and pain. Freud links this distinction to judgement. This is historical theoretical writing, not verified contemporary neuroscience.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/12/08/sigmund-freud-project-for-a-scientific-psychology-selection-5-3/",
+          "locator": "Remembering and Judging (cont.); 1954 English translation, pp. 393–394.",
+          "checked_at": "2026-12-08"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-08T12:30:14",
+          "content_sha256": "f5ce706ea88a4bc20bf0de84344b2b0072e16787b27aa0f326a406665ee06add",
+          "observed_at": "2026-12-08T18:12:11.431Z",
+          "post_url": "https://stream.syscoi.com/2026/12/08/sigmund-freud-project-for-a-scientific-psychology-selection-5-3/",
+          "original_urls": [
+            "https://www.academia.edu/community/ldo3nK",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/12/08/sigmund-freud-project-for-a-scientific-psychology-selection-5-3/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        }
+      ]
     }
   ]
 }
