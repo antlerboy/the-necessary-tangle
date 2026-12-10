@@ -2919,6 +2919,58 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29745,
+      "post_url": "https://stream.syscoi.com/2026/12/09/sigmund-freud-project-for-a-scientific-psychology-selection-5-4/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 5.4",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-09T16:40:21Z",
+      "modified_local": "2026-12-09T11:45:12",
+      "content_sha256": "68415eae4277e082fc47c7faa8b00bf6e42d6ddf3334a2dbcea26b09ecd80116",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/12/09/sigmund-freud-project-for-a-scientific-psychology-selection-5-4/",
+      "original_urls": [
+        "https://www.academia.edu/community/l7PekN",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/12/09/sigmund-freud-project-for-a-scientific-psychology-selection-5-4/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "Jon Awbrey reproduces Freud’s concluding discussion of remembering and judging, where the wish to re-establish a satisfactory situation gives rise to reproductive reflection and judgement. Freud argues that thought has a practical bearing and that its processes depend on inhibition and the activity of the ego. This is historical theoretical writing, not verified contemporary neuroscience.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/12/09/sigmund-freud-project-for-a-scientific-psychology-selection-5-4/",
+          "locator": "Remembering and Judging (concl.); 1954 English translation, p. 394.",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-09T11:45:12",
+          "content_sha256": "68415eae4277e082fc47c7faa8b00bf6e42d6ddf3334a2dbcea26b09ecd80116",
+          "observed_at": "2026-12-10T10:52:54.329Z",
+          "post_url": "https://stream.syscoi.com/2026/12/09/sigmund-freud-project-for-a-scientific-psychology-selection-5-4/",
+          "original_urls": [
+            "https://www.academia.edu/community/l7PekN",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/12/09/sigmund-freud-project-for-a-scientific-psychology-selection-5-4/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        }
+      ]
     }
   ]
 }
