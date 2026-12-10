@@ -1,5 +1,9 @@
 # Next work
 
+## Making things change roadmaps, 10 December 2026
+
+Add the two-page visual roadmap to the existing guide page with a preview for each edition. Check the page order, page-specific links, and PDF identity on the published site.
+
 ## Little RedQuadrant rules editorial pass, 5 December 2026
 
 Benjamin asked for a voice edit of the 256 rules and replacement of their

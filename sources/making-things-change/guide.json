@@ -23,7 +23,13 @@
       "source_url": "https://chosenpath.wordpress.com/wp-content/uploads/2026/11/2026-11-10-making-things-change-a-systems-change-guide-for-young-people-v0.02-bt.pdf",
       "sha256": "de41b69e0b5109968690da148bcfc6abc118a4ffe6a2f4928a7c4ae8b4a37eba",
       "size_bytes": 6313203,
-      "description": "The current draft. Starts with both a transport barrier and the possibility of making music together; develops systems change, leadership, organisation, and learning."
+      "description": "The current draft. Starts with both a transport barrier and the possibility of making music together; develops systems change, leadership, organisation, and learning.",
+      "roadmap": {
+        "page": 2,
+        "label": "Systems change roadmap",
+        "preview_url": "https://chosenpath.wordpress.com/wp-content/uploads/2026/11/2026-12-10-making-things-change-edition-0.02-systems-change-roadmap-v0.01-bt.png",
+        "alt": "Four connected questions about purpose, seeing, acting, and learning, explored through a college bus and a music group."
+      }
     },
     {
       "id": "v0-01",
@@ -40,7 +46,20 @@
       "description": "The first draft, originally published on 9 November 2026, retained for comparison. Resource links corrected 11 November 2026. Uses the fictional college bus problem to explore systems, boundaries, power, feedback, and practical action.",
       "legacy_filenames": [
         "2026-11-09 Making things change young person’s guide v0.01 BT.pdf"
-      ]
+      ],
+      "roadmap": {
+        "page": 1,
+        "label": "Systems practice roadmap",
+        "preview_url": "https://chosenpath.wordpress.com/wp-content/uploads/2026/11/2026-12-10-making-things-change-edition-0.01-systems-practice-roadmap-v0.01-bt.png",
+        "alt": "A student’s late bus, from the attendance warning through investigation, action, and review."
+      }
     }
-  ]
+  ],
+  "roadmaps": {
+    "filename": "2026-12-10 Making things change visual roadmaps v0.01 BT.pdf",
+    "source_url": "https://chosenpath.wordpress.com/wp-content/uploads/2026/11/2026-12-10-making-things-change-visual-roadmaps-v0.01-bt.pdf",
+    "size_bytes": 3043493,
+    "sha256": "d9314d878b2f7d8a544790735aaf5a48ed4396e3261cc611a49c610c2b492d86",
+    "date": "2026-12-10"
+  }
 }
