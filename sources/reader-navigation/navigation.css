@@ -152,6 +152,8 @@ body:has(#view-home.active) main { padding-bottom: 1rem; }
 #view-map #graphWrap.has-evidence { touch-action: auto; }
 #graphSvg .graph-node-group :is(.graph-label,tspan,.graph-node),
 #graphSvg .graph-edge-group :is(.graph-edge-label,.graph-edge) { cursor: pointer; pointer-events: visiblePainted; }
+#graphSvg .graph-node-group:not(:hover):not(:focus) .graph-label.dense-hidden,
+#graphSvg .graph-node-group:not(:hover):not(:focus) .graph-label.dense-hidden tspan { pointer-events: none; }
 #graphSvg .graph-edge-hit { stroke-width: 16px; vector-effect: non-scaling-stroke; pointer-events: stroke; }
 #graphSvg .graph-node-group:focus .graph-label { text-decoration: underline; }
 #graphSvg .graph-edge-group:focus .graph-edge { stroke: var(--accent); stroke-width: 4; }

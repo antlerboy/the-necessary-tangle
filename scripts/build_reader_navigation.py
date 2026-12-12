@@ -187,6 +187,20 @@ def reader_app(js):
     js = replace(js, "      $('mapIncludeStubs').checked = false;", """      $('mapIncludeStubs').checked = false;
       setHash({ view:'map', focus:mapFocus, depth:'1', layer:'substantive', family:'all' });""")
     js = replace(js, "      svg.setPointerCapture(event.pointerId);", "      // Leave a tap on its original anchor. Only capture a real pan.")
+    # The two-step map used to draw the outer nodes across the names on
+    # the first ring. Leave horizontal room for those names on both sides.
+    js = replace(js, """      const radius = distanceValue === 1
+        ? Math.min(315, Math.max(215, ring.length * 24))
+        : 335 + (distanceValue - 2) * 80;""", """      const twoRings = mode === '2' || mode === 'constellation';
+      const radius = distanceValue === 1
+        ? Math.min(twoRings ? 265 : 315, Math.max(215, ring.length * 24))
+        : 335 + (distanceValue - 2) * 80;
+      const horizontal = twoRings && distanceValue === 2 ? 610 : radius;""")
+    js = replace(js, '          x: 600 + Math.cos(angle) * radius,', '          x: 600 + Math.cos(angle) * horizontal,')
+    js = replace(js, "    $('graphNodes').innerHTML = nodes.map((node) => {", """    // In SVG, later shapes take clicks. Keep the named neighbours above
+    // the background points and paint the selected entry last.
+    const order = node => node.id === mapFocus ? 3 : mapPath.includes(node.id) ? 2 : focusNeighbours.has(node.id) || (wideView && overviewAnchors.has(node.id)) ? 1 : 0;
+    $('graphNodes').innerHTML = [...nodes].sort((a,b) => order(a) - order(b)).map((node) => {""")
     js = replace(js, '      if (total > 4) mapPointerDragged = true;', """      if (!mapPointerDragged && total > (event.pointerType === 'touch' ? 9 : 5)) {
         mapPointerDragged = true;
         if (svg.hasPointerCapture && !svg.hasPointerCapture(event.pointerId)) svg.setPointerCapture(event.pointerId);

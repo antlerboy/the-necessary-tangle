@@ -151,6 +151,29 @@ async function main() {
     report.checks.push({width, visibleLinks:count, directMap:true, scaleFits, readingTopics:6, evidenceReload:true, input:width < 600 ? 'touch' : 'mouse'});
     await context.close();
   }
+  // A second-ring point used to take the click in the middle of this name.
+  const rings = await browser.newContext({viewport:{width:1363,height:936},reducedMotion:'reduce'});
+  const graph = await rings.newPage();
+  await graph.goto(base + '/?motion=off#view=map&focus=concept_viability&layer=substantive&depth=all&display=graph');
+  await graph.locator('#graphNodes .graph-node-group.selected[data-id="concept_viability"]').waitFor();
+  await graph.locator('#mapDepth').selectOption('2');
+  const name = graph.locator('#graphSvg [data-id="person_ivo_velitchkov"] tspan').first();
+  await name.waitFor();
+  await graph.locator('#graphSvg').scrollIntoViewIfNeeded();
+  await graph.screenshot({path:path.join(output,'two-steps.png')});
+  const clear = await name.evaluate(el => {
+    const box = el.getBoundingClientRect();
+    return [...document.querySelectorAll('#graphNodes .graph-node')].every(dot => {
+      const b = dot.getBoundingClientRect();
+      return b.right <= box.left || b.left >= box.right || b.bottom <= box.top || b.top >= box.bottom;
+    });
+  });
+  assert(clear, 'Another node covers the Ivo Velitchkov label');
+  await name.click({timeout:5000});
+  await graph.waitForURL(url => new URLSearchParams(url.hash.slice(1)).get('focus') === 'person_ivo_velitchkov');
+  assert.equal(await graph.locator('#mapSearch').inputValue(),'Ivo Velitchkov');
+  report.checks.push({twoStepLabelClear:true, selectedByName:'Ivo Velitchkov'});
+  await rings.close();
   const plain = await browser.newContext({ javaScriptEnabled: false });
   const page = await plain.newPage();
   await page.goto(base + '/');
