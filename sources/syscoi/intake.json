@@ -173,7 +173,7 @@
       "password_protected": false,
       "published_gmt": "2026-10-13T17:19:14Z",
       "modified_local": "2026-11-18T03:07:14",
-      "content_sha256": "f41539652454f536ccb83f1dcdc37cd233e1ab038b1b5faed346f8800e0b054a",
+      "content_sha256": "89bdf61eb22998f847de68d18e85286e205891769dccaa21d3ff70f91ea9390b",
       "author_id": 1379014,
       "author_name": "Benjamin P Taylor",
       "primary_url": "https://www.linkedin.com/pulse/doing-serious-systems-thinking-means-getting-rid-jackson-obe-pswoe",
@@ -211,6 +211,17 @@
           "observed_at": "2026-11-19T06:59:11.287Z",
           "post_url": "https://stream.syscoi.com/2026/10/13/doing-serious-systems-thinking-means-getting-rid-of-elephants-icebergs-and-leverage-points-jackson-2026-on-linkedin/",
           "original_urls": [
+            "https://www.linkedin.com/pulse/doing-serious-systems-thinking-means-getting-rid-jackson-obe-pswoe",
+            "https://i2insights.org/2026/11/17/serious-systems-thinking/"
+          ]
+        },
+        {
+          "modified_local": "2026-11-18T03:07:14",
+          "content_sha256": "89bdf61eb22998f847de68d18e85286e205891769dccaa21d3ff70f91ea9390b",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/10/13/doing-serious-systems-thinking-means-getting-rid-of-elephants-icebergs-and-leverage-points-jackson-2026-on-linkedin/",
+          "original_urls": [
+            "https://www.linkedin.com/in/dr-mike-c-jackson-obe-b27b7a12/",
             "https://www.linkedin.com/pulse/doing-serious-systems-thinking-means-getting-rid-jackson-obe-pswoe",
             "https://i2insights.org/2026/11/17/serious-systems-thinking/"
           ]
@@ -821,7 +832,7 @@
       "password_protected": false,
       "published_gmt": "2026-11-11T22:18:06Z",
       "modified_local": "2026-11-14T11:02:52",
-      "content_sha256": "d5b12944da4374351ea9dab0ba7464c7caa4bb93eb3a02945257cb6cb3331dae",
+      "content_sha256": "26f54e38904bf042aa65b840da9dfa26783f42d56539e2602dab56fcbfc76344",
       "author_id": 10781160,
       "author_name": "Jon Awbrey",
       "primary_url": "https://oeis.org/wiki/Riffs_and_Rotes",
@@ -887,6 +898,26 @@
             "https://mathstodon.xyz/@Inquiry/113765962017439989",
             "https://www.researchgate.net/post/Riffs_and_Rotes_Overview",
             "https://inquiryintoinquiry.com/2025/01/01/riffs-and-rotes-happy-new-year-2025/"
+          ]
+        },
+        {
+          "modified_local": "2026-11-14T11:02:52",
+          "content_sha256": "26f54e38904bf042aa65b840da9dfa26783f42d56539e2602dab56fcbfc76344",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/11/11/riffs-and-rotes-overview/",
+          "original_urls": [
+            "https://i0.wp.com/inquiryintoinquiry.wordpress.com/wp-content/uploads/2026/11/drf-2025.png?ssl=1",
+            "https://oeis.org/wiki/Riffs_and_Rotes",
+            "https://inquiryintoinquiry.com/2025/01/01/riffs-and-rotes-happy-new-year-2025/",
+            "https://www.academia.edu/community/VBRXgW",
+            "https://groups.google.com/g/cybcom/c/Jw38cbq_WQw",
+            "https://groups.io/g/lawsofform/topic/riffs_and_rotes_overview/122225479",
+            "https://mathstodon.xyz/@Inquiry/117597568641577606",
+            "https://groups.google.com/g/seqfan/c/IKNH_Lb_SvM",
+            "https://www.researchgate.net/post/Riffs_and_Rotes_Overview",
+            "https://groups.google.com/g/structural-modeling/c/SbrtCz6nuQ8",
+            "https://groups.google.com/g/syssciwg/c/UNQ278JDWUs",
+            "https://stream.syscoi.com/2026/11/11/riffs-and-rotes-overview/"
           ]
         }
       ]
@@ -1252,7 +1283,7 @@
       "password_protected": false,
       "published_gmt": "2026-11-15T21:36:21Z",
       "modified_local": "2026-11-16T02:56:43",
-      "content_sha256": "e1eeca71634a511f72c933385556d94d300cd8aeef0c8321c253d17e81b54b72",
+      "content_sha256": "0291eeeff8be79c05c90c44619000d6e9004eb2fd5a4df2c26fdd61f5768d358",
       "author_id": 10781160,
       "author_name": "Jon Awbrey",
       "primary_url": "https://oeis.org/wiki/Riffs_and_Rotes",
@@ -1315,6 +1346,26 @@
           "post_url": "https://stream.syscoi.com/2026/11/15/riffs-and-rotes-finite-partial-functions-overview/",
           "original_urls": [
             "https://inquiryintoinquiry.wordpress.com/wp-content/uploads/2026/11/integer-factorization-finite-partial-function-2.0.png",
+            "https://oeis.org/wiki/Riffs_and_Rotes",
+            "https://www.academia.edu/community/LZpQgJ",
+            "https://groups.google.com/g/cybcom/c/xWcne8BmXk4",
+            "https://groups.io/g/lawsofform/topic/riffs_and_rotes_finite/122282728",
+            "https://mathstodon.xyz/@Inquiry/117620705204765342",
+            "https://mathstodon.xyz/@Inquiry/117620756146346757",
+            "https://groups.google.com/g/seqfan/c/8KVNpH6ay6k",
+            "https://www.researchgate.net/post/Riffs_and_Rotes_Finite_Partial_Functions_Overview",
+            "https://groups.google.com/g/structural-modeling/c/2FPrTPfzncA",
+            "https://groups.google.com/g/syssciwg/c/pQMm26iW6Jw",
+            "https://stream.syscoi.com/2026/11/15/riffs-and-rotes-finite-partial-functions-overview/"
+          ]
+        },
+        {
+          "modified_local": "2026-11-16T02:56:43",
+          "content_sha256": "0291eeeff8be79c05c90c44619000d6e9004eb2fd5a4df2c26fdd61f5768d358",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/11/15/riffs-and-rotes-finite-partial-functions-overview/",
+          "original_urls": [
+            "https://i0.wp.com/inquiryintoinquiry.wordpress.com/wp-content/uploads/2026/11/integer-factorization-finite-partial-function-2.0.png?ssl=1",
             "https://oeis.org/wiki/Riffs_and_Rotes",
             "https://www.academia.edu/community/LZpQgJ",
             "https://groups.google.com/g/cybcom/c/xWcne8BmXk4",
@@ -1528,7 +1579,7 @@
       "password_protected": false,
       "published_gmt": "2026-11-16T15:51:07Z",
       "modified_local": "2026-11-16T10:51:07",
-      "content_sha256": "541ec5275647f61e0ac5b334f1f8a199415bfceef8c4f7457cf6afe2edc5ab70",
+      "content_sha256": "385c60df9f1a4152fe62669e0cc8473c5bf12cedbd4742d62a820f5bf0c17415",
       "author_id": 1379014,
       "author_name": "Benjamin P Taylor",
       "primary_url": "https://www.cyb3rsyn.com/p/teaching-meaning-christian-moore-anderson",
@@ -1566,6 +1617,18 @@
           "original_urls": [
             "https://www.youtube.com/watch?v=1hevoAfoWyU",
             "https://www.cyb3rsyn.com/p/teaching-meaning-christian-moore-anderson"
+          ]
+        },
+        {
+          "modified_local": "2026-11-16T10:51:07",
+          "content_sha256": "385c60df9f1a4152fe62669e0cc8473c5bf12cedbd4742d62a820f5bf0c17415",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/11/16/teaching-meaning-moore-anderson-with-raghavan-2026/",
+          "original_urls": [
+            "https://www.cyb3rsyn.com/p/teaching-meaning-christian-moore-anderson",
+            "https://www.systemspractice.org/events/scio-uk-virtual-open-meeting-november-2026",
+            "https://us06web.zoom.us/meeting/register/P3skP6F8T6-PRG5twV6npg",
+            "https://stream.syscoi.com/2026/09/03/moon-of-the-unforgotten-origin-story-of-the-term-artificial-intelligence/"
           ]
         }
       ]
@@ -3323,7 +3386,7 @@
       "password_protected": false,
       "published_gmt": "2026-12-01T07:45:00Z",
       "modified_local": "2026-11-30T16:57:28",
-      "content_sha256": "ed6c18911229a0a93bc670301fa59ea3d8b8fd22ae904b64773eb92176d32acc",
+      "content_sha256": "53a46f2ec797cb73daa705c00b9aa3756c652a22f80e5f167c5cf47f7f18b2f5",
       "author_id": 1379014,
       "author_name": "Benjamin P Taylor",
       "primary_url": "https://stream.syscoi.com/2026/12/01/mental-models-context-and-regulation-taylor-2026/",
@@ -3353,6 +3416,16 @@
           "original_urls": [
             "https://syscoi.wordpress.com/wp-content/uploads/2026/11/2026-11-25-the-mental-model-for-mental-models-v0.02-bt.pdf",
             "https://syscoi.wordpress.com/wp-content/uploads/2026/11/2026-11-25-mental-models-context-and-regulation-v0.16-bt.pdf"
+          ]
+        },
+        {
+          "modified_local": "2026-11-30T16:57:28",
+          "content_sha256": "53a46f2ec797cb73daa705c00b9aa3756c652a22f80e5f167c5cf47f7f18b2f5",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/12/01/mental-models-context-and-regulation-taylor-2026/",
+          "original_urls": [
+            "https://stream.syscoi.com/wp-content/uploads/2026/11/2026-11-25-the-mental-model-for-mental-models-v0.02-bt.pdf",
+            "https://stream.syscoi.com/wp-content/uploads/2026/11/2026-11-25-mental-models-context-and-regulation-v0.16-bt.pdf"
           ]
         }
       ]
@@ -3509,7 +3582,7 @@
       "password_protected": false,
       "published_gmt": "2026-12-02T22:48:17Z",
       "modified_local": "2026-12-02T17:48:17",
-      "content_sha256": "35bb4c7723c8cc0ba2aaa012b96b345e963a03fa81a06e5dae44ff6b05765ccc",
+      "content_sha256": "d04c21521a4ef6bc5a440db3570a93d089551a51b79e7d15402f639a3d9bc57f",
       "author_id": 1379014,
       "author_name": "Benjamin P Taylor",
       "primary_url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
@@ -3541,6 +3614,17 @@
           "post_url": "https://stream.syscoi.com/2026/12/02/recognising-oshry-human-systems-practice-proposal-for-the-scio-competency-framework-taylor-2026/",
           "original_urls": [
             "https://syscoi.wordpress.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
+            "https://stream.syscoi.com/2025/05/21/what-lies-beneath-oshry-2025/",
+            "https://transduction.systems/entries/person_barry_oshry/"
+          ]
+        },
+        {
+          "modified_local": "2026-12-02T17:48:17",
+          "content_sha256": "d04c21521a4ef6bc5a440db3570a93d089551a51b79e7d15402f639a3d9bc57f",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/12/02/recognising-oshry-human-systems-practice-proposal-for-the-scio-competency-framework-taylor-2026/",
+          "original_urls": [
+            "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
             "https://stream.syscoi.com/2025/05/21/what-lies-beneath-oshry-2025/",
             "https://transduction.systems/entries/person_barry_oshry/"
           ]
@@ -3659,7 +3743,7 @@
       "password_protected": false,
       "published_gmt": "2026-12-05T20:08:27Z",
       "modified_local": "2026-12-05T15:08:27",
-      "content_sha256": "be1a1894d62ce74afb1e6d8c74373bb137422f0e6d7f60836dee8d8c1491f2dc",
+      "content_sha256": "2bbefb5bb3fd4ae160a14ab9042838c555e22184e5c8a946954aad93cfe80f3c",
       "author_id": 1379014,
       "author_name": "Benjamin P Taylor",
       "primary_url": "https://www.youtube.com/watch?v=nqBBNjkAlXM",
@@ -3685,6 +3769,15 @@
           "modified_local": "2026-12-05T15:08:27",
           "content_sha256": "be1a1894d62ce74afb1e6d8c74373bb137422f0e6d7f60836dee8d8c1491f2dc",
           "observed_at": "2026-12-07T14:38:16.807Z",
+          "post_url": "https://stream.syscoi.com/2026/12/05/stafford-beer-song-official-video-everything-is-great-carsie-blanton-and-burning-hell-official-2026/",
+          "original_urls": [
+            "https://www.youtube.com/watch?v=nqBBNjkAlXM"
+          ]
+        },
+        {
+          "modified_local": "2026-12-05T15:08:27",
+          "content_sha256": "2bbefb5bb3fd4ae160a14ab9042838c555e22184e5c8a946954aad93cfe80f3c",
+          "observed_at": "2026-12-12T00:45:11.361Z",
           "post_url": "https://stream.syscoi.com/2026/12/05/stafford-beer-song-official-video-everything-is-great-carsie-blanton-and-burning-hell-official-2026/",
           "original_urls": [
             "https://www.youtube.com/watch?v=nqBBNjkAlXM"
