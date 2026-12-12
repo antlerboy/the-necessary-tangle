@@ -257,7 +257,7 @@ validate: build-base
 	python3 scripts/validate_change_readings.py
 	python3 scripts/test_portable_guide_publication.py
 	$(MAKE) apply-modelling-depth-46
-	python3 scripts/validate_modelling_depth_46.py
+	SYSCOI_INTAKE_MANIFEST=sources/syscoi/releases/0.47/intake.json python3 scripts/validate_modelling_depth_46.py
 	node scripts/test_modelling_depth_46.cjs
 	node --check sources/modelling-depth-46/loop-reader.js
 	python3 scripts/reconcile_feedback_observations.py --check
