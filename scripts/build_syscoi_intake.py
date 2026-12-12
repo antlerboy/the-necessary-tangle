@@ -284,9 +284,9 @@ def main():
     next_path = ROOT / 'documentation/NEXT_WORK.md'
     text = next_path.read_text(encoding='utf-8')
     text = re.sub(r'<!-- ' + MARKER + r' -->.*?<!-- /' + MARKER + r' -->\s*', '', text, flags=re.S).rstrip()
-    text += '\n\n<!-- ' + MARKER + ' -->\n## Standing intake: public SysCoI resources\n\nThe existing hourly publication worker maintains `sources/syscoi/intake.json`. This final build overlay publishes attributed source resources at `/library/syscoi/` and in the source register; graph nodes, profiles, relationships, and random-entry eligibility remain unchanged. See `documentation/SYSCOI_INTAKE.md` for merge and verification rules. The public data records each post ID, content hash, and canonical resource identity. Deployment identity and live checks belong to deployment.json and the Publish workflow.\n<!-- /' + MARKER + ' -->\n'
+    text += '\n\n<!-- ' + MARKER + ' -->\n## Standing intake: public SysCoI resources\n\nThe existing hourly publication worker maintains `sources/syscoi/intake.json`. The source register and `sources/syscoi/relationships.json` must agree. Check the live graph against the sources and passage evidence, including unresolved earlier records, before counting a post as connected. See `documentation/SYSCOI_INTAKE.md` for merge and verification rules. The public data records each post ID, content hash, and canonical resource identity. Deployment identity and live checks belong to deployment.json and the Publish workflow.\n<!-- /' + MARKER + ' -->\n'
     next_path.write_text(text, encoding='utf-8')
-    print(f'SysCoI intake: {intake["post_count"]} posts, {intake["resource_count"]} resources, {intake["reused_resource_count"]} existing resource routes; no graph additions.')
+    print(f'SysCoI intake: {intake["post_count"]} posts, {intake["resource_count"]} resources, {intake["reused_resource_count"]} existing resource routes. The relationship stage checks graph integration separately.')
 
 
 if __name__ == '__main__':

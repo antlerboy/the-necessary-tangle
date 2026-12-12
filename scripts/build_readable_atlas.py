@@ -184,6 +184,10 @@ def main():
             return '<li>Source record unavailable: ' + esc(ident) + '</li>'
         url = source.get('url', '')
         title = '<a href="' + esc(url) + '">' + esc(source['title']) + '</a>' if url.startswith(('https://', 'http://')) else esc(source['title']) + ' · No public link'
+        if 'syscoi_relationships_47' in data and ident.startswith('src_syscoi_post_'):
+            key = ident.removeprefix('src_syscoi_post_')
+            if any(str(p['post_id']) == key for p in data['syscoi_intake']['posts']):
+                title += ' · <a href="/library/syscoi/#post-' + esc(key) + '">Read the passage notes</a>'
         return '<li>' + title + ' <small>(' + esc(human(source.get('review_status'))) + ')</small></li>'
 
     sections = [('Summary', 'summary'), ('Implications for practice', 'why_it_matters'), ('Key distinctions', 'key_distinctions'), ('Historical development', 'historical_lineage'), ('Ideas it depends on', 'logical_antecedents'), ('Further developments', 'dependent_subsequents'), ('Connections to practice', 'practice_connections'), ('Common confusions', 'common_misreadings'), ('Further checks', 'open_checks')]
@@ -319,6 +323,18 @@ def main():
         app = app.replace("      accepted: 'Accepted in this release',",
                           "      research_pass_needs_editor: 'Awaiting editorial review',\n"
                           "      accepted: 'Accepted in this release',", 1)
+    # The same evidence is visible from either endpoint, even for works without an essay.
+    if 'syscoi_relationships_47' in data and 'syscoi-passage-link' not in app:
+        anchor = "    const source = sourceById.get(evidence.source_id);"
+        assert app.count(anchor) == 1
+        app = app.replace(anchor, anchor + '''
+    const reading = DATA.syscoi_intake?.posts?.find(p => p.source_id === evidence.source_id);
+    const passage = evidence.connection_pass === 'syscoi_relationships_47' && evidence.url
+      ? `<p class="syscoi-passage-link"><a href="${esc(evidence.url)}">Open the source</a>${reading ? ` · <a href="/library/syscoi/#post-${esc(reading.post_id)}">Read the passage notes</a>` : ''}</p>`
+      : '';''', 1)
+        locator = "<p><strong>${esc(evidence.locator || 'Evidence record')}</strong></p>"
+        assert locator in app
+        app = app.replace(locator, locator + '${passage}', 1)
     app_path.write_text(app, encoding='utf-8')
 
     sitemap_path = DOCS / 'sitemap.xml'
