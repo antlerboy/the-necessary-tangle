@@ -44,7 +44,12 @@ module.exports = async function checkConnections(base, page, context, width, con
   assert.equal(await page.locator('#drawerBody .entry-head h1').textContent(), work.label);
   const back = page.locator('#drawerBody a[href="/library/syscoi/#post-29664"]').first();
   await back.waitFor({state: 'attached'});
-  assert.ok(await page.locator('#drawerBody .inspect-edge').count() >= 4);
+  const edgeLinks = page.locator('#drawerBody a.inspect-edge-link[data-edge]');
+  await edgeLinks.first().waitFor({state: 'attached'});
+  const actualIds = await edgeLinks.evaluateAll(links => links.map(link => link.dataset.edge));
+  const expectedIds = packet.edges.filter(e => e.source === work.id || e.target === work.id).map(e => e.id);
+  assert.ok(expectedIds.length >= 4);
+  assert.ok(expectedIds.every(id => actualIds.includes(id)));
   await back.click();
   await page.waitForURL('**/library/syscoi/#post-29664');
   if (width === 1440) {

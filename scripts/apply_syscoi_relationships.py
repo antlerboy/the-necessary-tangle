@@ -282,7 +282,24 @@ def render_connections(data, intake):
     return html.replace('</head>', '<style>article.syscoi-resource{overflow-wrap:anywhere} .syscoi-resource [data-edge]{border-left:.2rem solid currentColor;padding-left:1rem;margin:1.2rem 0} .syscoi-resource [data-edge] p{margin:.45rem 0}</style></head>', 1)
 
 
+def preserve_titles(reverse=False):
+    # The legacy prose formatter also rewrote cited titles after navigation.
+    path = DOCS / 'assets/reader-punctuation.js'
+    if reverse and not path.exists():
+        return
+    original = 'script,style,textarea,input,code,pre'
+    protected = original + ',#drawerBody .entry-head h1,.source-card h3,a.entry-link'
+    js = path.read_text(encoding='utf-8')
+    if reverse:
+        js = js.replace(protected, original)
+    elif protected not in js:
+        assert js.count(original) == 1, 'Review the reader punctuation rules'
+        js = js.replace(original, protected)
+    path.write_text(js, encoding='utf-8')
+
+
 def release_outputs(data, packet):
+    preserve_titles()
     intake = data['syscoi_intake']
     audit = intake['audit']
     destination = DOCS / 'library/syscoi'
@@ -363,6 +380,7 @@ def release_outputs(data, packet):
     text = re.sub(r'<a id="releaseBadge"[^>]*>Release [^<]+</a>', '<a id="releaseBadge" data-reader-release="0.47" href="/versions/" aria-label="Version history, current release 0.47">Release 0.47</a>', text, count=1)
     text = re.sub(r'assets/public-data.js\?v=[^"\s]+', 'assets/public-data.js?v=0.47-syscoi-20261212', text)
     text = re.sub(r'assets/app.js\?v=[^"\s]+', 'assets/app.js?v=0.47-syscoi', text)
+    text = re.sub(r'assets/reader-punctuation.js\?v=[^"\s]+', 'assets/reader-punctuation.js?v=0.47-titles', text)
     aggregate = data['relational_depth']['aggregate']
     measures = [(data['meta']['public_entry_count'], 'readable public entries'), (aggregate['reader_connected_entries'], 'with reader connections'),
                 (aggregate['connection_bands'].get('rich', 0) + aggregate['connection_bands'].get('developing', 0), 'developing or rich'), (aggregate['reader_statements'], 'reader relationship statements')]
@@ -393,6 +411,7 @@ def main():
     args = parser.parse_args()
     data = load(ROOT / 'data/public-data.json')
     if args.reverse:
+        preserve_titles(reverse=True)
         if MARK in data:
             write(restore(data))
 
