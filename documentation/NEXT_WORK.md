@@ -1,5 +1,9 @@
 # Next work
 
+## SysCoI reading, 12 December 2026
+
+Add the four public posts since 9 December, check their source links and summaries, and make the introduction to the reading list clearer. Verify the collection, search, post links, and public counts on desktop and mobile. Keep edition 0.46, the atlas relationships, and the outstanding research requests in issue #2 unchanged.
+
 ## Making things change roadmaps, 10 December 2026
 
 Add the two-page visual roadmap to the existing guide page with a preview for each edition. Check the page order, page-specific links, and PDF identity on the published site.

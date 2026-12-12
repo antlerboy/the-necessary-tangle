@@ -216,9 +216,9 @@ def projection(manifest, original, catalogue):
 def render(manifest, intake, data):
     from build_readable_atlas import page, esc
     posts = {p['post_id']: p for p in manifest['posts']}
-    body = '<p>Reading discovered through the Systems Community of Inquiry. Each resource keeps its original author, source links, and the public post that brought it here. Existing atlas records are linked where the same work is already represented.</p>'
-    body += f'<p>{intake["post_count"]} public posts, {intake["resource_count"]} resources, and {intake["reused_resource_count"]} existing resource routes reconciled since 24 October 2026.</p>'
-    body += '<p><a href="/library/?collection=SysCoI%20reading">Search these additions</a> · <a href="/library/">Search all sources</a> · <a href="intake.json">Download records and provenance</a></p>'
+    body = '<p>What have people been reading at the Systems Community of Inquiry? Follow a title to the source, or use the link below it to see who shared it and what they said.</p>'
+    body += f'<p>Since 24 October 2026, {intake["post_count"]} posts have pointed to {intake["resource_count"]} works. If a work comes up more than once, the links to the posts sit together.</p>'
+    body += '<p><a href="/library/?collection=SysCoI%20reading">Search these additions</a> · <a href="/library/">Search all sources</a> · <a href="intake.json">Download the reading list and sources (JSON)</a></p>'
     for resource in sorted(intake['resources'], key=lambda r: r['latest_published_gmt'], reverse=True):
         body += '<article class="syscoi-resource">' + ''.join(f'<span id="post-{ident}"></span>' for ident in resource['post_ids'])
         body += '<h2><a href="' + esc(resource['url']) + '">' + esc(resource['title']) + '</a></h2>'
@@ -243,7 +243,7 @@ def render(manifest, intake, data):
         if resource['existing_catalogue_ids']:
             body += '<p><a href="/library/?item=' + esc(resource['existing_catalogue_ids'][0]) + '">Existing source reading</a></p>'
         body += '</article>'
-    return page('SysCoI reading', 'Attributed sources discovered through the Systems Community of Inquiry, with duplicate resources reconciled and original links preserved.', '/library/syscoi/', body, data['meta']['release'])
+    return page('SysCoI reading', 'Books, papers, and other work shared through the Systems Community of Inquiry, with links to the discussions.', '/library/syscoi/', body, data['meta']['release'])
 
 
 def write_json(path, value):
@@ -273,7 +273,7 @@ def main():
     library_path = ROOT / 'docs/library/index.html'
     text = library_path.read_text(encoding='utf-8')
     text = re.sub(r'<!-- ' + MARKER + r' -->.*?<!-- /' + MARKER + r' -->\s*', '', text, flags=re.S)
-    block = '<!-- ' + MARKER + ' --><section class="resource-pathways" id="syscoi-reading"><h2><a href="/library/syscoi/">New reading from SysCoI</a></h2><p>Public posts, original sources, and attributed descriptions, with existing resource records brought together.</p></section><!-- /' + MARKER + ' -->'
+    block = '<!-- ' + MARKER + ' --><section class="resource-pathways" id="syscoi-reading"><h2><a href="/library/syscoi/">New reading from SysCoI</a></h2><p>See what people have shared, read a short account of each piece, and follow the links to the original.</p></section><!-- /' + MARKER + ' -->'
     library_path.write_text(text.replace('</header>', '</header>' + block, 1), encoding='utf-8')
     next_path = ROOT / 'documentation/NEXT_WORK.md'
     text = next_path.read_text(encoding='utf-8')
