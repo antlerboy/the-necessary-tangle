@@ -168,6 +168,15 @@ def apply_packet(data, packet):
     for resource in intake['resources']:
         resource['atlas_ids'] = sorted({current[k]['atlas_id'] for k in resource['post_ids'] if current[k]['atlas_id']})
         resource['edge_ids'] = sorted({eid for k in resource['post_ids'] for eid in by_post[k]})
+    follow_up = {
+        28818: 'The travel notice offers two workshops. Check the programme and connect the workshop descriptions directly.',
+        28846: 'The surviving title is a LinkedIn URL. Recover the text before attributing an argument to Luke Craven.',
+        28850: 'The newsletter index gives a title and strapline. Read the article to identify the example McAra uses.',
+        29033: 'Only the series title and link are available. Locate the author’s account of how practice changes.',
+        29130: 'The series links to episode 95. Individual guests’ views need episode references.',
+        29134: 'A call for proposals records an invitation. Check the published programme for relevant sessions.',
+        29283: 'The issue index lists the essay. Locate its example of inference before connecting a particular claim.',
+    }
     results = []
     for k, item in sorted(older.items()):
         i = 'publication_syscoi_post_' + str(k)
@@ -179,7 +188,7 @@ def apply_packet(data, packet):
         results.append(dict(post_id=k, post_url=item['url'], title=item['title'], atlas_id=i if entry else None,
                             before=before, after=after, status=state,
                             note=item.get('summary', '') if not entry else
-                            'Check the original material for a specific passage, beyond the discovery notice.' if not after else ''))
+                            follow_up.get(k, 'Check the source beyond the discovery notice.') if not after else ''))
     audit = dict(release=RELEASE, earlier=results, intake_count=len(current),
                  connected=sum(bool(p['atlas_id']) for p in current.values()),
                  pending=[k for k, p in current.items() if not p['atlas_id']],
@@ -262,6 +271,8 @@ def render_connections(data, intake):
         return match[0][:-10] + out + '</article>'
 
     html = render(load(SOURCE / 'intake.json'), intake, data)
+    html = html.replace('They point to ' + str(intake['resource_count']) + ' works.',
+                        'They give ' + str(intake['resource_count']) + ' reading links. Several may refer to passages in one work.')
     html = re.sub(r'<article class="syscoi-resource">.*?</article>', expand, html, flags=re.S)
     note = ('<p>Each reading links to the relevant parts of the atlas. Follow a connection to see what the author says, '
             'or where an editor suggests a comparison. ' + link('/updates/2026-12-12-syscoi/', 'Try four examples')
@@ -274,7 +285,7 @@ def release_outputs(data, packet):
     intake = data['syscoi_intake']
     audit = intake['audit']
     destination = DOCS / 'library/syscoi'
-    write_json(destination / 'intake.json', intake)
+    write_json(destination / 'intake.json', dict(intake, observed_posts=load(SOURCE / 'intake.json')['posts']))
     write_json(destination / 'audit.json', audit)
     (destination / 'index.html').write_text(render_connections(data, intake), encoding='utf-8')
     path = DOCS / 'library/catalogue.json'

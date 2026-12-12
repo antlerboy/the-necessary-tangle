@@ -7,7 +7,7 @@
     {
       "post_id": 26884,
       "post_url": "https://stream.syscoi.com/2026/02/07/laws-of-form-conference-2026-lof26-10-14-august-2026-university-of-cambridge-uk/",
-      "title": "Laws of Form Conference 2026 (LoF26), 10 – 14 August 2026, University of Cambridge,&nbsp;UK",
+      "title": "Laws of Form Conference 2026 (LoF26), 10 – 14 August 2026, University of Cambridge, UK",
       "status": "publish",
       "password_protected": false,
       "published_gmt": "2026-02-07T21:18:48Z",
@@ -288,13 +288,13 @@
       ],
       "canonical_aliases": [],
       "source_authors": [],
-      "description": "The public SysCoI post names this resource ‘An Introduction to Cybernetics – TextbookLudos’ and links to the site below. The destination returned HTTP 403 when checked on 7 November 2026. Its contents, authorship, features, and coverage could not be verified; the discovery link is retained here without a descriptive account of unseen material.",
-      "description_status": "link_only_access_limited",
+      "description": "TextbookLudos turns questions from W. Ross Ashby’s An Introduction to Cybernetics into experiments. In chapter 5 you can disturb a machine to see whether it recovers. Chapter 6 lets you investigate one without seeing inside it.",
+      "description_status": "source_scoped_summary",
       "description_sources": [
         {
-          "url": "https://stream.syscoi.com/2026/10/28/an-introduction-to-cybernetics-textbookludos/",
-          "locator": "Public post title and outbound URL; destination retrieval returned HTTP 403",
-          "checked_at": "2026-11-07"
+          "url": "https://ludos.benjaming98765.chatgpt.site/books/ashby-v2/",
+          "locator": "Workshop introduction and chapters 5 and 6",
+          "checked_at": "2026-12-12"
         }
       ],
       "versions": [
@@ -2361,7 +2361,7 @@
     {
       "post_id": 29581,
       "post_url": "https://stream.syscoi.com/2026/11/23/the-life-and-opinions-of-tristram-shandy-gentleman-orourke-2026/",
-      "title": "The Life and Opinions of Tristram Shandy, Gentleman – O’Rourke&nbsp;(2026)",
+      "title": "The Life and Opinions of Tristram Shandy, Gentleman – O’Rourke (2026)",
       "status": "publish",
       "password_protected": false,
       "published_gmt": "2026-11-23T09:23:31Z",
@@ -3753,11 +3753,16 @@
       "canonical_aliases": [],
       "source_authors": [
         "Carsie Blanton",
-        "Burning Hell Official"
+        "The Burning Hell"
       ],
-      "description": "Benjamin P Taylor links and embeds the official music video ‘STAFFORD BEER’, credited in the post to Carsie Blanton and Burning Hell Official. The video destination was not accessible in the public source check; no description of its lyrics, music, or argument is inferred.",
-      "description_status": "link_only_access_limited",
+      "description": "Carsie Blanton and The Burning Hell put Stafford Beer’s observation about purpose to work in a song about phones, schools, and the news. The artists publish the words with the recording. The SysCoI post links to the video.",
+      "description_status": "source_scoped_summary",
       "description_sources": [
+        {
+          "url": "https://carsieblanton.bandcamp.com/track/stafford-beer",
+          "locator": "Official track credits and lyrics on Bandcamp",
+          "checked_at": "2026-12-12"
+        },
         {
           "url": "https://stream.syscoi.com/2026/12/05/stafford-beer-song-official-video-everything-is-great-carsie-blanton-and-burning-hell-official-2026/",
           "locator": "WordPress quote, credited official YouTube link and embedded video; direct video read inaccessible.",

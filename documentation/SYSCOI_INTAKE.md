@@ -8,7 +8,7 @@ The deterministic final build overlay publishes the resources at `https://transd
 
 Source registration is the first stage. The second uses `sources/syscoi/relationships.json` to connect each reading to the public atlas. Both stages belong to the same update. A catalogue entry, an author credit, an event notice, and a list of URLs cannot by themselves pass the test for a substantive connection.
 
-The initial reconciliation covers the six public posts found after the 24 October 2026 intake through the check on 7 November. O’Rourke reuses `cybernetic_reading_orourke`, `src_syscoi_post_29183`, and `publication_syscoi_post_29183`. Five further resources enter the source register. Ludos retains its verified public title/link and precise HTTP 403 access limitation. Other descriptions cite the primary page or the publisher’s own announcement and state any reading limits.
+The initial reconciliation covers the six public posts found after the 24 October 2026 intake through the check on 7 November. O’Rourke reuses `cybernetic_reading_orourke`, `src_syscoi_post_29183`, and `publication_syscoi_post_29183`. Five further resources enter the source register. The original TextbookLudos link returned HTTP 403 in November. The 12 December reading now points directly to the verified Ashby workshop. Other descriptions cite the primary page or the publisher’s own announcement and state any reading limits.
 
 ## Writer procedure
 

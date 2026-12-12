@@ -56,7 +56,7 @@
     {
       "post_id": 29394,
       "content_sha256": "8415900767eed76d4139cf0a5057e9377abaef93739691e4c3b44ced1e4939ba",
-      "pending": "TextbookLudos returned HTTP 403. Check the lessons themselves before identifying a text or a treatment of cybernetics."
+      "atlas_id": "publication_syscoi_post_29394"
     },
     {
       "post_id": 29398,
@@ -391,7 +391,7 @@
     {
       "post_id": 29711,
       "content_sha256": "2bbefb5bb3fd4ae160a14ab9042838c555e22184e5c8a946954aad93cfe80f3c",
-      "pending": "The post gives the video credit. Check the recording or an authorised transcript before interpreting the song."
+      "atlas_id": "publication_syscoi_post_29711"
     },
     {
       "post_id": 29715,
@@ -487,6 +487,12 @@
       "id": "publication_syscoi_post_27809",
       "label": "The Hand That Thinks – Complexity, causality and the gap nobody manages – Aziz (2026)",
       "description": "Abdul Aziz asks what assumptions a practitioner makes in choosing a method for dealing with complexity. He argues that the observer helps determine the complexity they describe, and asks who attends to the gap between an organising idea and the structures put in place.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29394",
+      "label": "TextbookLudos – Ashby’s Cybernetics Workshop",
+      "description": "TextbookLudos turns questions from W. Ross Ashby’s An Introduction to Cybernetics into experiments. In chapter 5 you can disturb a machine to see whether it recovers. Chapter 6 lets you investigate one without seeing inside it.",
       "entity_type": "publication"
     },
     {
@@ -775,6 +781,12 @@
       "id": "publication_syscoi_post_29688",
       "label": "Recognising Oshry human systems practice (proposal for the SCiO Competency Framework) – Taylor (2026)",
       "description": "Benjamin P Taylor proposes that SCiO recognise Barry Oshry’s Organic Systems Framework under Systems Knowledge & Skills. He follows the movement of responsibility between people in Top, Bottom, Middle, and Customer positions and examines the collective effects of individuating, integrating, differentiating, and homogenising. A worked example follows a programme manager caught between two sponsors. The paper sets out what a practitioner could change and what a portfolio assessor could examine to judge the result. Version 0.02, 15 October 2026, records the author’s proposal to SCiO.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29711",
+      "label": "Stafford Beer – Carsie Blanton and The Burning Hell",
+      "description": "Carsie Blanton and The Burning Hell put Stafford Beer’s observation about purpose to work in a song about phones, schools, and the news. The artists publish the words with the recording. The SysCoI post links to the video.",
       "entity_type": "publication"
     },
     {
@@ -2626,6 +2638,54 @@
       ]
     },
     {
+      "id": "e_syscoi_29394_6bffed176a",
+      "source": "publication_syscoi_post_29394",
+      "target": "concept_black_box",
+      "relation_type": "provides_practice_for",
+      "plain_phrase": "offers an exercise in investigating a",
+      "scope_conditions": "Chapter 6 asks the reader to experiment with a machine whose workings are hidden. Which observations would separate two different explanations of the same output?",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29394,
+          "locator": "Ashby v2, chapter 6, The black box",
+          "url": "https://ludos.benjaming98765.chatgpt.site/books/ashby-v2/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29394_111dc394e6",
+      "source": "publication_syscoi_post_29394",
+      "target": "person_w_ross_ashby",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "adapts questions from the textbook by",
+      "scope_conditions": "The workshop gives Ashby as author of the book. The credit for the book does not identify the developer of the interactive exercises.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29394,
+          "locator": "Workshop introduction and book credits",
+          "url": "https://ludos.benjaming98765.chatgpt.site/books/ashby-v2/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29711_e8f277106e",
+      "source": "publication_syscoi_post_29711",
+      "target": "concept_purpose",
+      "relation_type": "illustrates",
+      "plain_phrase": "turns repeated outcomes into a satirical account of",
+      "scope_conditions": "A phone can perform several functions at once. Which of its effects would lead a user or an advertiser to describe its purpose differently? This reading draws on the published lyrics.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29711,
+          "locator": "Artists’ lyric sheet, verse about the phone and the recurring refrain",
+          "url": "https://carsieblanton.bandcamp.com/track/stafford-beer"
+        }
+      ]
+    },
+    {
       "id": "e_syscoi_28825_dbe79bf050",
       "source": "publication_syscoi_post_28825",
       "target": "concept_regulation",
@@ -3074,6 +3134,294 @@
       ]
     },
     {
+      "id": "e_syscoi_28822_d2e10f824a",
+      "source": "publication_syscoi_post_28822",
+      "target": "concept_interrelationships",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "invites an account of how people and places develop through",
+      "scope_conditions": "The event description asks how participation in a world helps constitute the participants. This records the advertised question, leaving Ingold’s answer open.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28822,
+          "locator": "House of Complexity, 29 September event description on participation, materials, and places",
+          "url": "https://www.eventbrite.com.au/e/making-our-way-with-tim-ingold-tickets-1996006024751"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28828_9355d8e4e2",
+      "source": "publication_syscoi_post_28828",
+      "target": "tradition_control_theory",
+      "relation_type": "teaching_account_of",
+      "plain_phrase": "collects recorded conversations about",
+      "scope_conditions": "This is a route to the podcast series. The guest and particular argument must be identified for any claim drawn from an episode.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28828,
+          "locator": "inControl, publisher’s description of the series",
+          "url": "https://www.incontrolpodcast.com/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28862_feea64ba59",
+      "source": "publication_syscoi_post_28862",
+      "target": "concept_homeostasis",
+      "relation_type": "critiques",
+      "plain_phrase": "questions the political uses of ecological",
+      "scope_conditions": "Davis considers Curtis’s treatment of Brautigan. Read the passage for the difference between describing regulation and assuming that a social arrangement is naturally balanced.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 28862,
+          "locator": "Burning Shore, discussion of Curtis, Brautigan, and ecological balance",
+          "url": "https://www.burningshore.com/p/machines-of-loving-grace"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28877_db3c72b626",
+      "source": "publication_syscoi_post_28877",
+      "target": "method_or_methodology_critical_systems_heuristics_csh",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "distinguishes two uses of",
+      "scope_conditions": "Belshaw describes using the questions to examine what happens and to ask what ought to happen. He identifies reconciling the answers as the difficulty.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28877,
+          "locator": "Day one, Belshaw’s account of Tony Korycki’s session",
+          "url": "https://substrate.dougbelshaw.com/sysprac26-day-1"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28877_a13c582b66",
+      "source": "publication_syscoi_post_28877",
+      "target": "method_or_methodology_multi_methodology_including_sosm",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "reports an exercise in",
+      "scope_conditions": "McCormac and Hoverstadt asked participants to try combining methods. Belshaw gives an attendee’s account of the exercise.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28877,
+          "locator": "Day one, Multi-Methodology workshop following the heuristics session",
+          "url": "https://substrate.dougbelshaw.com/sysprac26-day-1"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28881_6961aa532b",
+      "source": "publication_syscoi_post_28881",
+      "target": "concept_autonomy",
+      "relation_type": "proposes_condition_for",
+      "plain_phrase": "asks when a dependence on a shared service erodes",
+      "scope_conditions": "Velitchkov singles out the difficulty of replacing a provider. Coordination can increase what participants can do while making it harder to leave.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28881,
+          "locator": "SCiO session description, discussion of concentration and replaceability",
+          "url": "https://www.systemspractice.org/resources/second-law-technodynamics"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28881_0febdebbe8",
+      "source": "publication_syscoi_post_28881",
+      "target": "concept_cohesion",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "examines who bears the cost of",
+      "scope_conditions": "The example of a platform serving many organisations suggests asking who could replace it and what they would lose if they did.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28881,
+          "locator": "SCiO session description, opening argument and platform examples",
+          "url": "https://www.systemspractice.org/resources/second-law-technodynamics"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28910_fc16e9cf7b",
+      "source": "publication_syscoi_post_28910",
+      "target": "intervention_skill_flawless_consulting",
+      "relation_type": "applies",
+      "plain_phrase": "tests two social work dilemmas against",
+      "scope_conditions": "One person has to influence colleagues from inside an organisation. The other wants practice to survive the end of a contract. The episode description sets out both situations.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28910,
+          "locator": "Messy Social Work, 19 August, description of Rich’s and Tim’s dilemmas",
+          "url": "https://podcasts.apple.com/gb/podcast/peter-block-relationships-resistance-and-the/id1651861448?i=1000784340454"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28942_5ec733e5cd",
+      "source": "publication_syscoi_post_28942",
+      "target": "person_stafford_beer",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "is a centenary documentary about",
+      "scope_conditions": "Metaphorum presents the film as a commemoration. This identifies its subject and occasion without treating its title as evidence for a biographical claim.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28942,
+          "locator": "Metaphorum centenary programme, documentary listing, and SysCoI film link",
+          "url": "https://metaphorum.org/100-years-of-stafford-beer"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28959_9ad9496cff",
+      "source": "publication_syscoi_post_28959",
+      "target": "concept_multiple_perspectives",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "asks what enables a transition between",
+      "scope_conditions": "Welsch asks how reason moves between forms of rationality. In a meeting that would raise a further question about how a judgement made in one vocabulary is heard in another.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28959,
+          "locator": "Welsch, section on transversal reason and reason altogether",
+          "url": "https://welsch.uni-jena.de/papers/W_Welsch_Rationality_and_Reason_Today.html"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29014_a6caa186f1",
+      "source": "publication_syscoi_post_29014",
+      "target": "concept_adaptation",
+      "relation_type": "introduces_distinction",
+      "plain_phrase": "distinguishes active and passive forms of",
+      "scope_conditions": "Hjorteland uses a response to cold to explain the distinction. The account of directive correlation then follows changes in the environment alongside changes in an organisation.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29014,
+          "locator": "Emery’s map, illustration of responses to cold and following paragraph on directive correlation",
+          "url": "https://www.linkedin.com/pulse/map-nobody-knows-trond-hjorteland-8roxe"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29091_158a8bd5be",
+      "source": "publication_syscoi_post_29091",
+      "target": "tradition_control_theory",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "examines brains and artificial intelligence through",
+      "scope_conditions": "The interviewer asks Raginsky about biological autonomy. The chapter list identifies where the conversation turns to perceptual control and active inference.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29091,
+          "locator": "Brain Inspired 247, introduction and chapter at 1 hour 29 minutes 7 seconds",
+          "url": "https://braininspired.co/podcast/247/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29132_e1d0db5529",
+      "source": "publication_syscoi_post_29132",
+      "target": "concept_modelling",
+      "relation_type": "illustrates",
+      "plain_phrase": "raises a prior question about the measurements used in",
+      "scope_conditions": "Chang’s discussion of temperature asks how scientists acquire dependable ways of knowing. Before fitting a model, how did its measurements come to count as comparable?",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29132,
+          "locator": "Love and Philosophy 95, discussion of temperature and epistemic iteration",
+          "url": "https://loveandphilosophy.buzzsprout.com/2229994/episodes/19713727-95-inventing-temperature-operational-coherence-activist-realism-and-more-with-cambridge-philosopher-of-history-and-science-hasok-chang?t=0"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29158_d0e91001b1",
+      "source": "publication_syscoi_post_29158",
+      "target": "concept_feedback",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "challenges accounts of thinking that neglect physical and social",
+      "scope_conditions": "The author questions a computational account of the mind by considering how people develop through responses from their surroundings and from each other.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29158,
+          "locator": "The Verge, discussion of human development and social responses",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1003794/ai-education-computational-model-thought"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29190_7867af8956",
+      "source": "publication_syscoi_post_29190",
+      "target": "concept_modelling",
+      "relation_type": "teaching_account_of",
+      "plain_phrase": "introduces a convention for the arrows used in strategic",
+      "scope_conditions": "The collection invites readers to check what an arrow means in a business model. Its meaning cannot safely be inferred just from the two labels it joins.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29190,
+          "locator": "Strategy Dynamics, entry on word-and-arrow diagrams",
+          "url": "https://www.sdcourses.com/blog"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29316_541ee6d516",
+      "source": "publication_syscoi_post_29316",
+      "target": "concept_feedback",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "examines a theological objection to transferring the language of",
+      "scope_conditions": "Haecker quotes Y-3’s challenge about retaining meaning across a translation. The analogy under discussion cannot settle a theological question on its own.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29316,
+          "locator": "Opening quotation and reply about recursive feedback and the Trinity",
+          "url": "https://ryanhaecker.substack.com/p/breaking-the-cybernetic-silence"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29114_76699d8b1a",
+      "source": "publication_syscoi_post_29114",
+      "target": "concept_unfix_resilience",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "asks how a supply chain can reconcile efficiency and sustainability with",
+      "scope_conditions": "Davies names three demands. Consider what a purchasing decision that removes spare capacity might do to the ability to recover from a disruption. This example is an editorial question.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29114,
+          "locator": "Public statement of the three requirements in the title of Davies’s post",
+          "url": "https://stream.syscoi.com/2026/10/08/modern-supply-chains-must-balance-operational-efficiency-resilience-and-sustainability-within-increasingly-complex-and-interconnected-environments-meriel-davies/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29292_af8728fddd",
+      "source": "publication_syscoi_post_29292",
+      "target": "tradition_cybernetics",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "questions how researchers credit work in",
+      "scope_conditions": "Hertzberg alleges a rediscovery. A test would require a named AI paper, a corresponding passage in the transactions, and evidence about citation. The allegation alone establishes none of these.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29292,
+          "locator": "Quoted claim in the SysCoI post, on the Macy conferences and attribution",
+          "url": "https://stream.syscoi.com/2026/10/17/steven-hertzberg-on-linkedin-ai-research-has-rediscovered-the-macy-conferences-and-again-without-any-attribution/"
+        }
+      ]
+    },
+    {
       "id": "e_syscoi_29724_e0fc3f01d2",
       "source": "person_christopher_alexander",
       "target": "concept_pattern_language",
@@ -3260,6 +3608,59 @@
           "post_id": 28842,
           "locator": "Titles and opening descriptions of the two accounts",
           "url": "https://stream.syscoi.com/2026/09/22/the-fly-bottle-is-where-the-work-happens-systems-cybernetics-complexity-and-changing-the-world-from-inside-the-world/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29316_a994498d5a",
+      "source": "publication_syscoi_post_29316",
+      "target": "publication_syscoi_post_29314",
+      "relation_type": "responds_to",
+      "plain_phrase": "answers an objection made in",
+      "scope_conditions": "Haecker names the essay and quotes the objection he takes up. This records the direction of the exchange without endorsing either reading.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29316,
+          "locator": "Opening statement naming Y-3 and quotation on translation",
+          "url": "https://ryanhaecker.substack.com/p/breaking-the-cybernetic-silence"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29711_470250da95",
+      "source": "publication_syscoi_post_29711",
+      "target": "publication_syscoi_post_28883",
+      "relation_type": "complements",
+      "plain_phrase": "offers material for a further round of",
+      "scope_conditions": "Try writing two accounts of the purpose of a phone, one from its owner and one from the advertiser. Which observations would distinguish them?",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29711,
+          "locator": "Official track credits and lyrics on Bandcamp",
+          "url": "https://carsieblanton.bandcamp.com/track/stafford-beer"
+        },
+        {
+          "post_id": 28883,
+          "locator": "Australian National University, centenary description of the POSIWID exercise",
+          "url": "https://stream.syscoi.com/2026/09/24/celebrating-100-years-of-stafford-beer-playing-the-posiwid-cards/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29132_b69fc056c0",
+      "source": "publication_syscoi_post_29130",
+      "target": "publication_syscoi_post_29132",
+      "relation_type": "includes",
+      "plain_phrase": "includes the interview",
+      "scope_conditions": "Andrea Hiott’s conversation with Hasok Chang is one example from the series. His account of temperature need not represent the positions of other guests.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29132,
+          "locator": "Episode 95, title and series credit",
+          "url": "https://loveandphilosophy.buzzsprout.com/2229994/episodes/19713727-95-inventing-temperature-operational-coherence-activist-realism-and-more-with-cambridge-philosopher-of-history-and-science-hasok-chang?t=0"
         }
       ]
     }

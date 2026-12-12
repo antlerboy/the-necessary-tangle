@@ -37,7 +37,9 @@ module.exports = async function checkConnections(base, page, context, width, con
   await contained(page, 'SysCoI reading at ' + width);
   if (width === 1440) {
     const graph = await json('/assets/public-data.json');
-    assert.deepEqual(graph.syscoi_intake, intake);
+    const {observed_posts, ...register} = intake;
+    assert.equal(observed_posts.length, intake.post_count);
+    assert.deepEqual(graph.syscoi_intake, register);
     const edges = new Map(graph.edges.map(e => [e.id, e]));
     const evidence = new Map(graph.evidence.map(e => [e.id, e]));
     const nodes = new Set(graph.nodes.filter(n => n.public_visibility === 'public').map(n => n.id));

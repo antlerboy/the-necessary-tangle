@@ -10,6 +10,7 @@ intake = load(DOCS / 'library/syscoi/intake.json')
 audit = load(DOCS / 'library/syscoi/audit.json')
 reader = (DOCS / 'library/syscoi/index.html').read_text(encoding='utf-8')
 assert data['meta']['release'] == RELEASE == intake['graph_release']
+assert intake.pop('observed_posts') == load(PACKET.with_name('intake.json'))['posts']
 assert data['syscoi_intake'] == intake and audit == intake['audit']
 assert intake['relationship_packet_sha256'] == fingerprint(packet)
 assert load(DOCS / 'reader-edition.json')['graph_release'] == RELEASE
