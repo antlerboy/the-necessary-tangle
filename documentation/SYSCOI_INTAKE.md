@@ -45,3 +45,7 @@ Use the six real rows in the manifest as examples. The source projection is addi
 ## Build and verification
 
 The original source stage follows the 0.41 checks. The relationship stage follows 0.46, before method choice. The validator checks reversal, idempotence, and rejection of missing decisions, revised texts, and isolated works. The browser tests check the graph against the actual static reading list and passage references at desktop and mobile widths. The October audit uses the union of three dated review files. It counts distinct post IDs and excludes catalogue membership from the connection test.
+
+## 0.48 continuation stage
+
+The 0.47 manifest and editorial packet are frozen in `sources/syscoi/releases/0.47/`. Their historical source and relationship validations run before the 0.48 stage. The current manifest is extended with the two observed post versions; the current packet adds the located recoveries of four earlier reading leads. A release candidate must pass both historical and current gates, including the current graph and reading links. The outstanding FedCSIS call is a discovery notice until a substantive session or paper can be read.

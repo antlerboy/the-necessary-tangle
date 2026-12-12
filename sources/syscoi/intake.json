@@ -119,6 +119,69 @@
       ]
     },
     {
+      "post_id": 28337,
+      "post_url": "https://stream.syscoi.com/2026/08/10/announcing-the-necessary-tangle-a-living-evidence-atlas-of-systems-cybernetics-complexity/",
+      "title": "announcing The Necessary Tangle – a living evidence atlas of systems | cybernetics | complexity",
+      "published_gmt": "2026-08-10T14:40:28Z",
+      "modified_local": "2026-12-12T08:22:40",
+      "content_sha256": "fd376a1f2b1914c8f9bc7b6ab14968e289de5c452a836059781ee45c9717fb40",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "source_authors": [
+        "Benjamin P Taylor"
+      ],
+      "primary_url": "https://stream.syscoi.com/2026/08/10/announcing-the-necessary-tangle-a-living-evidence-atlas-of-systems-cybernetics-complexity/",
+      "original_urls": [
+        "https://transduction.systems/updates/2026-12-12-syscoi/",
+        "https://transduction.systems/library/syscoi/",
+        "https://transduction.systems/reading/models-and-decisions/",
+        "https://transduction.systems/versions/",
+        "https://transduction.systems/reading/orglens/",
+        "https://transduction.systems/reading/42-systemic-review/",
+        "https://transduction.systems/reading/systems-leadership-and-action/",
+        "https://transduction.systems/events/",
+        "https://transduction.systems/contribute/",
+        "https://transduction.systems/updates/2026-10-24/",
+        "https://transduction.systems",
+        "http://www.antlerboy.com"
+      ],
+      "canonical_resource_id": "lib26_fc5dabc90950e36d",
+      "description": "Taylor’s announcement distinguishes the atlas’s typed relationships from an undifferentiated family tree. The 12 December revision introduces Beer’s pond experiments, a kayak control example, and a council repairs queue as ways to follow evidence into the atlas. The August launch account is retained as historical context.",
+      "status": "publish",
+      "password_protected": false,
+      "canonical_aliases": [],
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/08/10/announcing-the-necessary-tangle-a-living-evidence-atlas-of-systems-cybernetics-complexity/",
+          "locator": "12 December 2026 opening two paragraphs; August launch paragraphs beginning ‘The key difference’ and ‘The eventual ambition’",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-12T08:22:40",
+          "content_sha256": "fd376a1f2b1914c8f9bc7b6ab14968e289de5c452a836059781ee45c9717fb40",
+          "observed_at": "2026-12-12T15:57:09.288Z",
+          "post_url": "https://stream.syscoi.com/2026/08/10/announcing-the-necessary-tangle-a-living-evidence-atlas-of-systems-cybernetics-complexity/",
+          "original_urls": [
+            "https://transduction.systems/updates/2026-12-12-syscoi/",
+            "https://transduction.systems/library/syscoi/",
+            "https://transduction.systems/reading/models-and-decisions/",
+            "https://transduction.systems/versions/",
+            "https://transduction.systems/reading/orglens/",
+            "https://transduction.systems/reading/42-systemic-review/",
+            "https://transduction.systems/reading/systems-leadership-and-action/",
+            "https://transduction.systems/events/",
+            "https://transduction.systems/contribute/",
+            "https://transduction.systems/updates/2026-10-24/",
+            "https://transduction.systems",
+            "http://www.antlerboy.com"
+          ]
+        }
+      ]
+    },
+    {
       "post_id": 29126,
       "post_url": "https://stream.syscoi.com/2026/10/08/warren-mcculloch-chairman-sic-of-the-macy-conferences-on-cybernetics-in-a-letter-to-the-cybernetics-group-before-the-tenth-and-final-conference-1953-discovered-and-shared-by-sean-manion/",
       "title": "Warren McCulloch, chairman [sic] of the Macy Conferences on Cybernetics, in a letter to the cybernetics group before the tenth and final conference, 1953. Discovered and shared by Sean Manion.",
@@ -4218,6 +4281,58 @@
             "https://www.brighton-hove.gov.uk/sites/brighton-hove.gov.uk/files/NEW%20Libraries%20Extra%20Terms%20and%20Conditions%2026-7-16.pdf",
             "https://design-system.service.gov.uk/patterns/create-accounts/",
             "https://mocagh.org/infocom/hhgtg-hintbook.pdf#page=2"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29797,
+      "post_url": "https://stream.syscoi.com/2026/12/12/sigmund-freud-project-for-a-scientific-psychology-selection-6-4/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 6.4",
+      "published_gmt": "2026-12-12T13:38:50Z",
+      "modified_local": "2026-12-12T08:38:50",
+      "content_sha256": "bf2f364db3dbc33fbb053e66e2593b2e3731a542df99032af55f21133135c108",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "primary_url": "https://stream.syscoi.com/2026/12/12/sigmund-freud-project-for-a-scientific-psychology-selection-6-4/",
+      "original_urls": [
+        "https://www.academia.edu/community/VDenDr",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/12/11/sigmund-freud-project-for-a-scientific-psychology-selection-6-3/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "description": "Freud distinguishes incidental motor discharge from thought itself. In his 1895 speculative model, lateral investments from the ego alter existing facilitations, and the secondary process follows the earlier excitation course with smaller quantities. This is a historical proposal, not measured neural physiology.",
+      "status": "publish",
+      "password_protected": false,
+      "canonical_aliases": [],
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/12/12/sigmund-freud-project-for-a-scientific-psychology-selection-6-4/",
+          "locator": "‘Thought and Reality’ (continued), 1954 English translation, p. 396, paragraphs 2–4",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-12T08:38:50",
+          "content_sha256": "bf2f364db3dbc33fbb053e66e2593b2e3731a542df99032af55f21133135c108",
+          "observed_at": "2026-12-12T15:57:09.288Z",
+          "post_url": "https://stream.syscoi.com/2026/12/12/sigmund-freud-project-for-a-scientific-psychology-selection-6-4/",
+          "original_urls": [
+            "https://www.academia.edu/community/VDenDr",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/12/11/sigmund-freud-project-for-a-scientific-psychology-selection-6-3/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
           ]
         }
       ]
