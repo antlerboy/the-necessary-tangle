@@ -2,7 +2,7 @@
 
 ## SysCoI reading, 12 December 2026
 
-Add the four public posts since 9 December, check their source links and summaries, and make the introduction to the reading list clearer. Verify the collection, search, post links, and public counts on desktop and mobile. Keep edition 0.46, the atlas relationships, and the outstanding research requests in issue #2 unchanged.
+Add the four public posts since 9 December, reconcile the late November gap and revised posts, check their source links and summaries, and make the introduction to the reading list clearer. Correct the stale October homepage link and garbled 0.46 punctuation. Link to the version history and recent reading. Use the repairs example to explain the release and preserve its editorial limits. Verify the collection, search, post links, and public counts on desktop and mobile. Keep edition 0.46, the atlas relationships, and the outstanding research requests in issue #2 unchanged.
 
 ## Making things change roadmaps, 10 December 2026
 

@@ -214,10 +214,16 @@ def projection(manifest, original, catalogue):
 
 
 def render(manifest, intake, data):
+    from datetime import date
     from build_readable_atlas import page, esc
     posts = {p['post_id']: p for p in manifest['posts']}
+    # This list changes between graph releases. Use its own most recent observation.
+    observed = max((v.get('observed_at') or post['modified_local'])[:10]
+                   for post in posts.values() for v in post.get('versions') or [{}])
+    day = date.fromisoformat(observed)
+    updated = f'{day.day} {day:%B %Y}'
     body = '<p>What have people been reading at the Systems Community of Inquiry? Follow a title to the source, or use the link below it to see who shared it and what they said.</p>'
-    body += f'<p>Since 24 October 2026, {intake["post_count"]} posts have pointed to {intake["resource_count"]} works. If a work comes up more than once, the links to the posts sit together.</p>'
+    body += f'<p>The list covers {intake["post_count"]} posts published or revised since 24 October 2026. They point to {intake["resource_count"]} works. If a work comes up more than once, the links to the posts sit together.</p>'
     body += '<p><a href="/library/?collection=SysCoI%20reading">Search these additions</a> · <a href="/library/">Search all sources</a> · <a href="intake.json">Download the reading list and sources (JSON)</a></p>'
     for resource in sorted(intake['resources'], key=lambda r: r['latest_published_gmt'], reverse=True):
         body += '<article class="syscoi-resource">' + ''.join(f'<span id="post-{ident}"></span>' for ident in resource['post_ids'])
@@ -243,7 +249,7 @@ def render(manifest, intake, data):
         if resource['existing_catalogue_ids']:
             body += '<p><a href="/library/?item=' + esc(resource['existing_catalogue_ids'][0]) + '">Existing source reading</a></p>'
         body += '</article>'
-    return page('SysCoI reading', 'Books, papers, and other work shared through the Systems Community of Inquiry, with links to the discussions.', '/library/syscoi/', body, data['meta']['release'])
+    return page('SysCoI reading', 'Books, papers, and other work shared through the Systems Community of Inquiry, with links to the discussions.', '/library/syscoi/', body, updated, edition_label='Reading list updated')
 
 
 def write_json(path, value):
