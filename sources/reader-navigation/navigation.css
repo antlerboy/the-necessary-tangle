@@ -195,7 +195,8 @@ body:has(#view-home.active) main { padding-bottom: 1rem; }
   #view-map .page-head h1 { font-size: 1.85rem; margin-bottom: .5rem; }
   #mapGuide { font-size: 1rem; }
   #view-map .map-layout { gap: .3rem; }
-  #mapBasics { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: .45rem; }
+  #mapBasics { grid-template-columns: repeat(auto-fit,minmax(min(100%,19rem),1fr)); gap: .45rem; }
+  #mapBasics select { font-weight: 400; }
   #view-map .map-canvas-toolbar { padding: .4rem; gap: .2rem; }
   #view-map .map-canvas-toolbar :is(a,button) { font-size: .87rem; padding-inline: .48rem; }
   #view-map #mapFullscreen { margin-left: .2rem; }

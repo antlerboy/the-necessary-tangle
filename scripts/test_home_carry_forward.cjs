@@ -115,6 +115,15 @@ async function main() {
     await checkWidth();
     await page.screenshot({path:path.join(output, 'connections-' + width + '.png')});
     assert.equal(await page.locator('#mapDepth').inputValue(),'1');
+    // A native select can cut off its label without overflowing the page.
+    const scaleFits = await page.locator('#mapDepth').evaluate(select => {
+      const style = getComputedStyle(select);
+      const ctx = document.createElement('canvas').getContext('2d');
+      ctx.font = [style.fontWeight, style.fontSize, style.fontFamily].join(' ');
+      const space = select.clientWidth - parseFloat(style.paddingLeft) - Math.max(24, parseFloat(style.paddingRight));
+      return ctx.measureText(select.selectedOptions[0].textContent).width <= space;
+    });
+    assert(scaleFits, 'Direct connections label is cut off at ' + width);
     assert((await page.locator('#directMap .destination').count()) <= 6);
     const expected = new URLSearchParams((await first.getAttribute('href')).slice(1)).get('focus');
     await activate(first);
@@ -139,7 +148,7 @@ async function main() {
     await page.getByRole('link', {name:'Previous connections', exact:true}).waitFor();
     await checkWidth();
     assert.deepEqual(errors, []);
-    report.checks.push({width, visibleLinks:count, directMap:true, readingTopics:6, evidenceReload:true, input:width < 600 ? 'touch' : 'mouse'});
+    report.checks.push({width, visibleLinks:count, directMap:true, scaleFits, readingTopics:6, evidenceReload:true, input:width < 600 ? 'touch' : 'mouse'});
     await context.close();
   }
   const plain = await browser.newContext({ javaScriptEnabled: false });
