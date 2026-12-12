@@ -88,6 +88,59 @@ async function main() {
     report.checks.push({ width, actualAnimatedFrames: true, animatedReloads: 3, click: true, keyboard: true, fullScreenAndEscape: true, countsImmediatelyBelowHeading: true, reducedMotion: true, overflow: false });
     await context.close();
   }
+  for (const width of [1440, 390, 320]) {
+    const context = await browser.newContext({viewport:{width,height:900}, hasTouch:width < 600, reducedMotion:'reduce'});
+    const page = await context.newPage();
+    const errors = [];
+    page.on('pageerror', e => errors.push(e.message));
+    page.setDefaultTimeout(10000);
+    const activate = link => width < 600 ? link.tap() : link.click();
+    const checkWidth = async () => assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth+2), 'Overflow at ' + width + ' on ' + page.url());
+    await page.goto(base + '/?motion=off');
+    await page.locator('#view-home.active #heroSearch').waitFor();
+    const count = await page.locator('a:visible').count();
+    console.log('Homepage links at ' + width + ': ' + count);
+    assert(count <= 20, 'Check for new homepage lists or appended panels');
+    assert.equal(await page.locator('#view-home a').count(), 6);
+    await checkWidth();
+    await activate(page.locator('.main-nav > [data-view=reading]'));
+    for (const topic of ['ideas','change','people','collections','starts','community']) {
+      await activate(page.locator('[data-topic="'+topic+'"]'));
+      await page.locator('[data-shelf="'+topic+'"] a').first().waitFor();
+      await checkWidth();
+    }
+    await activate(page.locator('.main-nav > [data-view=map]'));
+    const first = page.locator('#directMap .destination').first();
+    await first.waitFor();
+    await checkWidth();
+    assert.equal(await page.locator('#mapDepth').inputValue(),'1');
+    assert((await page.locator('#directMap .destination').count()) <= 6);
+    const expected = new URLSearchParams((await first.getAttribute('href')).slice(1)).get('focus');
+    await activate(first);
+    await page.waitForURL(url => new URLSearchParams(url.hash.slice(1)).get('focus') === expected);
+    await page.waitForFunction(id => document.querySelector('#directMap h2 a')?.hash.includes('id='+id), expected);
+    await page.goBack();
+    await page.waitForFunction(() => document.querySelector('#directMap h2 a')?.hash.includes('person_w_ross_ashby'));
+    const line = page.locator('#directMap .thread').first();
+    const edge = new URLSearchParams((await line.getAttribute('href')).slice(1)).get('edge');
+    await activate(line.locator('.line'));
+    await page.locator('#returnToMap').waitFor();
+    assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('edge'), edge);
+    assert((await page.locator('#mapInspector').innerText()).includes('Claim-level locator'));
+    await checkWidth();
+    await page.reload();
+    await page.locator('#returnToMap').click();
+    await first.focus();
+    await page.keyboard.press('Enter');
+    await page.waitForURL(url => new URLSearchParams(url.hash.slice(1)).get('focus') === expected);
+    await page.goto(base + '/?motion=off#view=map&focus=concept_feedback&depth=1&display=graph');
+    await activate(page.getByRole('link', {name:'Next connections', exact:true}));
+    await page.getByRole('link', {name:'Previous connections', exact:true}).waitFor();
+    await checkWidth();
+    assert.deepEqual(errors, []);
+    report.checks.push({width, visibleLinks:count, directMap:true, readingTopics:6, evidenceReload:true, input:width < 600 ? 'touch' : 'mouse'});
+    await context.close();
+  }
   const plain = await browser.newContext({ javaScriptEnabled: false });
   const page = await plain.newPage();
   await page.goto(base + '/');
