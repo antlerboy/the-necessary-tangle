@@ -19,7 +19,7 @@ from apply_modelling_depth_46 import (ROOT, DOCS, ROWS, VALUES as BASE_VALUES, l
 from build_syscoi_intake import render, write_json
 
 SOURCE = ROOT / 'sources/syscoi'
-PACKET = SOURCE / 'relationships.json'
+PACKET = SOURCE / 'releases/0.47/relationships.json'
 MARK = 'syscoi_relationships_47'
 DATE = '2026-12-12'
 RELEASE = '0.47'
@@ -241,7 +241,7 @@ def apply_packet(data, packet):
     return data
 
 
-def render_connections(data, intake):
+def render_connections(data, intake, manifest=None):
     nodes = {n['id']: n for n in data['nodes']}
     edges = {e['id']: e for e in data['edges']}
     evidence = {e['id']: e for e in data['evidence']}
@@ -271,7 +271,7 @@ def render_connections(data, intake):
             out += '</section>'
         return match[0][:-10] + out + '</article>'
 
-    html = render(load(SOURCE / 'intake.json'), intake, data)
+    html = render(manifest if manifest is not None else load(PACKET.with_name('intake.json')), intake, data)
     html = html.replace('They point to ' + str(intake['resource_count']) + ' works.',
                         'They give ' + str(intake['resource_count']) + ' reading links. Several may refer to passages in one work.')
     html = re.sub(r'<article class="syscoi-resource">.*?</article>', expand, html, flags=re.S)
@@ -303,7 +303,7 @@ def release_outputs(data, packet):
     intake = data['syscoi_intake']
     audit = intake['audit']
     destination = DOCS / 'library/syscoi'
-    write_json(destination / 'intake.json', dict(intake, observed_posts=load(SOURCE / 'intake.json')['posts']))
+    write_json(destination / 'intake.json', dict(intake, observed_posts=load(PACKET.with_name('intake.json'))['posts']))
     write_json(destination / 'audit.json', audit)
     (destination / 'index.html').write_text(render_connections(data, intake), encoding='utf-8')
     path = DOCS / 'library/catalogue.json'
@@ -348,7 +348,7 @@ def release_outputs(data, packet):
             + str(audit['cohort_edge_count']) + ' distinct connections. Across the continuous list, '
             + str(audit['connected']) + ' of ' + str(audit['intake_count']) + ' posts have connections to the atlas. They cover ' + str(audit['continuous_work_count']) + ' works. '
             + link(packet['route'], 'Read the whole list') + '.</p>')
-    labels = {p['post_id']: p['title'] for p in load(SOURCE / 'intake.json')['posts']}
+    labels = {p['post_id']: p['title'] for p in load(PACKET.with_name('intake.json'))['posts']}
     body += '<details><summary>Read the 22 additions</summary><ul>'
     for k in packet['cohort']:
         body += '<li>' + reading(k, labels[k]) + '</li>'

@@ -1,11 +1,12 @@
 .PHONY: build build-base apply-current apply-practice apply-missing-entry-reports validate serve clean
 
-build: build-base apply-current apply-practice apply-september apply-intake apply-maps apply-library apply-missing-entry-reports apply-submission-review apply-claim-lab apply-weaver apply-update-30 apply-update-31 apply-update-32 apply-update-33 apply-update-34 apply-saidtosomeone apply-update-35 apply-cybernetic-readings apply-isss-wiki apply-update-36 apply-update-37 apply-update-38 apply-update-39 apply-update-40 apply-update-41 apply-readable-atlas apply-syscoi-intake apply-complexity-eight-days apply-sysprac26 apply-making-things-change apply-adventure-42 apply-reader-opening apply-first-pass-depth-44 apply-biographies-45 apply-feedback-observations apply-change-readings apply-modelling-depth-46 apply-syscoi-relationships
+build: build-base apply-current apply-practice apply-september apply-intake apply-maps apply-library apply-missing-entry-reports apply-submission-review apply-claim-lab apply-weaver apply-update-30 apply-update-31 apply-update-32 apply-update-33 apply-update-34 apply-saidtosomeone apply-update-35 apply-cybernetic-readings apply-isss-wiki apply-update-36 apply-update-37 apply-update-38 apply-update-39 apply-update-40 apply-update-41 apply-readable-atlas apply-syscoi-intake apply-complexity-eight-days apply-sysprac26 apply-making-things-change apply-adventure-42 apply-reader-opening apply-first-pass-depth-44 apply-biographies-45 apply-feedback-observations apply-change-readings apply-modelling-depth-46 apply-syscoi-relationships apply-syscoi-recovery-48
 	$(MAKE) apply-method-choice
 
 # Historical validators assert historical release identifiers. Rebuild that
 # baseline, run its gates, then apply and validate the current release.
 build-base:
+	python3 scripts/apply_syscoi_recovery_48.py --reverse
 	python3 scripts/apply_syscoi_relationships.py --reverse
 	python3 scripts/apply_modelling_depth_46.py --reverse
 	python3 scripts/build_change_readings.py --reverse
@@ -230,7 +231,7 @@ validate: build-base
 	$(MAKE) apply-readable-atlas
 	python3 scripts/validate_update_41.py
 	$(MAKE) apply-syscoi-intake
-	python3 scripts/validate_syscoi_intake.py
+	SYSCOI_INTAKE_MANIFEST=sources/syscoi/releases/0.47/intake.json python3 scripts/validate_syscoi_intake.py
 	$(MAKE) apply-complexity-eight-days
 	$(MAKE) apply-sysprac26
 	$(MAKE) apply-making-things-change
@@ -273,6 +274,12 @@ validate: build-base
 	python3 scripts/reconcile_feedback_observations.py --check
 	python3 scripts/validate_change_readings_stage2.py
 	python3 scripts/test_portable_guide_publication.py
+	$(MAKE) apply-syscoi-recovery-48
+	python3 scripts/validate_syscoi_recovery_48.py
+	python3 scripts/validate_public.py
+	python3 scripts/validate_readable_atlas.py
+	python3 scripts/validate_dependency_reader.py
+	python3 scripts/reconcile_feedback_observations.py --check
 	$(MAKE) validate-method-choice
 
 apply-missing-entry-reports:
@@ -366,7 +373,7 @@ apply-readable-atlas:
 
 .PHONY: apply-syscoi-intake
 apply-syscoi-intake:
-	python3 scripts/build_syscoi_intake.py
+	SYSCOI_INTAKE_MANIFEST=sources/syscoi/releases/0.47/intake.json python3 scripts/build_syscoi_intake.py
 
 .PHONY: apply-update-36
 apply-update-36:
@@ -451,3 +458,7 @@ validate-method-choice:
 .PHONY: apply-syscoi-relationships
 apply-syscoi-relationships:
 	python3 scripts/apply_syscoi_relationships.py
+
+.PHONY: apply-syscoi-recovery-48
+apply-syscoi-recovery-48:
+	python3 scripts/apply_syscoi_recovery_48.py

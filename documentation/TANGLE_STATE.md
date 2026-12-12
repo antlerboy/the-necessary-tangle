@@ -1,5 +1,9 @@
 # Current Tangle state
 
+## 0.48 candidate – source and evidence recovery, 12 December 2026
+
+Two current post versions and four earlier reading leads have source-located candidate connections. The previous 0.47 source and relationship packet is frozen. The earlier FedCSIS call remains pending substantive session evidence. Validation and actual publication are separate; consult the exact current CI and Pages receipts.
+
 ## SysCoI integration, release 0.47, 12 December 2026
 
 The 22 additions were registered by the source stage with no graph changes. This release attaches each to located evidence. The same check covers the continuous register and the 7, 18, and 24 October lists, with overlapping IDs reconciled. The generated audit distinguishes earlier links, repairs, other reading routes, and readings still needed. Editorial comparisons remain candidates. This addresses the request in issue 2 to use sources to make specific connections. Wider research, independent review, and source-owner decisions remain open. Publish and verify the live commit separately.
