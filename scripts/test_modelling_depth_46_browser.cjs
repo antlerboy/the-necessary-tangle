@@ -40,6 +40,10 @@ async function main() {
   browser = await chromium.launch({ headless: true });
   for (const width of [1440, 390, 320]) {
     const context = await browser.newContext({ viewport: { width, height: 1000 }, reducedMotion: 'reduce' });
+    const edition = await (await context.request.get(base + '/reader-edition.json')).json();
+    assert.match(edition.graph_release, /^0\.\d+$/);
+    assert.ok(Number(edition.graph_release.split('.')[1]) >= 46);
+    assert.equal(edition.reader_release, edition.graph_release);
     const page = await context.newPage();
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
@@ -97,7 +101,7 @@ async function main() {
         const request = await context.request.get(base + route + 'record.json');
         assert.ok(request.ok());
         const record = await request.json();
-        assert.equal(record.release, '0.46');
+        assert.equal(record.release, edition.graph_release);
         assert.equal(record.profile.review_status, 'research_pass_needs_editor');
         assert.ok(record.evidence_locators.length > 0);
         assert.ok(record.evidence_locators.every(e => !('excerpt_or_summary' in e)));
@@ -115,6 +119,9 @@ async function main() {
     await page.waitForURL('**/entries/concept_modelling/');
     await page.goBack();
     assert.equal(new URL(page.url()).pathname, journeyRoute);
+    if (Number(edition.graph_release.split('.')[1]) >= 47) {
+      await require('./test_syscoi_relationships.cjs')(base, page, context, width, contained, edition);
+    }
     assert.deepEqual(errors, []);
     report.checks.push({ width, profiles: 16, journeys: 3, release_account: 1, comparison_rows: 4, source_disclosures: 11, keyboard: 'sliders and disclosures', model_cases: 'contracting, repeating, expanding, small nonzero values', navigation: 'modified-click new tab and browser Back', overflow: 'none', page_errors: errors });
     await context.close();

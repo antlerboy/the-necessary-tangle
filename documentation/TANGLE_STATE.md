@@ -1,4 +1,9 @@
 # Current Tangle state
+
+## SysCoI integration, release 0.47, 12 December 2026
+
+The 22 additions were registered by the source stage with no graph changes. This release attaches each to located evidence. The same check covers the continuous register and the 7, 18, and 24 October lists, with overlapping IDs reconciled. The generated audit distinguishes earlier links, repairs, other reading routes, and readings still needed. Editorial comparisons remain candidates. This addresses the request in issue 2 to use sources to make specific connections. Wider research, independent review, and source-owner decisions remain open. Publish and verify the live commit separately.
+
 <!-- modelling_depth_46 -->
 ## Current research and reader edition 0.46
 

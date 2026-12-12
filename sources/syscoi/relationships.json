@@ -1,0 +1,3267 @@
+{
+  "release": "0.47",
+  "title": "What can you change from here?",
+  "route": "/library/syscoi/",
+  "release_route": "/updates/2026-12-12-syscoi/",
+  "cohort": [
+    27809,
+    29596,
+    29607,
+    29608,
+    29609,
+    29551,
+    29615,
+    29616,
+    29617,
+    29628,
+    29629,
+    29635,
+    29636,
+    29644,
+    29646,
+    29656,
+    29662,
+    29664,
+    29751,
+    29759,
+    29768,
+    29724
+  ],
+  "posts": [
+    {
+      "post_id": 26884,
+      "content_sha256": "6da0de6cda3e0782d82db9101dc05117e0edf01430f90cdfd7f4f8644f9748f3",
+      "atlas_id": "publication_syscoi_post_26884"
+    },
+    {
+      "post_id": 27809,
+      "content_sha256": "36046fd8715ac2f85e72e953829f1a4f31fb2285ec651b842c51dac1a754bd5a",
+      "atlas_id": "publication_syscoi_post_27809"
+    },
+    {
+      "post_id": 29126,
+      "content_sha256": "aaca240727df61b301f5a3ced7aaae20431e04fc00a9065eeb33eaadbac43134",
+      "atlas_id": "publication_syscoi_post_29126"
+    },
+    {
+      "post_id": 29166,
+      "content_sha256": "89bdf61eb22998f847de68d18e85286e205891769dccaa21d3ff70f91ea9390b",
+      "atlas_id": "publication_syscoi_post_29166"
+    },
+    {
+      "post_id": 29386,
+      "content_sha256": "98d4beea8bdad09fbf2b021a2cab5ce14a458a657f67949e7ab3df066a4a5bf4",
+      "atlas_id": "publication_syscoi_post_29183"
+    },
+    {
+      "post_id": 29394,
+      "content_sha256": "8415900767eed76d4139cf0a5057e9377abaef93739691e4c3b44ced1e4939ba",
+      "pending": "TextbookLudos returned HTTP 403. Check the lessons themselves before identifying a text or a treatment of cybernetics."
+    },
+    {
+      "post_id": 29398,
+      "content_sha256": "ac0d26a58aca28d39b55654e8ed126fe2f6c6cd0ef6051869c82e5d0d627b217",
+      "atlas_id": "publication_syscoi_post_29398"
+    },
+    {
+      "post_id": 29411,
+      "content_sha256": "1dfbb950b43e0d134e2f30c005e768ef14d4d594b7b1e0c329283491b5bb9564",
+      "atlas_id": "publication_syscoi_post_29411"
+    },
+    {
+      "post_id": 29414,
+      "content_sha256": "0158381e7c09af70f4c42985ae261204769c108068e5fe36af3cc223e24c1c47",
+      "atlas_id": "publication_syscoi_post_29414"
+    },
+    {
+      "post_id": 29420,
+      "content_sha256": "0704b4d7dceb8fb5880e6d535e83feeac0fb397d1963fc46f5b57374b419cf09",
+      "atlas_id": "publication_syscoi_post_29420"
+    },
+    {
+      "post_id": 29454,
+      "content_sha256": "671a9a5e4ef68e63bcd1461a6a72ed6b366a89b759c0a62eb9d01b17c82ae037",
+      "atlas_id": "publication_syscoi_post_29454"
+    },
+    {
+      "post_id": 29453,
+      "content_sha256": "67f3bfeabc694988b95ad243fb420524def6ffce43540ab346d42764bea87bd4",
+      "atlas_id": "publication_syscoi_post_29453"
+    },
+    {
+      "post_id": 29446,
+      "content_sha256": "df25741c59fa6bb9878bc56ed996e7d0f412e0517ae342c0473556b4fb84fe2b",
+      "atlas_id": "publication_syscoi_post_29446"
+    },
+    {
+      "post_id": 29464,
+      "content_sha256": "af72247ee3595bd0892b809ccaced42d3cffbc0b057faddb1218515d2ad9b065",
+      "atlas_id": "publication_syscoi_post_29464"
+    },
+    {
+      "post_id": 29445,
+      "content_sha256": "b40f3567877a3d065591994b5a8b09d6fd8d014d89173c89217c4408232d6018",
+      "atlas_id": "publication_syscoi_post_29445"
+    },
+    {
+      "post_id": 29466,
+      "content_sha256": "1b46df42e226c07480be880544b281e6eb526ee8883761abfec3e272d34c1492",
+      "atlas_id": "publication_syscoi_post_29466"
+    },
+    {
+      "post_id": 29469,
+      "content_sha256": "26f54e38904bf042aa65b840da9dfa26783f42d56539e2602dab56fcbfc76344",
+      "atlas_id": "publication_awbrey_riffs_rotes"
+    },
+    {
+      "post_id": 29478,
+      "content_sha256": "34577666f169b948c8fa8538adbe05451b4f6badc5315d748cb257187d52eed3",
+      "atlas_id": "publication_syscoi_post_29478"
+    },
+    {
+      "post_id": 29440,
+      "content_sha256": "9fe616949bffbaf5bac08ab4957b79d9c030f8dd8ec9629128f8660ad141de3e",
+      "atlas_id": "publication_syscoi_post_29440"
+    },
+    {
+      "post_id": 29486,
+      "content_sha256": "ff14406feac73287cbe4611c7a4335f80fdb3f177d6cc99ea0cfe576857fa991",
+      "atlas_id": "publication_syscoi_post_29486"
+    },
+    {
+      "post_id": 29487,
+      "content_sha256": "9058a7f836e5f55dd1a3cd94078aad7561b2785dc857b52524853c4d0b098171",
+      "atlas_id": "publication_syscoi_post_29487"
+    },
+    {
+      "post_id": 29430,
+      "content_sha256": "f6508901bc8ef2847b6ec80b327cd3ac9c93fc1bb9d419cc9d913a396d84e32b",
+      "atlas_id": "publication_syscoi_post_29430"
+    },
+    {
+      "post_id": 29431,
+      "content_sha256": "fe672831007c637ca9cc6da4638a8b95be1a0f2c93270520ef25c3a59ff057d9",
+      "atlas_id": "publication_syscoi_post_29431"
+    },
+    {
+      "post_id": 29432,
+      "content_sha256": "b070ef54a62ef4ed359e04ea66448b8aaaa796b32e9ba6cf3b7e8f2f4b871bf6",
+      "atlas_id": "publication_syscoi_post_29432"
+    },
+    {
+      "post_id": 29504,
+      "content_sha256": "0291eeeff8be79c05c90c44619000d6e9004eb2fd5a4df2c26fdd61f5768d358",
+      "atlas_id": "publication_awbrey_riffs_rotes"
+    },
+    {
+      "post_id": 29434,
+      "content_sha256": "91fcbab6084709e98c15325a6791398be0fd787287f1617b54931893a1fb8978",
+      "atlas_id": "publication_syscoi_post_29434"
+    },
+    {
+      "post_id": 29435,
+      "content_sha256": "cc1da528e20dbb677f2a49d1694cddce9a9870aa2ea44b8f4f0b9dea3820c9d1",
+      "atlas_id": "publication_syscoi_post_29435"
+    },
+    {
+      "post_id": 29461,
+      "content_sha256": "949ed9ef2912b6d56a4c6d1f3ed6ff1a50a627f58c20e9ca0af93825a4a22e0f",
+      "atlas_id": "publication_syscoi_post_29461"
+    },
+    {
+      "post_id": 29516,
+      "content_sha256": "08370fc731726dec94fc5443b3d9f0065903ef135c15ee5d52f9c494300fde5f",
+      "atlas_id": "publication_syscoi_post_29516"
+    },
+    {
+      "post_id": 29520,
+      "content_sha256": "385c60df9f1a4152fe62669e0cc8473c5bf12cedbd4742d62a820f5bf0c17415",
+      "atlas_id": "publication_syscoi_post_29520"
+    },
+    {
+      "post_id": 29522,
+      "content_sha256": "c4d0e6142c89ac17a793c126545438cc338a164a9933fe4a2b899f0ad4b88575",
+      "atlas_id": "publication_syscoi_post_29522"
+    },
+    {
+      "post_id": 29523,
+      "content_sha256": "2df682e823737a84e27bb902bb3dab6955fc5c4deb724fa6313ae8fbd54f9624",
+      "atlas_id": "publication_42_health"
+    },
+    {
+      "post_id": 29524,
+      "content_sha256": "3e34d2f1f694f653a5250b36219fdeef6ab04281ce9d01c5da00c865dc8cb595",
+      "atlas_id": "publication_syscoi_post_29524"
+    },
+    {
+      "post_id": 29529,
+      "content_sha256": "8fc215ec93bbf62fe89773e0ce8aa1d13e0310fd5b89b9c646a8ace0e856b7a2",
+      "atlas_id": "publication_syscoi_post_29529"
+    },
+    {
+      "post_id": 29530,
+      "content_sha256": "4f320988bba71b2f3ce7902d91d7593c0405ee384df7a3db69e4376f08045f56",
+      "atlas_id": "publication_syscoi_post_29530"
+    },
+    {
+      "post_id": 29531,
+      "content_sha256": "b86c185614d71339af99e3aa35063cd41b219a11a8f3da18c744a55ce5796677",
+      "atlas_id": "publication_42_delay"
+    },
+    {
+      "post_id": 29533,
+      "content_sha256": "2787b18715d4827ba4a75a36f6a52eea2de17b7e5a7dd82c5cceefc885974153",
+      "atlas_id": "publication_awbrey_riffs_rotes"
+    },
+    {
+      "post_id": 29539,
+      "content_sha256": "26c4cc1dc68dbdef090c7dd23d9a681b419dd4c5d67c65053784b0f3751fdcb1",
+      "atlas_id": "publication_42_boxes"
+    },
+    {
+      "post_id": 29540,
+      "content_sha256": "b9c8cef18a9153b0e1f20e9e1f73210afa1fa95659d9f9c26660a9d8f0368453",
+      "atlas_id": "publication_syscoi_post_29540"
+    },
+    {
+      "post_id": 29541,
+      "content_sha256": "f04bdd6180eee4f9a82c74f709e199b16fa0f4d83d47c233b28276b66a925306",
+      "atlas_id": "publication_syscoi_post_29541"
+    },
+    {
+      "post_id": 29545,
+      "content_sha256": "481c8b224830a77e9b0c8c04dd57b2cc1747f6f713e1d82cc7cc9da7681c9087",
+      "atlas_id": "publication_syscoi_post_29545"
+    },
+    {
+      "post_id": 29546,
+      "content_sha256": "55a84e2c60fd75f4466af08ef4f39044aa66f47b4682be844211b03c698308b6",
+      "atlas_id": "publication_syscoi_post_29546"
+    },
+    {
+      "post_id": 29547,
+      "content_sha256": "faa6d0841a42be01c1af80a7c21a7445ba640f614b5477bf79cf7ecfff0d94bb",
+      "atlas_id": "publication_syscoi_post_29547"
+    },
+    {
+      "post_id": 29554,
+      "content_sha256": "9265953e541a1fa4b20d86b6b560c457fee84dec084b46812cca3bf7129255c0",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29581,
+      "content_sha256": "97e68e381d8cbd1467db9c4b71ca927537dc7722c51b20dc4568d0628e517fce",
+      "atlas_id": "publication_syscoi_post_29581"
+    },
+    {
+      "post_id": 29584,
+      "content_sha256": "e4cefa972c08afa4d02ecbda692ec89b388cb1240a77a24235801baac4baa21d",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29592,
+      "content_sha256": "7ee330707c68d498994d6992244ea65d6978e40d0887fa92c52ebadd8e1f82ad",
+      "atlas_id": "publication_syscoi_post_29592"
+    },
+    {
+      "post_id": 29593,
+      "content_sha256": "0b400c73c558a03144fc9f471ba2a0a035f33e68650417e16cbbf879b175091d",
+      "atlas_id": "publication_syscoi_post_29593"
+    },
+    {
+      "post_id": 29596,
+      "content_sha256": "460bce349b0c2e8bc6017e887647753532ea0188c4ec6a6d06f8003b359951fc",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29607,
+      "content_sha256": "142e2a53b1f2af53959b615e7896079ba3fda79a7ad987dd5f8c8cf87aa39de3",
+      "atlas_id": "publication_syscoi_post_29607"
+    },
+    {
+      "post_id": 29608,
+      "content_sha256": "b766cbe11a8e70da01e711c96bc9e5978f4b0dba7c77d0abbdeb8d5ea59ba258",
+      "atlas_id": "publication_syscoi_post_29608"
+    },
+    {
+      "post_id": 29609,
+      "content_sha256": "d45f15591f02b2329003b3f6b064918d181b2df7eff614a7654b572348e93f3d",
+      "atlas_id": "publication_syscoi_post_29609"
+    },
+    {
+      "post_id": 29551,
+      "content_sha256": "7ade56e5da6e12eccf534899d5b0016ed200435d6bd76ae4a60daf3822b0e7ea",
+      "atlas_id": "publication_syscoi_post_29551"
+    },
+    {
+      "post_id": 29615,
+      "content_sha256": "858cf4055501a4e052824bf540648d5b58d96641f4d667c818dde6fac75fec7c",
+      "atlas_id": "publication_syscoi_post_29615"
+    },
+    {
+      "post_id": 29616,
+      "content_sha256": "97de0f609b7825a8838fe22ee83924a5735e339b1c9bc913161e8fe1735b6885",
+      "atlas_id": "publication_syscoi_post_29616"
+    },
+    {
+      "post_id": 29617,
+      "content_sha256": "c037de5bd0e93f2ed689c915b4e36e499c9e12e9b968cf9023dbcfcf6d2d626e",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29628,
+      "content_sha256": "7ccd02c571f356d137d61eff000cd07ef6faf61d5afe1b80e7889962c0806132",
+      "atlas_id": "publication_syscoi_post_29628"
+    },
+    {
+      "post_id": 29629,
+      "content_sha256": "be21699e0474d296e549f7d6bb5321a639fd20b160ae13d1fdf09b3bdb5c5bc1",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29635,
+      "content_sha256": "aa3a85cabf0dbae270f64f6e1878ea814b3e79a3a08b503ef34977b6d092d988",
+      "atlas_id": "publication_syscoi_post_29635"
+    },
+    {
+      "post_id": 29636,
+      "content_sha256": "bfd61f5235d1a43affbb09a39eabb204efd30f00e5205ee5ca844d215cc13b28",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29644,
+      "content_sha256": "f4a22c8bf2460be2d9d33080b8849ed21ffb23482abaada9f2402d2d57e8f324",
+      "atlas_id": "publication_syscoi_post_29644"
+    },
+    {
+      "post_id": 29646,
+      "content_sha256": "cc5730063f2636732667785d184a54f129e4e7fc008dabe1f384ba759b495a61",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29656,
+      "content_sha256": "c68c181f7432ba19922c6657cfbf01857d85387ab277e918d292497276e833fb",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29662,
+      "content_sha256": "8c18fb1d299b5a6750a9d72c09e0243e39f3d9669a016afbab7faac8350ca42a",
+      "atlas_id": "publication_syscoi_post_29662"
+    },
+    {
+      "post_id": 29664,
+      "content_sha256": "9fccafd8a6889ed2fd726a03cd75dd3b1756ca1aa60d0fdb27bd3433eeeedf90",
+      "atlas_id": "publication_syscoi_post_29664"
+    },
+    {
+      "post_id": 29665,
+      "content_sha256": "53a46f2ec797cb73daa705c00b9aa3756c652a22f80e5f167c5cf47f7f18b2f5",
+      "atlas_id": "publication_syscoi_post_29665"
+    },
+    {
+      "post_id": 29672,
+      "content_sha256": "77fee56afe7ab1ad458493c2e4335a23902c891cdbbccaca4f4552f72dc38387",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29680,
+      "content_sha256": "c1804c9d40baa7faa7e21153f1b3041027e1c0c01810fffac5ba9cd49841e036",
+      "atlas_id": "publication_syscoi_post_29680"
+    },
+    {
+      "post_id": 29682,
+      "content_sha256": "1dec4ff6abb5d56f18d995047c17f35efa7fb43ac39e729912d70b85451037b1",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29688,
+      "content_sha256": "d04c21521a4ef6bc5a440db3570a93d089551a51b79e7d15402f639a3d9bc57f",
+      "atlas_id": "publication_syscoi_post_29688"
+    },
+    {
+      "post_id": 29691,
+      "content_sha256": "259c76f5a5640d689af467bd4162c677084becdbd79fcef986d6318d64fa58ac",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29699,
+      "content_sha256": "ed0f257d37c0c4414a4bc60be0ac68104a60559f00a94606831892386f13657b",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29711,
+      "content_sha256": "2bbefb5bb3fd4ae160a14ab9042838c555e22184e5c8a946954aad93cfe80f3c",
+      "pending": "The post gives the video credit. Check the recording or an authorised transcript before interpreting the song."
+    },
+    {
+      "post_id": 29715,
+      "content_sha256": "a972a47023cadc5ed7ddec043e139203991c4981ad066a548138c8edc91cbdfa",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29725,
+      "content_sha256": "0cc4bfdaaba4199873d68eff594353da5d3c890e988090a86a0c6cc5ba10ed86",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29736,
+      "content_sha256": "f5ce706ea88a4bc20bf0de84344b2b0072e16787b27aa0f326a406665ee06add",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29745,
+      "content_sha256": "68415eae4277e082fc47c7faa8b00bf6e42d6ddf3334a2dbcea26b09ecd80116",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29751,
+      "content_sha256": "f8b0c38bdd7b3b29ff99e22df1eb0c295cf9649ad89d6fde6582e9600fc8d44c",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29759,
+      "content_sha256": "f2e8d7016733e5d6bd11913a0b7dec2af133e752f0f861d748f3cd07241e0950",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29768,
+      "content_sha256": "e62da395581685f4f7f92ba30fbb81102b28b2db614d7f8058ca31ad2b4d184f",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 29724,
+      "content_sha256": "e681b82cf3f849a3ef957379fd9630e659c7a47180a18682bb14686f81fb56ac",
+      "atlas_id": "publication_syscoi_post_29724"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "person_christopher_alexander",
+      "label": "Christopher Alexander",
+      "description": "Architect who worked with colleagues and building users on recurrent problems of design, including how people find the services they need in a public building.",
+      "entity_type": "person"
+    },
+    {
+      "id": "concept_pattern_language",
+      "label": "Pattern language",
+      "description": "A set of patterns whose relationships help people make successive choices. In a building, a decision about an entrance changes the questions about waiting, meeting, and finding the way.",
+      "entity_type": "concept"
+    },
+    {
+      "id": "concept_biological_computing",
+      "label": "Biological computing",
+      "description": "The use of living processes to perform a computation. Beer investigated whether a population of organisms could respond to signals from an industrial process and help regulate it.",
+      "entity_type": "concept"
+    },
+    {
+      "id": "person_sigmund_freud",
+      "label": "Sigmund Freud",
+      "description": "The Viennese physician whose 1895 draft tried to account for memory, judgement, and the experience of satisfaction through the activity of neurones.",
+      "entity_type": "person"
+    },
+    {
+      "id": "concept_inhibition_freud",
+      "label": "Inhibition in Freud’s 1895 model",
+      "description": "Excitation takes a different path when a neighbouring neurone is occupied. Freud uses this proposal to explain how the organisation of an ego might alter a response.",
+      "entity_type": "concept"
+    },
+    {
+      "id": "publication_freud_project_1895",
+      "label": "Project for a Scientific Psychology (1895)",
+      "description": "Sigmund Freud’s draft proposes a model of excitation, memory, and judgement. Jon Awbrey’s selections follow the argument through several sections of the 1954 English translation. Each reading points to its own passage.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_awbrey_riffs_rotes",
+      "label": "Riffs and Rotes",
+      "description": "Jon Awbrey investigates different ways of representing doubly recursive structures. The overview, first examples, and subsequent working illustrate different aspects of the representation.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_26884",
+      "label": "Laws of Form Conference 2026 (LoF26), 10 – 14 August 2026, University of Cambridge, UK",
+      "description": "The Spencer-Brown Society's Laws of Form 2026 conference took place at Wolfson College, Cambridge, on 10–14 August 2026, not the Faculty of Education venue named in its original call for abstracts. The public SysCoI listing was updated on 23 November to correct that location and link the Society's five-day conference programme and presentation abstracts. The linked sessions address George Spencer-Brown's Laws of Form in mathematics, philosophy, psychology, systems, and cybernetics. The submission and registration dates still visible further down the original notice are expired historical information. The programme entries are abstracts rather than verified recordings or full papers.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_27809",
+      "label": "The Hand That Thinks – Complexity, causality and the gap nobody manages – Aziz (2026)",
+      "description": "Abdul Aziz asks what assumptions a practitioner makes in choosing a method for dealing with complexity. He argues that the observer helps determine the complexity they describe, and asks who attends to the gap between an organising idea and the structures put in place.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29398",
+      "label": "Chaos to coordination: vibrating material organises itself into a single rhythm – University of Birmingham (2026)",
+      "description": "The University of Birmingham reports experiments in which active mechanical units settle into coordinated oscillation through local, non-reciprocal interactions. Initially short waves grow in scale, period, and amplitude until the material moves together. The report describes both a honeycomb assembly and an elastic ring, and calls the process wave coarsening. It provides a concrete physical example of coordination arising from designed interactions. Proposed uses in robotics remain prospective applications of the reported experiments.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29411",
+      "label": "Up and Down the Ladder of Abstraction: A Systematic Approach to Interactive Visualization – Victor (2011)",
+      "description": "Bret Victor’s October 2011 interactive essay uses a simple car-control simulation to show how designers can move between a particular run and broader views of possible behaviour. Time and steering parameters can be varied; trajectories expose patterns that are difficult to see during real-time playback. Moving back to a concrete case tests what an abstract picture hides. The essay offers a practical approach to exploring a system when theory is insufficient to predict the consequences of design decisions.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29414",
+      "label": "The Right to Stop: Epistemic Work-in-Progress and Operational Corrigibility in Lean Systems – Smith",
+      "description": "Second Law Studio’s first research paper, The Right to Stop, examines Lean practices through the authority to raise evidence and change the operating model. The publisher describes unresolved evidence as epistemic work-in-progress, asking how it is noticed, admitted, assigned, and resolved when correction capacity is overloaded. It proposes operational corrigibility as a capacity for repeated correction. This description is based on the studio’s own public announcement; the paper’s full argument was not independently assessed here.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29420",
+      "label": "Discovering network resilience formulas with symbolized reinforcement learning – Zheng et al. (2026)",
+      "description": "Yu Zheng and colleagues report a method that turns learned network-attack strategies into interpretable formulas for assessing resilience. Their account considers both network structure and the dynamical states imposed on it, including the association between node degree and state. The method aims to identify components whose removal can cause a network to fail. The Nature Communications abstract is the basis of this description: the reported performance improvements belong to the authors’ evaluated settings, and do not establish a general measure for every social or organisational use of resilience.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29454",
+      "label": "Making things change – a free, illustrated, 32-page guide to systems change for young people – Taylor (2026)",
+      "description": "Two illustrated editions of Benjamin Taylor’s guide for young people explore how to change something that matters to them. New maps take readers from the late bus enquiry in the systems practice edition to questions of purpose and action in the systems change edition.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29453",
+      "label": "Causal Assembly Theory: Assembly and Disassembly as Causal Processes – Challoner (2026)",
+      "description": "John A Challoner's November 2026 version-eight paper examines how physical interactions, transfers, and constraints make entities participants in systems, maintain their organisation, and contribute to assembly, change, and disassembly. His free General Systems Theory course lists related modules 92–106, building on earlier work on foundational causality. The paper and course are evolving resources; this entry links the current paper, collection, course, and earlier coverage without treating the author's theoretical claims as established results.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29446",
+      "label": "Systems of Traditional Knowledge, Pluriversal Design – Systems Thinking Ontario – 18 November 2026, 18:30 EST / 23:30 GMT – price not stated",
+      "description": "Systems Thinking Ontario's 148th hybrid meeting, on 18 November 2026 at 18:30 EST / 23:30 GMT, explores Indigenous knowledge and pluriversal design. Herman Piʻikea Clark discusses Makawalu and cognitive justice; Roberto Pires considers participatory futures and plural knowledge systems; David Ing moderates. Attend at OCAD University in Toronto or online via Microsoft Teams; registration is through Guild. The listed public sources do not state a price. The event programme was verified on the organiser's wiki; the Guild registration page could not be read directly in this check.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29464",
+      "label": "Foundations of a postmodern cybernetics based on Kabbalah – Burstein and Negoita (2011)",
+      "description": "This deliberately grouped SysCoI resource covers two linked works by Gabriel Burstein and Constantin Virgil Negoita. The 2011 Kybernetes paper proposes a Kabbalah Tree of Life-based cybernetic framework for cognition, emotion, and action using feedback, hierarchical control, multi-valued logic, and category theory. Their 2014 chapter develops the proposal for knowledge-based behavioural economics and finance, drawing on system dynamics, emotional intelligence, and tacit knowledge. These are the authors' theoretical propositions, not independent proof that the framework explains or resolves societal problems.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29445",
+      "label": "VSM simulation ‘Pasta Lasta’ – Lambertz (2026)",
+      "description": "Mark Lambertz's 'Pasta Lasta' is a facilitated restaurant simulation for exploring Stafford Beer's Viable System Model. Participants organise a fictional hospitality business, respond to an eventful week, and reflect using a VSM laid out on the floor. It foregrounds operational autonomy, coordination, recursion, and decisions under changing conditions. The public guide provides a facilitator handout and alternative session lengths. Lambertz explicitly credits Allenna Leonard for the original storyline.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29466",
+      "label": "VSM Renderer – Krasikov",
+      "description": "Arseny Krasikov's VSM Renderer is an open-source TypeScript and Konva library for displaying interactive Viable System Model diagrams. The repository documents nested recursive systems, drill-down navigation, individually selectable channels, zoom and pan, and click events. Its README links a live demonstration and installation instructions. This library is related to, but distinct from, Krasikov and Mark Lambertz's VSM7 application and its earlier SysCoI walkthrough.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29478",
+      "label": "SCiO UK Virtual Open Meeting",
+      "description": "SCiO UK holds a free virtual open meeting on Monday 16 November 2026, 18:30–21:00 GMT, open to members and other interested practitioners. The programme includes talks by Christian Moore-Anderson on teaching, cybernetics and enactivism, and Sean Manion on the language and history of artificial intelligence. SCiO describes these meetings as opportunities to develop systems practice, exchange experience, and make connections. The event is online via Zoom, with booking from the organiser's page.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29440",
+      "label": "The Third Story of the Universe – Dempsey with Heylighen (2026)",
+      "description": "Brendan Graham Dempsey talks with cyberneticist Francis Heylighen in a 68-minute Metamodern Meaning episode published on 7 November 2026. Heylighen proposes a 'Third Story' of the universe based on self-organising evolution rather than a solely mechanistic account. The discussion ranges across metasystem transitions, consciousness, artificial intelligence, meaning, and the suggested relationship between increasing complexity and value. These are the speakers' proposed interpretations, not established scientific consensus. The SysCoI post groups the episode with Heylighen's separate Substack as companion reading.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29486",
+      "label": "Disorder-promoted stability – Montanari et al. (2026)",
+      "description": "Arthur N. Montanari, Pietro Zanin, and Adilson E. Motter show that heterogeneity among network components or interactions can increase stability in some higher-dimensional dynamical models. The effect depends on the magnitude and location of variation, including non-reciprocal interactions, rather than on disorder being universally helpful. Their theoretical framework discusses neuronal, electrical-grid, material, and ecological networks; it does not establish a general design rule to maximise disorder.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29487",
+      "label": "Emergence and coexistence of periodic and unstructured motion in future-avoiding random walks – Schmaus et al. (2026)",
+      "description": "A. Schmaus, K. Stiller, and N. Molkenthin examine mutual future-avoiding random walks, in which stochastic walkers avoid one another's planned future routes instead of their own past movements. Their analysis finds spontaneous periodic behaviour coexisting with unstructured movement and explains the onset through self-amplifying coupling. The paper proposes shared mobility as one possible interpretation, not evidence of an implemented transport service. The public abstract was readable; the complete journal article required subscription access.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29430",
+      "label": "From implicit to intentional: advancing equity in Human Learning Systems – Winston et al. (2025)",
+      "description": "Onika Winston and colleagues, writing for Collaborate and ThemPra Social Pedagogy (2025), draw on five Human Learning Systems practice examples and practitioner interviews to argue that equity in relational public services requires deliberate attention to structural barriers, power, community participation, trust, reflection and the capacity to sustain learning. This is practice-informed guidance, not evidence that the same intervention will work in every locality.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29431",
+      "label": "Pay No Attention to the Model Behind the Curtain – Stark (2022)",
+      "description": "Philip B. Stark's 2022 paper criticises models used in policy when parameters and assumptions are insufficiently connected to the phenomena they purportedly describe. He challenges placing unlike costs and benefits on a common scale, treating all uncertainties as probabilities and uncritically accepting numerical estimates, using examples from earthquake risk, bird mortality near wind turbines, football penalties, academic gender bias and climate policy. The critique concerns modelling practices, not an argument that all models are invalid.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29432",
+      "label": "Models and Reality: How Did Models Divorced from Reality Become Epistemologically Acceptable? – Zaman (2020)",
+      "description": "Asad Zaman (2020) argues that economic models can be judged by formal coherence and conformity to optimisation or equilibrium principles without adequately testing their relationship to the world. He traces this methodological possibility to changes in philosophy of science and the separation of observable phenomena from underlying reality. The paper advances Zaman's contested characterisation of economic modelling; it is not proof that every economic model is divorced from empirical testing.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29434",
+      "label": "Facing Complexity: Prediction vs. Adaptation – Gershenson (2011)",
+      "description": "Carlos Gershenson's 2011 paper distinguishes optimising in sufficiently predictable problem spaces from adapting when environments are unpredictable or change rapidly. He argues that interventions can alter the problem they aim to solve, leaving previously optimised responses obsolete. This is his conceptual analysis, not a finding that forecasting or optimisation are always inappropriate.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29435",
+      "label": "Toward an Ontology for Third Generation Systems Thinking – Levenchuk (2023)",
+      "description": "Anatoly Levenchuk's 2023 preprint describes systems thinking in terms of multilevel, nested systems, their interactions and the boundaries that distinguish them from an environment. He discusses the evolution of systems thinking and requirements for an ontology of what he calls its third generation. The generational characterisation is the author's proposal, not an established consensus.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29461",
+      "label": "How systems transform – Kania (2025)",
+      "description": "John Kania's essay for the Centre for Exponential Change (11 September 2025) sets out five practitioner beliefs about system transformation: structural changes alone are insufficient; relational healing matters; change is non-linear; bodily and psychological experience interact; and a wider account of social change is needed. The examples and claims represent the author's practitioner perspective and should not be read as independently established outcomes.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29516",
+      "label": "Towards Meta-Renormalisation: The Social Basic – Amonya (2026)",
+      "description": "FD Amonya's October 2026 nine-page preprint asks when effective descriptions of social processes remain adequate across scales once people adapt within, and alter, the conditions of future adaptation. It proposes the relationally constituted 'Social Basic' and a formal exact/approximate coarse-grained closure criterion, while distinguishing participants' operative representations from analysts' models. The public SysCoI commentary explains the mathematical test and its possible second-order cybernetic relevance, but notes that empirical scale transformations, measures, tolerances and universality results have not yet been demonstrated. The original paper's ResearchGate and SSRN reading routes were not independently accessible during this intake.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29520",
+      "label": "Teaching Meaning – Moore-Anderson with Raghavan (2026)",
+      "description": "In Cyb3rSyn Labs Podcast episode 43, secondary biology teacher and author Christian Moore-Anderson speaks with host Laksh Raghavan about teaching as the development of meaning through activity, conversation and feedback, drawing on second-order cybernetics and enactivism. Raghavan's introduction of 26 July 2026 contrasts this approach with presenting knowledge as information to be transmitted and stored, and describes learning as reciprocal adjustment rather than simple delivery. The public introduction and podcast link were verified; the remainder of Raghavan's newsletter account requires a subscription. The SysCoI post also flags Moore-Anderson's 16 November appearance at a SCiO UK virtual meeting with Sean Manion; that event is context, not the identity of this podcast resource.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29522",
+      "label": "Proposed SCiO Special Interest Group: Systems and Cybernetics of Cybersecurity – Hart (2026)",
+      "description": "Duncan Hart's 9 November SCiO announcement proposes a special interest group applying systems thinking and cybernetics to cybersecurity, including requisite variety, the Viable System Model, second-order observation, and governance. It invites security, systems, research and oversight practitioners to explore why controls may fail and how organisations sense threats. An initial informal online meeting is proposed, without a date. This is an invitation and an agenda for inquiry, not a report of proven results.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29524",
+      "label": "A ‘Good Regulator Theorem’ for Embodied Agents – Virgo et al. (2025)",
+      "description": "Nathaniel Virgo, Martin Biehl, Manuel Baltieri and Matteo Capucci revisit the Conant–Ashby good regulator theorem for embodied agents. Their formulation allows an observer to interpret successful regulation as belief updating about the environment: a model is attributed through an interpretation map rather than necessarily present as a literal internal representation. The model may be trivial, accommodating apparently model-free regulators. The formal treatment uses deterministic discrete-time systems, and does not establish that each effective regulator has a rich internal model.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29529",
+      "label": "Critical Systems Thinking – Nobody has the full picture – Kemp (2026)",
+      "description": "Andrea Kemp reflects on Critical Systems Heuristics and boundary critique in research on the voluntary, community, faith and social enterprise sector's contribution to health and place-based working. She asks whose definition of a system, whose interests and whose account of value are privileged, drawing on her experience of commissioning and community provision. She presents the approaches as promising tools for research and more inclusive deliberation, rather than reporting a completed evaluation.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29530",
+      "label": "VSM-Diagnose-Tool – Dethloff / Ordo Novus (2026)",
+      "description": "Ordo Novus offers a free German-language organisational diagnosis tool drawing on Stafford Beer's Viable System Model; Conny Dethloff announced its release in November 2026. The publisher describes 57 questions in eight themes, relating responses to 18 possible structural, functional and communication-channel pathologies, with a management summary and possible action areas. The suggested diagnoses are prompts for inquiry, not independently validated findings; the stated offline operation and local-data handling were not technically tested in this intake.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29540",
+      "label": "Spiking control systems, nonlinear control, neuroscience and optimization on manifolds – inControl with Sepulchre (2023)",
+      "description": "Alberto Padoan's inControl podcast episode of 15 February 2023 interviews control theorist Rodolphe Sepulchre about spiking control systems, mixed feedback, event-based dynamics, dissipativity, stability, monotonicity, links to neuroscience and cybernetics, neuromorphic control, and optimisation on manifolds. The publisher supplies an 84-minute recording and chapter timings. The synopsis follows those public episode notes; the recording was not independently listened to in full.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29541",
+      "label": "Systems thinking in, and for, public health: a call for a broader path – Gadsby and Wilding (2024)",
+      "description": "Erica Wirrmann Gadsby and Helen Wilding argue that public-health applications of systems thinking often pursue a narrow path of improving established disease-prevention practice. Their broader path puts alleviating health inequalities at the centre and draws on a wider range of systems traditions. It changes how practitioners consider transformation, partnership, legitimacy, power, and ways of organising and knowing; it encompasses rather than abandons the narrow path. Published online in Health Promotion International on 13 August 2024, volume 39(4), daae086. This account is grounded in the authors' article and abstract, not an evaluation of demonstrated policy outcomes.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29545",
+      "label": "Power to Prevent: International lessons on regional funding models for prevention – Growth and Reform Network (2026)",
+      "description": "Growth and Reform Network, working with the Health Foundation, examines how regional and local public services might fund prevention when the costs, benefits, and time horizons cross organisational budgets. The report draws lessons from 11 case studies across Australia, the United States, Germany, Spain, the Netherlands, and Scotland. Its seven recommendations address shared incentives and cost/risk allocation, agreed definitions and evaluation, investment cases, flexible devolved funding, financing models, and community participation. These are comparative policy lessons and proposals; projected avoided costs still require evaluation.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29546",
+      "label": "We Keep Training Leaders for Problems They Cannot Solve – Claydon (2026)",
+      "description": "Richard Claydon's opening essay in the 'Who Gets to Change Things?' series uses a fictional company where a leadership-development programme produces real learning and promising cross-functional improvements but exposes an unresolved organisational-design problem. The participants cannot sustain a shared client-onboarding process without authority, resourcing, and accountability for work across existing business units. Claydon examines Lewin, Bennis, and the relationship between individual leadership capability and the collective arrangements enabling action. The cases of Ruth and Maya are constructed narrative illustrations, not measured evidence from a real programme.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29547",
+      "label": "The Crisis of Regulation – 42 The Systemic Review (2026)",
+      "description": "The 42 Systemic Review analyses regulation as a control arrangement increasingly mismatched to the speed, complexity, and jurisdictional fragmentation of technological and economic systems. Its six findings concern regulators' inadequate models of what they regulate; changing policy goals under deregulation and growth duties; standards lag; concurrent reform churn; fragmented AI governance; and similar mismatches at several governance levels. The analysis invokes system models, requisite variety, and feedback delays. It is the publisher's systems-theory interpretation of current regulation, not an independent empirical evaluation or endorsement of any particular reform.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29581",
+      "label": "The Life and Opinions of Tristram Shandy, Gentleman – O’Rourke (2026)",
+      "description": "Richard S O’Rourke's first essay in a proposed three-part series argues that much contemporary AI research has neglected the early cyberneticians' explicit problem of regulating adaptive machines. He follows Ross Ashby, Norbert Wiener, Rosenblatt, and related historical work, and examines what current debates about large language model alignment may rediscover. He treats an LLM's human operator as holding and correcting its goal, and questions histories of AI that acknowledge cybernetic precursors without naming the field. These are O’Rourke's historical interpretations and proposals, not independent verification of priority, lineage, or the technical feasibility of his suggested regulatory approach.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29592",
+      "label": "Still Grim Up North? – 42 The Systemic Review (2026)",
+      "description": "42 The Systemic Review applies a systems-theory diagnostic framework to the regional developmental disadvantage described in the Child of the North report. The paper argues that unequal health, education and opportunity persist through reinforcing interactions across services, households, economies and national policy, rather than isolated service failures. It proposes attention to boundaries, feedback and locally adaptive capacity; its appendix separately critiques the original report. The diagnosis is the review’s argument, not an independently verified causal evaluation.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29593",
+      "label": "The Ratio Club – history and proposed renewal",
+      "description": "This online resource describes the interdisciplinary London Ratio Club of 1949–1958, with profiles of its members and a proposed renewal through small in-person discussions of unfinished work. Its library introduces eight surviving letters between Warren McCulloch and Claude Shannon, including their accounts of visits to Britain in 1949 and 1950, drawing on the American Philosophical Society’s McCulloch papers. The renewal is a proposal, not a confirmed programme of meetings.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29607",
+      "label": "In Control (Theory) – Tiruvadi (2026)",
+      "description": "A driver can choose among streets. A kayaker has to reckon with a current. Vineet Tiruvadi uses the two examples to introduce the difference between the state of a system, what can be measured, and what can be changed.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29608",
+      "label": "Systems map for Michelle, Lowrie, and the El-Amin family – University of Glasgow (2026)",
+      "description": "The Glasgow team uses three composite stories to trace connections across policy areas. The arrows distinguish changes that make a problem worse from those that ease it. The map deliberately omits links within a policy area.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29609",
+      "label": "Unsolved Problems in Cybernetics, and Subjects for Exploration – Ashby (reprinted 1981)",
+      "description": "W. Ross Ashby set his students problems ranging from the properties of random networks to questions about knowledge. The Ratio Club edition gives each of the 56 problems and subjects its own link.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29551",
+      "label": "Start Somewhere: A learnbook for place-based change – McNeill and Lunn (2026)",
+      "description": "Karen McNeill and Pauline Lunn draw on experience in Lochaber to help people start a local enquiry. Benjamin Taylor’s accompanying essay asks what happens when the people who learn something cannot authorise a change.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29615",
+      "label": "Growing, nurturing and maturing place-based systems change – del Carmen (2026)",
+      "description": "Kezia del Carmen offers a model for partnerships trying to establish what has changed in a place. It asks how people would recognise changes that could outlast a programme or a political cycle.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29616",
+      "label": "Places that make crime: emplaced crime theory and what it means for policing – Curtis (2026)",
+      "description": "A hot-spot map can show where offences recur. Tim Curtis asks what people and institutions do to sustain the conditions there, and what evidence would show that those conditions had changed. He offers a theory for discussion.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29628",
+      "label": "The Lost Boys – NEETs: A Societal Failure – 42 The Systemic Review (2026)",
+      "description": "A young person can lose contact with services even when each institution meets its own targets. The authors ask who takes responsibility for the interval between leaving one institution and finding a place in the next.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29635",
+      "label": "Angiotensin and systems thinking revisited: from blood pressure regulation to systemic health – Smith (2026)",
+      "description": "Gary Robert Smith revisits eleven propositions about the renin–angiotensin system. His tables separate proposed mechanisms, predictions that could be tested, and evidence of a change in outcomes for patients.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29644",
+      "label": "The Physiocrats – In Our Time (BBC, 2013) – the prehistory of cybernetics?",
+      "description": "François Quesnay’s economic table shows how the output of one period helps make production possible in the next. Benjamin Taylor pairs a BBC discussion with historical sources and asks how far the comparison with cybernetics holds.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29662",
+      "label": "Laws of Form: two animated introductions – Taylor (2026)",
+      "description": "Benjamin Taylor’s first film introduces the mark, calling, and crossing. The second follows a classification through a service and asks what re-entry, time, and memory have to do with the observer. Both films are available with English captions.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29664",
+      "label": "Stafford Beer and the factory managed by a pond – five sources",
+      "description": "Stafford Beer experimented with using pond life to control a factory. These five sources distinguish his work with iron filings from the later tank experiment and explain how far he got. No pond ran a factory.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29665",
+      "label": "Mental models, context, and regulation – Taylor (2026)",
+      "description": "Benjamin P Taylor introduces two linked papers: a short guide to using the phrase ‘mental model’ and a longer working paper on models, context, and regulation. The accompanying article distinguishes successful prediction of another person’s actions from evidence of the mechanism that person actually uses. It connects that distinction to drawing service models, Rosen’s account of modelling, reasoning and navigation, and results concerning regulation. The two papers are retained together as one grouped reading resource.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29680",
+      "label": "The anticommunication imperative: a tribute to Herbert Brün – Richards (2010)",
+      "description": "Laurence D. Richards brings Herbert Brün’s anticommunication into conversation with Gordon Pask’s asynchronicity. Benjamin P Taylor’s introduction illustrates the argument with a poem whose meaning is not prescribed in advance: the reader’s attempts to make sense of it can make new thoughts and communications possible. The paper also asks what role the arts can play when established conventions make familiar communication easy but constrain novelty.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29688",
+      "label": "Recognising Oshry human systems practice (proposal for the SCiO Competency Framework) – Taylor (2026)",
+      "description": "Benjamin P Taylor proposes that SCiO recognise Barry Oshry’s Organic Systems Framework under Systems Knowledge & Skills. He follows the movement of responsibility between people in Top, Bottom, Middle, and Customer positions and examines the collective effects of individuating, integrating, differentiating, and homogenising. A worked example follows a programme manager caught between two sponsors. The paper sets out what a practitioner could change and what a portfolio assessor could examine to judge the result. Version 0.02, 15 October 2026, records the author’s proposal to SCiO.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29724",
+      "label": "What is a pattern language? Start at the entrance",
+      "description": "A bend in the path can give you time to arrive home. What would it do to a market stall? Benjamin Taylor follows David Ing back to Christopher Alexander and his co-authors to see when a pattern applies and how using one changes the choices you have left.",
+      "entity_type": "publication"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_syscoi_27809_f07ce76594",
+      "source": "publication_syscoi_post_27809",
+      "target": "concept_observer",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "asks who decides what counts as complex, bringing in the",
+      "scope_conditions": "Aziz questions the practitioner’s choice of method. The account of complexity already depends on a choice about what to observe.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 27809,
+          "locator": "Author’s précis, points 2–5",
+          "url": "https://abaz786.substack.com/p/the-hand-that-thinks"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_27809_ae5cd4ee40",
+      "source": "publication_syscoi_post_27809",
+      "target": "concept_organisation",
+      "relation_type": "questions_default_boundary",
+      "plain_phrase": "asks where an organising idea ceases to determine the actual",
+      "scope_conditions": "Who deals with what happens between the initial idea and the structures eventually installed? The question concerns the work of organising.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 27809,
+          "locator": "Author’s précis, points 2–5",
+          "url": "https://abaz786.substack.com/p/the-hand-that-thinks"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29607_5b5d308ff1",
+      "source": "publication_syscoi_post_29607",
+      "target": "tradition_control_theory",
+      "relation_type": "teaching_account_of",
+      "plain_phrase": "contrasts cars and kayaks to introduce",
+      "scope_conditions": "Choosing a street changes the route. A current changes what the kayaker can achieve with the same movement. Separate the possible actions from the disturbances.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29607,
+          "locator": "Part 1, ‘Intuitions and Equations’, especially ‘Two Intuitions’",
+          "url": "https://virati.github.io/blog/research-notes/in-control-theory/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29607_7945ea8531",
+      "source": "publication_syscoi_post_29607",
+      "target": "concept_regulation",
+      "relation_type": "illustrates",
+      "plain_phrase": "distinguishes what can be measured from what can be changed in",
+      "scope_conditions": "Knowing a state precisely still leaves the question of whether the available actions can bring about the required state.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29607,
+          "locator": "Part 1, ‘Two Intuitions’ and the transition to equations",
+          "url": "https://virati.github.io/blog/research-notes/in-control-theory/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29608_d59bff99e3",
+      "source": "publication_syscoi_post_29608",
+      "target": "tool_systems_mapping",
+      "relation_type": "applies",
+      "plain_phrase": "uses three composite accounts to demonstrate",
+      "scope_conditions": "The signs on the arrows distinguish effects that aggravate a difficulty from those that ease it. A composite account cannot establish an effect size.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29608,
+          "locator": "Map introduction and key to the arrows",
+          "url": "https://www.gla.ac.uk/research/az/publicpolicy/research/state-of-poverty/headline_1301245_en.html"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29608_e90cf48c62",
+      "source": "publication_syscoi_post_29608",
+      "target": "concept_boundary",
+      "relation_type": "illustrates",
+      "plain_phrase": "excludes links within a policy area by drawing a particular",
+      "scope_conditions": "The map deliberately concentrates on effects between policy areas. A missing arrow inside one area tells us about the drawing convention.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29608,
+          "locator": "Map introduction and arrow key",
+          "url": "https://www.gla.ac.uk/research/az/publicpolicy/research/state-of-poverty/headline_1301245_en.html"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29609_4e18b90dc3",
+      "source": "publication_syscoi_post_29609",
+      "target": "person_w_ross_ashby",
+      "relation_type": "authored_by",
+      "plain_phrase": "is a set of classroom questions devised by",
+      "scope_conditions": "Ashby wrote the problems. The host added navigation and provisional assessments of which questions remain open.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29609,
+          "locator": "Handout heading and editorial introduction to the numbered problems",
+          "url": "https://theratioclub.org/unsolved-problems-in-cybernetics"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29609_bc99de5c71",
+      "source": "publication_syscoi_post_29609",
+      "target": "concept_networks",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "sets questions about the behaviour of random",
+      "scope_conditions": "The handout sets a research problem about the behaviour of a network under specified assumptions. The question itself establishes no result.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29609,
+          "locator": "Handout, topic ‘Random networks’, reprint pp. 429–432",
+          "url": "https://theratioclub.org/unsolved-problems-in-cybernetics"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29609_8ced0b874f",
+      "source": "publication_syscoi_post_29609",
+      "target": "concept_information_theory",
+      "relation_type": "teaching_account_of",
+      "plain_phrase": "offers problems for students of",
+      "scope_conditions": "The list places information theory alongside automata and epistemology. Its organising purpose is teaching and exploration.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29609,
+          "locator": "Handout topic list, information theory, pp. 429–432",
+          "url": "https://theratioclub.org/unsolved-problems-in-cybernetics"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29551_e5053cb418",
+      "source": "publication_syscoi_post_29551",
+      "target": "practice_place_based",
+      "relation_type": "presents_practice_synthesis",
+      "plain_phrase": "uses work in Lochaber to teach",
+      "scope_conditions": "McNeill and Lunn start with what participants in a particular place can investigate and do together. Transfer to another place requires a fresh enquiry.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29551,
+          "locator": "‘Start Somewhere’ learnbook and linked Chosen Path discussion",
+          "url": "https://www.in-controlscotland.org/start-somewhere"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29551_93dd0d9882",
+      "source": "publication_syscoi_post_29551",
+      "target": "method_or_methodology_viable_system_model_vsm",
+      "relation_type": "compares_method",
+      "plain_phrase": "is read in Taylor’s commentary through the",
+      "scope_conditions": "Which unit can act on what has been learnt? The comparison with Beer is Taylor’s reading of the learnbook and makes no claim about its authors’ intellectual debt.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29551,
+          "locator": "Taylor’s accompanying discussion of learning, authority, and recursion in Lochaber",
+          "url": "https://stream.syscoi.com/2026/11/25/start-somewhere-a-learnbook-for-place-based-change-mcneill-and-lunn-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29551_12060fa597",
+      "source": "publication_syscoi_post_29551",
+      "target": "concept_organisational_recursion",
+      "relation_type": "illustrates",
+      "plain_phrase": "prompts Taylor to ask at what level people can act, a question of",
+      "scope_conditions": "A group may learn something useful and have to negotiate with another level for the authority to change practice. Compare this with Claydon’s fictional leadership programme.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29551,
+          "locator": "Taylor’s discussion of the Lochaber exercise and authority",
+          "url": "https://stream.syscoi.com/2026/11/25/start-somewhere-a-learnbook-for-place-based-change-mcneill-and-lunn-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29615_d970dbf3ac",
+      "source": "publication_syscoi_post_29615",
+      "target": "approach_family_systems_change",
+      "relation_type": "operationalises",
+      "plain_phrase": "offers ways for local partners to judge",
+      "scope_conditions": "The model asks how partners would recognise a change that lasted beyond a funding programme. A maturity judgement is a prompt for enquiry, not a measured effect.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29615,
+          "locator": "Opening questions and place-based systems change maturity model",
+          "url": "https://renaisi-innovation.com/maturity-model/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29615_90f456b0c9",
+      "source": "publication_syscoi_post_29615",
+      "target": "practice_place_based",
+      "relation_type": "applies",
+      "plain_phrase": "asks how a partnership can assess progress in",
+      "scope_conditions": "A change may matter locally for much longer than one political term. Ask whose timescale a review uses.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29615,
+          "locator": "Opening questions and place-based systems change maturity model",
+          "url": "https://renaisi-innovation.com/maturity-model/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29616_2bc0ab3997",
+      "source": "publication_syscoi_post_29616",
+      "target": "concept_open_causal_system",
+      "relation_type": "illustrates",
+      "plain_phrase": "invites an interpretation of a neighbourhood as an",
+      "scope_conditions": "Curtis asks how routine practices and institutions reproduce local conditions. This is an editorial comparison with open causation, with no claim about his theoretical allegiance.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29616,
+          "locator": "Discussion paper, opening account of place-making and hot spots",
+          "url": "https://curtistim.weebly.com/places-that-make-crime.html"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29616_d7f49cdf80",
+      "source": "publication_syscoi_post_29616",
+      "target": "practice_place_based",
+      "relation_type": "questions_default_boundary",
+      "plain_phrase": "asks what a map of offences leaves out of",
+      "scope_conditions": "A cluster of recorded events locates recurrence. Identifying the practices that sustain the cluster requires a different investigation.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29616,
+          "locator": "Opening argument and hot-spot map example",
+          "url": "https://curtistim.weebly.com/places-that-make-crime.html"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29628_6aee93312f",
+      "source": "publication_syscoi_post_29628",
+      "target": "concept_boundary",
+      "relation_type": "questions_default_boundary",
+      "plain_phrase": "asks who is responsible on the far side of an institutional",
+      "scope_conditions": "Leaving education and taking up a place elsewhere are separate administrative events. Which institution follows the young person during the interval?",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29628,
+          "locator": "Paper 42-2026-002 and the SysCoI account of transitions between institutions",
+          "url": "https://42systemicreview.org/papers/the-lost-boys-neets/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29628_1bd5242c73",
+      "source": "publication_syscoi_post_29628",
+      "target": "concept_interrelationships",
+      "relation_type": "illustrates",
+      "plain_phrase": "traces how separate targets can hide",
+      "scope_conditions": "The paper locates a problem between services that may each be meeting their own targets. Its account is a proposed explanation of disconnection.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29628,
+          "locator": "42-2026-002, discussion of transitions between institutions",
+          "url": "https://42systemicreview.org/papers/the-lost-boys-neets/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29635_02cc4d9cc4",
+      "source": "publication_syscoi_post_29635",
+      "target": "concept_regulation",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "examines the renin–angiotensin system as a distributed example of",
+      "scope_conditions": "The paper revisits a proposed network of regulatory mechanisms. It distinguishes activity in that network from an observed change in a patient outcome.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29635,
+          "locator": "Tables 1–3, especially the distinction between biological activity and patient outcomes",
+          "url": "https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2026.1966080/full"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29635_0f652dd253",
+      "source": "publication_syscoi_post_29635",
+      "target": "concept_modelling",
+      "relation_type": "illustrates",
+      "plain_phrase": "separates a proposed mechanism from a testable prediction in",
+      "scope_conditions": "The tables allow a reader to ask which finding would count against a proposition. A prediction and evidence of clinical benefit have different evidential requirements.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29635,
+          "locator": "Smith, tables 1–3",
+          "url": "https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2026.1966080/full"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29644_eace9f3fb6",
+      "source": "publication_syscoi_post_29644",
+      "target": "law_or_principle_first_circular_causality_principle",
+      "relation_type": "illustrates",
+      "plain_phrase": "offers a historical comparison for the",
+      "scope_conditions": "One period’s output makes the next period’s production possible. This is a comparison of structures, with no claim of transmission from Quesnay to the cyberneticians.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29644,
+          "locator": "‘What makes this interesting in the history of systems thinking?’ and ‘Original sources’",
+          "url": "https://stream.syscoi.com/2026/11/28/the-physiocrats-in-our-time-bbc-2013-the-prehistory-of-cybernetics/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29644_a66bfec0ca",
+      "source": "publication_syscoi_post_29644",
+      "target": "concept_modelling",
+      "relation_type": "illustrates",
+      "plain_phrase": "shows how an assumption about who creates a surplus enters economic",
+      "scope_conditions": "Quesnay’s classes carry the assumption that agriculture produces the net surplus. Change that assumption and the same flows need another interpretation.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29644,
+          "locator": "Opening account of the three classes and the net product",
+          "url": "https://stream.syscoi.com/2026/11/28/the-physiocrats-in-our-time-bbc-2013-the-prehistory-of-cybernetics/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29644_1a91c1dd1e",
+      "source": "publication_syscoi_post_29644",
+      "target": "method_or_methodology_system_dynamics",
+      "relation_type": "compares_method",
+      "plain_phrase": "invites comparison of its account of circulation with",
+      "scope_conditions": "The comparison concerns reproduction over time. A table of transactions alone specifies neither the stock equations nor the adjustment rules of a dynamic simulation.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29644,
+          "locator": "‘What makes this interesting in the history of systems thinking?’",
+          "url": "https://stream.syscoi.com/2026/11/28/the-physiocrats-in-our-time-bbc-2013-the-prehistory-of-cybernetics/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29662_90bdaf49e8",
+      "source": "publication_syscoi_post_29662",
+      "target": "person_george_spencer_brown",
+      "relation_type": "source_text_mentions",
+      "plain_phrase": "introduces the calculus of",
+      "scope_conditions": "The films credit Spencer-Brown. Taylor is responsible for the service illustration and commentary.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29662,
+          "locator": "Opening credit and accounts of the two films",
+          "url": "https://stream.syscoi.com/2026/11/30/laws-of-form-two-animated-introductions-taylor-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29662_aab28776b3",
+      "source": "publication_syscoi_post_29662",
+      "target": "concept_distinction",
+      "relation_type": "teaching_account_of",
+      "plain_phrase": "begins by asking what a mark does in drawing a",
+      "scope_conditions": "Adjacency and enclosure have different consequences for reading an expression. The first film works through examples.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29662,
+          "locator": "v0.01, A first distinction",
+          "url": "https://stream.syscoi.com/2026/11/30/laws-of-form-two-animated-introductions-taylor-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29662_ed21c9fe12",
+      "source": "publication_syscoi_post_29662",
+      "target": "law_or_principle_law_of_calling",
+      "relation_type": "teaching_account_of",
+      "plain_phrase": "shows the effect of adjacent marks in the",
+      "scope_conditions": "Repeated calling on the same side of a boundary is the first operation to compare with crossing.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29662,
+          "locator": "v0.01, examples of calling and crossing",
+          "url": "https://stream.syscoi.com/2026/11/30/laws-of-form-two-animated-introductions-taylor-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29662_03f577f8a8",
+      "source": "publication_syscoi_post_29662",
+      "target": "law_or_principle_law_of_crossing",
+      "relation_type": "teaching_account_of",
+      "plain_phrase": "contrasts adjacency with enclosure in the",
+      "scope_conditions": "Compare two adjacent marks with one mark placed inside another. The spatial relation affects the calculation.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29662,
+          "locator": "v0.01, examples of calling and crossing",
+          "url": "https://stream.syscoi.com/2026/11/30/laws-of-form-two-animated-introductions-taylor-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29662_2fe2c0ab04",
+      "source": "publication_syscoi_post_29662",
+      "target": "concept_observer",
+      "relation_type": "illustrates",
+      "plain_phrase": "asks what happens when the classification returns to the",
+      "scope_conditions": "The second film follows a service classification through time. This is a teaching use of re-entry, with no assertion that a service literally computes the calculus.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29662,
+          "locator": "v0.02, Distinction, memory and the observer",
+          "url": "https://stream.syscoi.com/2026/11/30/laws-of-form-two-animated-introductions-taylor-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29664_1c7da66b2d",
+      "source": "publication_syscoi_post_29664",
+      "target": "person_stafford_beer",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "documents a proposed factory controller devised by",
+      "scope_conditions": "Beer’s proposal and progress note describe experiments. No evidence here establishes that a pond ran a factory.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29664,
+          "locator": "Items 3–5, Pickering’s account, Beer’s proposal, and Hancock’s history",
+          "url": "https://stream.syscoi.com/2026/11/30/stafford-beer-and-the-factory-managed-by-a-pond-five-sources/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29664_d5cfdd350c",
+      "source": "publication_syscoi_post_29664",
+      "target": "concept_biological_computing",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "separates three experimental arrangements in",
+      "scope_conditions": "Magnetic interaction with Daphnia, optical coupling to Euglena, and the later tank of organisms were distinct arrangements. The iron filings belong to the earlier experiment.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29664,
+          "locator": "Item 3, Pickering on magnetic and optical coupling, and concluding correction",
+          "url": "https://stream.syscoi.com/2026/11/30/stafford-beer-and-the-factory-managed-by-a-pond-five-sources/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29664_9290946799",
+      "source": "publication_syscoi_post_29664",
+      "target": "concept_regulation",
+      "relation_type": "illustrates",
+      "plain_phrase": "shows why a living system’s own adaptation may fail to provide industrial",
+      "scope_conditions": "An organism responding to light need not keep a factory variable within limits. What would carry the disturbance into the tank and the corrective action back out?",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29664,
+          "locator": "Items 1, 3, and 4, lights, photocells, and the proposed factory coupling",
+          "url": "https://stream.syscoi.com/2026/11/30/stafford-beer-and-the-factory-managed-by-a-pond-five-sources/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29664_8253938ea7",
+      "source": "publication_syscoi_post_29664",
+      "target": "concept_self_organisation",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "questions what a designer can demand of",
+      "scope_conditions": "The behaviour of an ecosystem and the behaviour required of the proposed controller need separate tests. This is an interpretation of the engineering problem.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29664,
+          "locator": "Items 3–5 and the distinction between experiment and proposal",
+          "url": "https://stream.syscoi.com/2026/11/30/stafford-beer-and-the-factory-managed-by-a-pond-five-sources/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29724_4062e84665",
+      "source": "publication_syscoi_post_29724",
+      "target": "person_david_ing",
+      "relation_type": "explicitly_acknowledges_influence_from",
+      "plain_phrase": "takes its starting question about a public building from",
+      "scope_conditions": "Taylor explicitly identifies Ing as his starting point. This establishes an acknowledged reading, without implying that every example comes from Ing.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29724,
+          "locator": "Opening paragraphs and reference to Ing’s tables 1 and 2",
+          "url": "https://stream.syscoi.com/2026/12/11/what-is-a-pattern-language-start-at-the-entrance/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29724_33a2348d2e",
+      "source": "publication_syscoi_post_29724",
+      "target": "publication_pattern_manual_service_systems_thinking",
+      "relation_type": "cites",
+      "plain_phrase": "revisits the noticeboard example through",
+      "scope_conditions": "Putting information in a waiting area leaves a further question about service provision. Who keeps it current after a vacancy is filled?",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29724,
+          "locator": "Opening example, Ing’s tables 1 and 2",
+          "url": "https://stream.syscoi.com/2026/12/11/what-is-a-pattern-language-start-at-the-entrance/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29724_dd3aa42573",
+      "source": "publication_syscoi_post_29724",
+      "target": "person_christopher_alexander",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "traces the entrance example to the collaborative work of",
+      "scope_conditions": "Alexander, Sara Ishikawa, and Murray Silverstein are credited together for the multi-service centre. The article also discusses the later collaborators on the pattern language.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29724,
+          "locator": "Opening paragraphs and ‘What travels from one place to another?’",
+          "url": "https://stream.syscoi.com/2026/12/11/what-is-a-pattern-language-start-at-the-entrance/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29724_7f5e427fa7",
+      "source": "publication_syscoi_post_29724",
+      "target": "concept_pattern_language",
+      "relation_type": "explains",
+      "plain_phrase": "shows how one choice changes the next in a",
+      "scope_conditions": "The entrance can allow a transition between street and home. At a market stall, keeping the activity visible may be the point. A pattern includes conditions for using it.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29724,
+          "locator": "‘What travels from one place to another?’, pattern 112 and the market stall",
+          "url": "https://stream.syscoi.com/2026/12/11/what-is-a-pattern-language-start-at-the-entrance/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29724_28fc4f9623",
+      "source": "publication_syscoi_post_29724",
+      "target": "concept_bounded_applicability",
+      "relation_type": "illustrates",
+      "plain_phrase": "uses the entrance and market stall to demonstrate",
+      "scope_conditions": "Copying the form of the entrance can frustrate the very purpose of the next setting. The comparison concerns when a relationship will help.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29724,
+          "locator": "Pattern 112 and the market stall example",
+          "url": "https://stream.syscoi.com/2026/12/11/what-is-a-pattern-language-start-at-the-entrance/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29724_258a5f81e7",
+      "source": "publication_syscoi_post_29724",
+      "target": "person_benjamin_p_taylor",
+      "relation_type": "authored_by",
+      "plain_phrase": "is an essay by",
+      "scope_conditions": "The authorship applies to the SysCoI essay. The cited designs, manual, and patterns retain their own authors.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29724,
+          "locator": "SysCoI byline and opening account",
+          "url": "https://stream.syscoi.com/2026/12/11/what-is-a-pattern-language-start-at-the-entrance/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29554_7d6923a868",
+      "source": "publication_freud_project_1895",
+      "target": "person_sigmund_freud",
+      "relation_type": "authored_by",
+      "plain_phrase": "is an 1895 manuscript by",
+      "scope_conditions": "The author is Freud. Jon Awbrey selected these passages for SysCoI from the English translation published in 1954.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29554,
+          "locator": "Bibliographical note to ‘The Experience of Satisfaction’, pp. 379–381",
+          "url": "https://inquiryintoinquiry.com/2026/11/20/sigmund-freud-project-for-a-scientific-psychology-selection-1/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29554_9d6099fd3d",
+      "source": "publication_freud_project_1895",
+      "target": "concept_interrelationships",
+      "relation_type": "illustrates",
+      "plain_phrase": "makes an infant’s relief depend on",
+      "scope_conditions": "In this account, another person’s intervention changes what the infant can accomplish. The unit under consideration extends beyond a single nervous system.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29554,
+          "locator": "The Experience of Satisfaction; bibliographic attribution following extract",
+          "url": "https://inquiryintoinquiry.com/2026/11/20/sigmund-freud-project-for-a-scientific-psychology-selection-1/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29584_c63bf785a8",
+      "source": "publication_freud_project_1895",
+      "target": "concept_organisation",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "describes the ego as a particular",
+      "scope_conditions": "For Freud, the way the neurones are invested and connected affects what excitation can do next. This is a historical model of the ego.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29584,
+          "locator": "Introduction of the Concept of an ‘Ego’; excerpt and full bibliographic attribution",
+          "url": "https://inquiryintoinquiry.com/2026/11/23/sigmund-freud-project-for-a-scientific-psychology-selection-2-1/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29596_b5d16053bf",
+      "source": "publication_freud_project_1895",
+      "target": "concept_inhibition_freud",
+      "relation_type": "explains",
+      "plain_phrase": "uses the diversion of excitation to explain",
+      "scope_conditions": "In the 1895 proposal, occupation of an adjoining neurone can divert excitation from a facilitated path. The comparison concerns a proposed mechanism within the model.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29596,
+          "locator": "‘Introduction of the Concept of an “Ego”’, 1954 translation, p. 385",
+          "url": "https://stream.syscoi.com/2026/11/24/sigmund-freud-project-for-a-scientific-psychology-selection-2-2/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29617_a11fb4abe1",
+      "source": "publication_freud_project_1895",
+      "target": "concept_networks",
+      "relation_type": "illustrates",
+      "plain_phrase": "makes inhibition depend on alternative paths in",
+      "scope_conditions": "Figure 14 lets the reader follow a path that changes when a neighbouring neurone is occupied. This is a diagrammatic argument, with no measurement of actual connectivity.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29617,
+          "locator": "‘Introduction of the Concept of an “Ego”’, Figure 14 and pp. 385–386",
+          "url": "https://stream.syscoi.com/2026/11/26/sigmund-freud-project-for-a-scientific-psychology-selection-2-3/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29629_35e8f739db",
+      "source": "publication_freud_project_1895",
+      "target": "concept_regulation",
+      "relation_type": "illustrates",
+      "plain_phrase": "makes the timing of recognition a problem of",
+      "scope_conditions": "An early indication of pain might allow intervention. Once the release is complete, the same indication has a different practical value.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29629,
+          "locator": "‘The Primary and Secondary Processes in Ψ’, pp. 386–387",
+          "url": "https://stream.syscoi.com/2026/11/27/sigmund-freud-project-for-a-scientific-psychology-selection-3-1/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29636_9f71ad377b",
+      "source": "publication_freud_project_1895",
+      "target": "concept_information",
+      "relation_type": "illustrates",
+      "plain_phrase": "treats a report of perceptual activity as possible",
+      "scope_conditions": "The proposed indication of reality has a job to do. It must allow the system to distinguish a perception from an investment in a memory.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29636,
+          "locator": "‘The Primary and Secondary Processes in Ψ’, p. 387",
+          "url": "https://stream.syscoi.com/2026/11/28/sigmund-freud-project-for-a-scientific-psychology-selection-3-2/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29646_00931a954e",
+      "source": "publication_freud_project_1895",
+      "target": "concept_distinction",
+      "relation_type": "illustrates",
+      "plain_phrase": "shows how a strong wish can defeat a proposed",
+      "scope_conditions": "If an imagined object can elicit the very signal used to establish external presence, that signal alone cannot discriminate the two cases.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29646,
+          "locator": "‘The Primary and Secondary Processes in Ψ’, pp. 387–388",
+          "url": "https://stream.syscoi.com/2026/11/29/sigmund-freud-project-for-a-scientific-psychology-selection-3-3/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29656_49cca571b4",
+      "source": "publication_freud_project_1895",
+      "target": "concept_feedback",
+      "relation_type": "illustrates",
+      "plain_phrase": "describes a return signal that can be read as",
+      "scope_conditions": "A reflex movement of a sense organ is reported back and can redirect attention. This is a functional comparison with feedback, without a claim about the history of cybernetics.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29656,
+          "locator": "‘The Primary and Secondary Processes in Ψ’, p. 388",
+          "url": "https://stream.syscoi.com/2026/11/30/sigmund-freud-project-for-a-scientific-psychology-selection-3-4/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29672_380b16127b",
+      "source": "publication_freud_project_1895",
+      "target": "concept_inhibition_freud",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "makes reality testing conditional on",
+      "scope_conditions": "A moderated wish allows the indication of reality to do a job that a hallucinatory investment would frustrate. Compare the counterexample on pp. 387–388.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29672,
+          "locator": "The Primary and Secondary Processes in Ψ (concl.); 1954 English translation, pp. 388–389.",
+          "url": "https://stream.syscoi.com/2026/12/01/sigmund-freud-project-for-a-scientific-psychology-selection-3-5/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29682_000e3eb6e4",
+      "source": "publication_freud_project_1895",
+      "target": "concept_difference",
+      "relation_type": "illustrates",
+      "plain_phrase": "locates judgement in a partial match and a",
+      "scope_conditions": "A relatively constant component of perception can be held apart from variable activity. The passage asks how this division is accomplished.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29682,
+          "locator": "Cognitive and Reproductive Thought; 1954 English translation, pp. 389–390.",
+          "url": "https://stream.syscoi.com/2026/12/02/sigmund-freud-project-for-a-scientific-psychology-selection-4-1/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29691_0672f07766",
+      "source": "publication_freud_project_1895",
+      "target": "concept_purposeful_behaviour",
+      "relation_type": "illustrates",
+      "plain_phrase": "suggests how a disparity can direct",
+      "scope_conditions": "In Freud’s example, a remembered movement might bring the current perception closer to the desired one. The question is which movement would narrow the disparity.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29691,
+          "locator": "Cognitive and Reproductive Thought (cont.); 1954 English translation, pp. 390–391.",
+          "url": "https://stream.syscoi.com/2026/12/03/sigmund-freud-project-for-a-scientific-psychology-selection-4-2/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29699_c112da8066",
+      "source": "publication_freud_project_1895",
+      "target": "concept_purpose",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "distinguishes reproductive thought from free association by its",
+      "scope_conditions": "The intended outcome affects which path is followed among available associations. Fixed connections alone do not account for the selection.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29699,
+          "locator": "Cognitive and Reproductive Thought (concl.); 1954 English translation, pp. 391–392.",
+          "url": "https://stream.syscoi.com/2026/12/04/sigmund-freud-project-for-a-scientific-psychology-selection-4-3/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29715_b132d4fc6a",
+      "source": "publication_freud_project_1895",
+      "target": "concept_identity",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "describes a search for perceptual",
+      "scope_conditions": "Here identity concerns a match sought in thinking. This is a different use of the word from the continuing identity of an organisation.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29715,
+          "locator": "Remembering and Judging; 1954 English translation, p. 392.",
+          "url": "https://stream.syscoi.com/2026/12/06/sigmund-freud-project-for-a-scientific-psychology-selection-5-1/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29725_13e3ec5bf4",
+      "source": "publication_freud_project_1895",
+      "target": "concept_adaptation",
+      "relation_type": "illustrates",
+      "plain_phrase": "suggests how a failed match might prompt",
+      "scope_conditions": "A mismatch can prompt the use of a different memory in pursuing the same aim. This is a comparison at the level of the proposed process.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29725,
+          "locator": "Remembering and Judging (cont.); 1954 English translation, pp. 392–393.",
+          "url": "https://stream.syscoi.com/2026/12/07/sigmund-freud-project-for-a-scientific-psychology-selection-5-2/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29736_0baeec0215",
+      "source": "publication_freud_project_1895",
+      "target": "concept_observer",
+      "relation_type": "illustrates",
+      "plain_phrase": "makes recognition of another person depend on the bodily history of the",
+      "scope_conditions": "Movement and pain in someone else are interpreted through recollections of the perceiver’s own body. The role of the observer is an editorial reading.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29736,
+          "locator": "Remembering and Judging (cont.); 1954 English translation, pp. 393–394.",
+          "url": "https://stream.syscoi.com/2026/12/08/sigmund-freud-project-for-a-scientific-psychology-selection-5-3/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29745_b4d34dcb38",
+      "source": "publication_freud_project_1895",
+      "target": "concept_purposeful_behaviour",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "gives remembering and judging a role in",
+      "scope_conditions": "The wish to recover a satisfactory situation organises the course of reflection. This claim belongs to Freud’s account of judgement.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29745,
+          "locator": "Remembering and Judging (concl.); 1954 English translation, p. 394.",
+          "url": "https://stream.syscoi.com/2026/12/09/sigmund-freud-project-for-a-scientific-psychology-selection-5-4/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29751_d285ad2a89",
+      "source": "publication_freud_project_1895",
+      "target": "concept_distinction",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "asks how belief depends on the",
+      "scope_conditions": "Judging a perception against bodily experience and reproducing a memory are different routes to a match. Freud then asks what warrants treating the result as real.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29751,
+          "locator": "‘Thought and Reality’, 1954 English translation, pp. 394–395",
+          "url": "https://stream.syscoi.com/2026/12/10/sigmund-freud-project-for-a-scientific-psychology-selection-6-1/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29759_7f5abeab1d",
+      "source": "publication_freud_project_1895",
+      "target": "concept_observer",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "locates imitative and sympathetic responses in the experience of the",
+      "scope_conditions": "The sight of a movement may prompt its imitation. The sight of pain may be understood through remembered pain. The two responses give different senses to recognising another person.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29759,
+          "locator": "‘Thought and Reality’, 1954 English translation, p. 395",
+          "url": "https://stream.syscoi.com/2026/12/11/sigmund-freud-project-for-a-scientific-psychology-selection-6-2/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29768_e91eb31cda",
+      "source": "publication_freud_project_1895",
+      "target": "concept_boundary",
+      "relation_type": "illustrates",
+      "plain_phrase": "lets a reader ask where judgement draws its",
+      "scope_conditions": "Freud calls the part that resists judgement a thing. What falls on that side depends on the bodily associations available to the person judging.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29768,
+          "locator": "‘Thought and Reality’, 1954 English translation, pp. 395–396",
+          "url": "https://stream.syscoi.com/2026/12/11/sigmund-freud-project-for-a-scientific-psychology-selection-6-3/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_26884_afb345820b",
+      "source": "publication_syscoi_post_26884",
+      "target": "concept_distinction",
+      "relation_type": "teaches_subject",
+      "plain_phrase": "brings together different readings of the",
+      "scope_conditions": "The conference programme documents proposed contributions on the calculus and its uses. A programme listing gives no evidence that participants agreed.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 26884,
+          "locator": "Society programme, 10–14 August 2026, session abstracts",
+          "url": "https://lof50.com/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_26884_c2a0462369",
+      "source": "publication_syscoi_post_26884",
+      "target": "person_george_spencer_brown",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "takes its subject from the work of",
+      "scope_conditions": "The event concerns Laws of Form. Its programme and abstracts establish the scope of discussion.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 26884,
+          "locator": "LoF26 programme and conference announcement",
+          "url": "https://lof50.com/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29126_d2c1319895",
+      "source": "publication_syscoi_post_29126",
+      "target": "concept_feedback",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "recalls attempts to explain purposive behaviour in terms of",
+      "scope_conditions": "The letter records McCulloch’s retrospective account of the group’s learning ahead of its tenth meeting. It is one participant’s account of the discussions.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29126,
+          "locator": "15 November 2026 update; editorial transcription notes; pages 1–13, particularly pages 1–4 and 13",
+          "url": "https://stream.syscoi.com/2026/10/08/warren-mcculloch-chairman-sic-of-the-macy-conferences-on-cybernetics-in-a-letter-to-the-cybernetics-group-before-the-tenth-and-final-conference-1953-discovered-and-shared-by-sean-manion/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29126_a674717aaf",
+      "source": "publication_syscoi_post_29126",
+      "target": "person_warren_mcculloch",
+      "relation_type": "authored_by",
+      "plain_phrase": "is a letter by",
+      "scope_conditions": "The letter is the historical source. The contextual introduction belongs to the later editor.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29126,
+          "locator": "15 November 2026 update; editorial transcription notes; pages 1–13, particularly pages 1–4 and 13",
+          "url": "https://stream.syscoi.com/2026/10/08/warren-mcculloch-chairman-sic-of-the-macy-conferences-on-cybernetics-in-a-letter-to-the-cybernetics-group-before-the-tenth-and-final-conference-1953-discovered-and-shared-by-sean-manion/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29166_9c4fae24fe",
+      "source": "publication_syscoi_post_29166",
+      "target": "concept_leverage_points",
+      "relation_type": "critiques",
+      "plain_phrase": "challenges the confidence in intervention encouraged by some uses of",
+      "scope_conditions": "Jackson disputes the assumption that an analyst can stand outside a situation and reliably specify the effects of an intervention. The objection concerns a use of the metaphor.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29166,
+          "locator": "Original LinkedIn embed and 'Update, 17 November 2026' paragraph",
+          "url": "https://stream.syscoi.com/2026/10/13/doing-serious-systems-thinking-means-getting-rid-of-elephants-icebergs-and-leverage-points-jackson-2026-on-linkedin/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29166_b55c351bac",
+      "source": "publication_syscoi_post_29166",
+      "target": "intervention_skill_iceberg_model",
+      "relation_type": "critiques",
+      "plain_phrase": "questions the hierarchy of causes often suggested by the",
+      "scope_conditions": "Jackson’s criticism asks what disappears when a diagram positions its maker outside the situation.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29166,
+          "locator": "Original LinkedIn embed and 'Update, 17 November 2026' paragraph",
+          "url": "https://stream.syscoi.com/2026/10/13/doing-serious-systems-thinking-means-getting-rid-of-elephants-icebergs-and-leverage-points-jackson-2026-on-linkedin/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29386_414c357b87",
+      "source": "publication_syscoi_post_29183",
+      "target": "concept_information_theory",
+      "relation_type": "distinguishes_from",
+      "plain_phrase": "distinguishes thermodynamic entropy from the use of entropy in",
+      "scope_conditions": "O’Rourke treats physical flows and information as different aspects of the enquiry. The comparison concerns what the two measures describe.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29386,
+          "locator": "The foundations; The programme; Research & writing",
+          "url": "https://rsorourke.com/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29398_e6178018ae",
+      "source": "publication_syscoi_post_29398",
+      "target": "concept_self_organisation",
+      "relation_type": "illustrates",
+      "plain_phrase": "reports a material experiment in",
+      "scope_conditions": "The account describes coordinated oscillations emerging through local non-reciprocal interactions. It concerns the particular mechanical units in the experiment.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29398,
+          "locator": "14 October 2026 report; non-reciprocal interactions; 2D honeycomb material",
+          "url": "https://www.birmingham.ac.uk/news/2026/chaos-to-coordination-vibrating-material-organises-itself-into-a-single-rhythm"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29411_484f9ff593",
+      "source": "publication_syscoi_post_29411",
+      "target": "concept_modelling",
+      "relation_type": "teaching_account_of",
+      "plain_phrase": "uses a steering simulation to teach",
+      "scope_conditions": "Victor varies parameters to move from one trajectory to a family of possible behaviours. What looked inevitable in a single run becomes a question about initial choices.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29411,
+          "locator": "A Systematic Approach to Interactive Visualization; Controlling Time; Abstracting Over Time; Stepping Back Down",
+          "url": "https://worrydream.com/LadderOfAbstraction/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29414_12c8eda151",
+      "source": "publication_syscoi_post_29414",
+      "target": "intervention_skill_lean_and_six_sigma",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "asks who can stop work when evidence calls a routine into question in",
+      "scope_conditions": "The publisher’s description distinguishes noticing an anomaly from having authority to change the operating model. It does not establish the effectiveness of a particular intervention.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29414,
+          "locator": "Publisher announcement: Published: The Right to Stop",
+          "url": "https://uk.linkedin.com/company/second-law-studio"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29420_29e88c121a",
+      "source": "publication_syscoi_post_29420",
+      "target": "concept_networks",
+      "relation_type": "applies",
+      "plain_phrase": "uses learned perturbations to study the resilience of",
+      "scope_conditions": "The authors’ account connects structure with the state of the dynamics on that structure. The citation supports a methodological claim limited to the models studied.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29420,
+          "locator": "Abstract; authors; early-access publication statement, 19 October 2026",
+          "url": "https://www.nature.com/articles/s41467-026-78269-3"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29454_72a25960e2",
+      "source": "publication_syscoi_post_29454",
+      "target": "practice_systems_practice",
+      "relation_type": "teaches_through",
+      "plain_phrase": "uses the late bus and school attendance to teach",
+      "scope_conditions": "The first edition starts with an enquiry into a familiar difficulty. The second asks how a young person can act on the situation. The two maps preserve the different starting questions.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29454,
+          "locator": "Article paragraphs on bus/attendance example, conceptual distinctions, mixed outcomes, and working-draft status; downloadable PDF link",
+          "url": "https://chosen-path.org/2026/11/10/ive-written-making-things-change-a-free-illustrated-32-page-guide-to-systems-change-for-young-people/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29454_3d0194548f",
+      "source": "publication_syscoi_post_29454",
+      "target": "concept_purpose",
+      "relation_type": "illustrates",
+      "plain_phrase": "turns the choice of what should change into a question of",
+      "scope_conditions": "Counting lateness, making a journey possible, and getting to a lesson are different tests of what the enquiry is for.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29454,
+          "locator": "The late bus example and the two illustrated roadmaps",
+          "url": "https://chosen-path.org/2026/11/10/ive-written-making-things-change-a-free-illustrated-32-page-guide-to-systems-change-for-young-people/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29453_6585a7ada1",
+      "source": "publication_syscoi_post_29453",
+      "target": "concept_organisation",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "uses assembly and disassembly to explain",
+      "scope_conditions": "Challoner’s account asks which interactions keep entities participating in a system and how those conditions can cease to hold. The connection is to the version indicated.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29453,
+          "locator": "EFGST paper collection, Latest Addition: Assembly and Disassembly as Causal Processes Vers8",
+          "url": "https://rational-understanding.com/efgst/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29446_de568cc984",
+      "source": "publication_syscoi_post_29446",
+      "target": "concept_epistemic_exclusion",
+      "relation_type": "questions_default_boundary",
+      "plain_phrase": "asks whose knowledge design can exclude, a question of",
+      "scope_conditions": "The advertised discussion of Makawalu and cognitive justice provides a way to examine that exclusion. The programme records the proposed discussion, not its outcome.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29446,
+          "locator": "148th meeting; speakers; hybrid venue; date; registration link",
+          "url": "https://wiki.st-on.org/2026-11-18"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29464_c0c5c0462a",
+      "source": "publication_syscoi_post_29464",
+      "target": "concept_feedback",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "uses a hierarchy of cognitive, emotional, and practical processes to discuss",
+      "scope_conditions": "The authors propose a correspondence with the Tree of Life. The claim concerns their proposed interpretation, without empirical endorsement of the correspondence.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29464,
+          "locator": "October 2011 Kybernetes article title, authors, abstract and DOI",
+          "url": "https://www.researchgate.net/publication/220626476_Foundations_of_a_postmodern_cybernetics_based_on_Kabbalah"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29445_7e8152a8a8",
+      "source": "publication_syscoi_post_29445",
+      "target": "method_or_methodology_viable_system_model_vsm",
+      "relation_type": "teaching_account_of",
+      "plain_phrase": "uses a restaurant simulation to teach the",
+      "scope_conditions": "Participants respond to events in a fictional week, then reflect on a floor layout. The model is used to inspect decisions made during the simulation.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29445,
+          "locator": "Learning the VSM by Running a Restaurant; credits; facilitator handout; session plan",
+          "url": "https://intelligente-organisationen.de/vsm-simulation-pasta-lasta"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29466_8eac1b7e4a",
+      "source": "publication_syscoi_post_29466",
+      "target": "method_or_methodology_viable_system_model_vsm",
+      "relation_type": "implements_notation_for",
+      "plain_phrase": "renders nested units and channels of the",
+      "scope_conditions": "The documented features support navigation and representation. The software cannot determine whether a diagnosis is sound.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29466,
+          "locator": "README: overview; demo; features; installation; EUPL-1.2 licence",
+          "url": "https://github.com/captador/vsm-renderer"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29466_d96f8afe72",
+      "source": "publication_syscoi_post_29466",
+      "target": "concept_organisational_recursion",
+      "relation_type": "depicts_recursive_units_in",
+      "plain_phrase": "lets a reader open a nested unit to inspect",
+      "scope_conditions": "Drilling down changes which unit is in focus. The recursion is an assumption of the diagram supplied to the renderer.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29466,
+          "locator": "README: overview; demo; features; installation; EUPL-1.2 licence",
+          "url": "https://github.com/captador/vsm-renderer"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29469_fa7eedfe3b",
+      "source": "publication_awbrey_riffs_rotes",
+      "target": "concept_recursive_definition",
+      "relation_type": "illustrates",
+      "plain_phrase": "uses repeated indexing of primes to demonstrate",
+      "scope_conditions": "Awbrey’s example starts with 2025. Reapplying the same rule to prime indices generates a graph.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29469,
+          "locator": "Jon Awbrey's post, Core Concept, example 2025, Resources and attribution note",
+          "url": "https://stream.syscoi.com/2026/11/11/riffs-and-rotes-overview/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29504_20ee1c1744",
+      "source": "publication_awbrey_riffs_rotes",
+      "target": "concept_information_coding",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "proposes an integer representation of finite partial functions as a form of",
+      "scope_conditions": "The proposal makes a claim about recoverable representation. The linked wiki was inaccessible during the recorded check, so the proof has not been independently established.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29504,
+          "locator": "The Core Concept: From Primes to Functions; Riffs vs. Rotes; How the Mapping Works; Reference and Resource",
+          "url": "https://stream.syscoi.com/2026/11/15/riffs-and-rotes-finite-partial-functions-overview/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29533_d812f6ce9f",
+      "source": "publication_awbrey_riffs_rotes",
+      "target": "concept_recursive_computation",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "collects worked explorations of",
+      "scope_conditions": "The survey connects the wiki entry with earlier dialogues. The separate posts document the evolution of a single line of work.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29533,
+          "locator": "Introduction; Wiki Hub; Blog Dialogs; Blog Series; Excursions; Expositions; Explorations",
+          "url": "https://stream.syscoi.com/2026/11/18/survey-of-riffs-and-rotes-1/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29478_7d9bae8e39",
+      "source": "publication_syscoi_post_29478",
+      "target": "tradition_cybernetics",
+      "relation_type": "teaches_subject",
+      "plain_phrase": "includes a session on teaching through the lens of",
+      "scope_conditions": "The programme associates Moore-Anderson’s teaching practice with cybernetics and enactivism. It records the announced subject of the session.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29478,
+          "locator": "Date & Time; Pricing Info; Access; About this Event; Event Resources (speakers)",
+          "url": "https://www.systemspractice.org/events/scio-uk-virtual-open-meeting-november-2026"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29440_1e4b351bc3",
+      "source": "publication_syscoi_post_29440",
+      "target": "person_francis_heylighen",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "presents a cosmological argument by",
+      "scope_conditions": "Heylighen makes the proposal in conversation with Dempsey. The source is the episode description and its chapter guide.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29440,
+          "locator": "Episode description and chapter timestamps 1:20–1:08:08; 7 November 2026 publication",
+          "url": "https://brendangrahamdempsey.substack.com/p/the-third-story"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29440_2c4cb2e877",
+      "source": "publication_syscoi_post_29440",
+      "target": "concept_self_organisation",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "explains evolutionary change through",
+      "scope_conditions": "The account attributes the proposed synthesis to Heylighen. Its status as a cosmological proposal remains distinct from the experimental material example.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29440,
+          "locator": "Episode description and chapter timestamps 1:20–1:08:08; 7 November 2026 publication",
+          "url": "https://brendangrahamdempsey.substack.com/p/the-third-story"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29486_e228150592",
+      "source": "publication_syscoi_post_29486",
+      "target": "law_or_principle_system_stability_principle",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "asks when variation among components can help explain",
+      "scope_conditions": "The reported effect depends on the magnitude and placement of heterogeneity in the model. The result cannot warrant a general prescription for diversity.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29486,
+          "locator": "Research abstract and DOI; preprint of Disorder-promoted stability",
+          "url": "https://arxiv.org/abs/2609.25226"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29487_13600cedd1",
+      "source": "publication_syscoi_post_29487",
+      "target": "concept_emergence",
+      "relation_type": "illustrates",
+      "plain_phrase": "offers periodic motion in interacting random walks as an instance of",
+      "scope_conditions": "The walkers avoid one another’s planned future paths. Periodic behaviour and unstructured motion can coexist in this particular model.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29487,
+          "locator": "Phys. Rev. E 114, 044219; title, authors, 23 October 2026 publication, and public abstract; full text access restricted",
+          "url": "https://journals.aps.org/pre/abstract/10.1103/9q1j-dlw8"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29430_3d6d8559d8",
+      "source": "publication_syscoi_post_29430",
+      "target": "practice_human_learning_systems",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "asks what it takes to address inequity in",
+      "scope_conditions": "The interviewees’ examples raise the question of whose circumstances a service can recognise. A relational approach by itself gives no guarantee of equity.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29430,
+          "locator": "Collaborate report announcement, 8 December 2025; report purpose, practice interviews and equity argument",
+          "url": "https://collaboratecic.com/insights-and-resources/from-implicit-to-intentional-advancing-equity-in-human-learning-systems/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29431_4745097ef0",
+      "source": "publication_syscoi_post_29431",
+      "target": "concept_uncertainty",
+      "relation_type": "critiques",
+      "plain_phrase": "challenges the practice of assigning one numerical treatment to every kind of",
+      "scope_conditions": "Stark asks how parameters connect to the phenomena and what is lost in putting different costs and benefits on one scale.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29431,
+          "locator": "arXiv abstract, author, revision history and related journal DOI (version 2, 25 August 2022)",
+          "url": "https://arxiv.org/abs/2208.11230"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29432_4bc16f2690",
+      "source": "publication_syscoi_post_29432",
+      "target": "concept_modelling",
+      "relation_type": "critiques",
+      "plain_phrase": "challenges the use of formal coherence as a sufficient test in economic",
+      "scope_conditions": "Zaman asks how optimisation and equilibrium can substitute for checking a model against the world. This is his methodological argument.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29432,
+          "locator": "International Econometric Review 12(1), 24–49; author, DOI and public abstract",
+          "url": "https://dergipark.org.tr/en/pub/ier/article/748128"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29434_bf562cd881",
+      "source": "publication_syscoi_post_29434",
+      "target": "concept_adaptation",
+      "relation_type": "distinguishes_from",
+      "plain_phrase": "distinguishes optimisation in a predictable setting from",
+      "scope_conditions": "Gershenson points out that action can alter the very problem against which a solution was optimised.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29434,
+          "locator": "arXiv abstract, submission 16 December 2011; prediction, optimisation and adaptation argument",
+          "url": "https://arxiv.org/abs/1112.3843"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29435_4f1f541734",
+      "source": "publication_syscoi_post_29435",
+      "target": "concept_boundary",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "describes nested systems by specifying",
+      "scope_conditions": "Levenchuk’s ontology asks how an entity can be distinguished from an environment at each level of enquiry.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29435,
+          "locator": "arXiv abstract, author and submission history, 17 October 2023",
+          "url": "https://arxiv.org/abs/2310.11524"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29461_47da700074",
+      "source": "publication_syscoi_post_29461",
+      "target": "approach_family_systems_change",
+      "relation_type": "presents_practice_synthesis",
+      "plain_phrase": "treats the repair of relationships as part of",
+      "scope_conditions": "Kania explicitly offers practitioner beliefs. The essay invites enquiry into what structural interventions leave untouched.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29461,
+          "locator": "Essay header and five belief headings, 11 September 2025; structural, relational, trauma and non-linear change sections",
+          "url": "https://centreforexponentialchange.org/how-systems-transform/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29516_14add068fa",
+      "source": "publication_syscoi_post_29516",
+      "target": "concept_adaptation",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "asks what happens when people change the conditions for their own future",
+      "scope_conditions": "The author proposes a description that can travel across scales. How well it does so remains a research question.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29516,
+          "locator": "Public SysCoI commentary, 'The paper' and related-reading sections; equations (6)-(8) and discussion of missing validation",
+          "url": "https://stream.syscoi.com/2026/11/16/towards-meta-renormalisation-the-social-basic-amonya-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29520_f01b8822ca",
+      "source": "publication_syscoi_post_29520",
+      "target": "concept_feedback",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "treats a pupil’s response as a source of",
+      "scope_conditions": "The episode introduces teaching as an activity in which teacher and pupil learn about one another’s meanings. The public episode description establishes the subject.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29520,
+          "locator": "Public header, episode 43 introduction and host's reflection, 26 July 2026; remainder behind subscriber gate",
+          "url": "https://www.cyb3rsyn.com/p/teaching-meaning-christian-moore-anderson"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29522_a643c7ac38",
+      "source": "publication_syscoi_post_29522",
+      "target": "concept_requisite_variety",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "proposes a professional enquiry into",
+      "scope_conditions": "Hart’s invitation names this principle among the questions for the group. An invitation is evidence of intent only.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29522,
+          "locator": "Announcement, group questions, invitation, and proposed first meeting",
+          "url": "https://www.systemspractice.org/announcements/proposed-scio-special-interest-group-systems-and-cybernetics-cybersecurity"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29523_11087d6c9d",
+      "source": "publication_42_health",
+      "target": "concept_systemic_governance",
+      "relation_type": "questions_default_boundary",
+      "plain_phrase": "asks how responsibility for a neighbourhood should inform",
+      "scope_conditions": "The publisher’s summary puts the role of Directors of Public Health in the frame. The published listing supports this limited attribution.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29523,
+          "locator": "Latest Papers, paper 42-2026-009, 1 September 2026",
+          "url": "https://42systemicreview.org/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29524_b8028070c8",
+      "source": "publication_syscoi_post_29524",
+      "target": "law_or_principle_conant_ashby_theorem",
+      "relation_type": "extends",
+      "plain_phrase": "offers an embodied-agent reformulation of the",
+      "scope_conditions": "Virgo and colleagues allow an observer to interpret successful regulation as belief updating. The interpretation map matters when deciding what it means for a regulator to have a model.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29524,
+          "locator": "Abstract, section 1 Introduction, and section 2 Coupled systems and regulation",
+          "url": "https://arxiv.org/html/2508.06326v2"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29524_c4a03280dc",
+      "source": "publication_syscoi_post_29524",
+      "target": "concept_observer",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "places interpretation of the regulator with an",
+      "scope_conditions": "The interpretation may be trivial. Success alone does not establish a particular internal representation.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29524,
+          "locator": "Introduction and the paper’s formulation for embodied agents",
+          "url": "https://arxiv.org/html/2508.06326v2"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29529_60ddeaa615",
+      "source": "publication_syscoi_post_29529",
+      "target": "concept_boundary_critique",
+      "relation_type": "applies",
+      "plain_phrase": "asks whose definition counts in a local health enquiry by applying",
+      "scope_conditions": "Kemp uses the interests and knowledge of voluntary and community organisations to question who gets to define a system.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29529,
+          "locator": "Tools and Frameworks; Critical Systems Thinking; Critical Systems Heuristics; Boundary Judgements and Critique; Boundary Questions",
+          "url": "https://projectbeanstalk.blog/2026/11/13/critical-systems-thinking-nobody-has-the-full-picture/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29530_0225e63045",
+      "source": "publication_syscoi_post_29530",
+      "target": "method_or_methodology_viable_system_model_vsm",
+      "relation_type": "applies",
+      "plain_phrase": "uses a questionnaire to support diagnosis with the",
+      "scope_conditions": "The published tool maps answers to possible organisational problems. A suggested diagnosis needs testing with people who do the work.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29530,
+          "locator": "Tool introduction and product description; 57 questions and organisational VSM diagnosis",
+          "url": "https://ordonovus.de/vsm-diagnose-tool/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29531_3b861908a3",
+      "source": "publication_42_delay",
+      "target": "method_or_methodology_system_dynamics",
+      "relation_type": "applies",
+      "plain_phrase": "examines a municipal backlog with the stock and flow reasoning of",
+      "scope_conditions": "Accumulated commitments can outstrip design capacity even when funds are available. The link concerns the treatment of commitments, throughput, and delay.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29531,
+          "locator": "Executive Summary; Findings 1–5; Technical Analysis: System Framing and Method",
+          "url": "https://42systemicreview.org/papers/the-equilibrium-of-delay"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29539_b532bd7956",
+      "source": "publication_42_boxes",
+      "target": "concept_interrelationships",
+      "relation_type": "illustrates",
+      "plain_phrase": "traces how one disruption spreads through",
+      "scope_conditions": "Schedules, spare capacity, crews, and equipment link separate decisions. The available account makes this an interpretation of propagation rather than a technical accident finding.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29539,
+          "locator": "Latest Papers, 42-2026-010, Between the Boxes, 10 September 2026",
+          "url": "https://42systemicreview.org/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29540_b28fcfc582",
+      "source": "publication_syscoi_post_29540",
+      "target": "tradition_control_theory",
+      "relation_type": "teaching_account_of",
+      "plain_phrase": "uses mixed feedback and spiking behaviour to introduce",
+      "scope_conditions": "The episode guide identifies stability, dissipativity, and event-driven behaviour as subjects. It supports an account of coverage, without certifying results.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29540,
+          "locator": "Episode 9, 15 February 2023, description and chapter outline (03:54–01:20:35)",
+          "url": "https://www.incontrolpodcast.com/1632769/episodes/12235167-ep9-rodolphe-sepulchre-spiking-control-systems-nonlinear-control-neuroscience-and-optimization-on-manifolds"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29541_396d42cafb",
+      "source": "publication_syscoi_post_29541",
+      "target": "concept_purpose",
+      "relation_type": "questions_default_boundary",
+      "plain_phrase": "asks how tackling health inequalities changes the",
+      "scope_conditions": "The authors distinguish improving disease prevention from setting the wider conditions of unequal health as the object of enquiry.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29541,
+          "locator": "Abstract; Contribution to Health Promotion; Introduction, published 13 August 2024",
+          "url": "https://academic.oup.com/heapro/article/39/4/daae086/7732163"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29545_0219153604",
+      "source": "publication_syscoi_post_29545",
+      "target": "concept_boundary",
+      "relation_type": "questions_default_boundary",
+      "plain_phrase": "asks which costs and savings fall outside a budget",
+      "scope_conditions": "The comparative report follows decisions where one organisation pays now and benefits may appear later in another budget.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29545,
+          "locator": "Learning from international experience; Seven recommendations for making prevention work; Turning ambition into delivery",
+          "url": "https://growthandreform.org/resource-hub/power-to-prevent"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29546_64a4d55a53",
+      "source": "publication_syscoi_post_29546",
+      "target": "practice_organizational_learning",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "questions what staff can change as a result of",
+      "scope_conditions": "The fictional programme develops capability while the authority to settle cross-functional questions remains elsewhere. Compare the Lochaber exercise.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29546,
+          "locator": "The Programme Worked; Three Tensions to Carry Forward; What Lewin Was Really Investigating; Bennis and the Problem of Changing Organisations",
+          "url": "https://richardclaydon.substack.com/p/we-keep-training-leaders-for-problems"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29547_ea2040ed4a",
+      "source": "publication_syscoi_post_29547",
+      "target": "concept_requisite_variety",
+      "relation_type": "illustrates",
+      "plain_phrase": "invites a test of regulatory",
+      "scope_conditions": "The paper describes mismatches between a regulator’s model, the pace of change, and divided jurisdictions. The link is an editorial interpretation of these mismatches.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29547,
+          "locator": "Executive Summary; Findings 1–6; Technical Analysis section 1",
+          "url": "https://42systemicreview.org/papers/crisis-of-regulation"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29581_8614e2a73a",
+      "source": "publication_syscoi_post_29581",
+      "target": "concept_regulation",
+      "relation_type": "critiques",
+      "plain_phrase": "challenges contemporary accounts of AI for overlooking",
+      "scope_conditions": "O’Rourke argues that the early problem of governing adaptive machines deserves renewed attention. This is the author’s criticism of the field.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29581,
+          "locator": "Opening sections; Nobel and early cybernetics discussion; the three-part series statement",
+          "url": "https://rsorourke.com/posts/tristram-shandy"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29592_7a3a0a31ee",
+      "source": "publication_syscoi_post_29592",
+      "target": "concept_positive_feedback",
+      "relation_type": "illustrates",
+      "plain_phrase": "describes inequalities that can persist through",
+      "scope_conditions": "The paper proposes mutually reinforcing effects across health, education, and opportunity. Direction and magnitude would need separate empirical investigation.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29592,
+          "locator": "Executive Summary; Findings 1–6; Technical Analysis; Appendix B",
+          "url": "https://42systemicreview.org/papers/still-grim-up-north/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29593_4b18c7f316",
+      "source": "publication_syscoi_post_29593",
+      "target": "person_warren_mcculloch",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "draws on correspondence involving",
+      "scope_conditions": "The library introduces eight surviving letters with Shannon and traces visits to Britain. The letters document contact, without warranting a claim about transfer of ideas.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29593,
+          "locator": "Homepage; member profiles and proposed renewal",
+          "url": "https://theratioclub.org/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29593_840300779f",
+      "source": "publication_syscoi_post_29593",
+      "target": "person_claude_e_shannon",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "reconstructs visits to Britain from letters exchanged with",
+      "scope_conditions": "A later proposal to renew the club has a different status from the historical correspondence.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29593,
+          "locator": "The Ratio Club library, introduction to the eight letters",
+          "url": "https://theratioclub.org/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29665_2e5241d526",
+      "source": "publication_syscoi_post_29665",
+      "target": "concept_unfix_mental_models",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "questions what successful prediction can establish about",
+      "scope_conditions": "A usable account of what another person will do leaves open how that person decides. Taylor distinguishes this from a claim about a mechanism inside a head.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29665,
+          "locator": "Public article, introduction and the two linked guides; prior public-reading record confirms both PDF texts and the Rosen diagram.",
+          "url": "https://stream.syscoi.com/2026/12/01/mental-models-context-and-regulation-taylor-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29665_8cb68a4a75",
+      "source": "publication_syscoi_post_29665",
+      "target": "law_or_principle_conant_ashby_theorem",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "considers what is meant by a model in the",
+      "scope_conditions": "The question is which inference the theorem licenses. Compare the interpretation of an embodied agent by Virgo and colleagues.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29665,
+          "locator": "Public article, introduction and the two linked guides; prior public-reading record confirms both PDF texts and the Rosen diagram.",
+          "url": "https://stream.syscoi.com/2026/12/01/mental-models-context-and-regulation-taylor-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29680_869bac625e",
+      "source": "publication_syscoi_post_29680",
+      "target": "concept_communication_levels",
+      "relation_type": "illustrates",
+      "plain_phrase": "uses poetry to question the conventions that organise",
+      "scope_conditions": "The reader’s work of making sense of a poem may change what can subsequently be communicated. The comparison with levels of communication is editorial.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29680,
+          "locator": "Public SysCoI introduction and bibliographic attribution; linked paper, Cybernetics & Human Knowing 17(1–2), 11–24 (2010).",
+          "url": "https://stream.syscoi.com/2026/12/02/the-anticommunication-imperative-a-tribute-to-herbert-brun-richards-2010/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29688_a7b3f75156",
+      "source": "publication_syscoi_post_29688",
+      "target": "method_or_methodology_organic_systems_framework",
+      "relation_type": "applies",
+      "plain_phrase": "analyses a manager caught between two sponsors through the",
+      "scope_conditions": "Taylor uses Oshry’s positions to examine where responsibility moves. The proposal concerns what practitioners could demonstrate in an assessment.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29688,
+          "locator": "Taylor, v0.02, pp. 2–3 (relationships and whole-system processes), pp. 4–5 (case for inclusion), and pp. 6–8 (assessment and proposed decision)",
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29688_7038f64a85",
+      "source": "publication_syscoi_post_29688",
+      "target": "person_barry_oshry",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "proposes recognition of the work of",
+      "scope_conditions": "This is Taylor’s proposal to SCiO. It provides no evidence that the organisation adopted it.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29688,
+          "locator": "Proposal, pp. 4–8, inclusion and assessment",
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28825_dbe79bf050",
+      "source": "publication_syscoi_post_28825",
+      "target": "concept_regulation",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "relates sensing internal changes in the body to",
+      "scope_conditions": "A change can be sensed inside the body and action can change what is sensed next. This locates the paper’s question about embodiment.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28825,
+          "locator": "Nature Machine Intelligence, abstract on interoception and cybernetics",
+          "url": "https://stream.syscoi.com/2026/09/21/cybernetics-interoception-and-the-art-of-embodiment-nature-machine-intelligence/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28840_dda41c608f",
+      "source": "publication_syscoi_post_28840",
+      "target": "practice_relational_public_services",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "asks why a successful local exception can impede the spread of",
+      "scope_conditions": "If a team quietly works round the budget rules, who else learns that the rules obstruct the work? Success can remove the evidence that would make the case for change.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28840,
+          "locator": "Opening paragraph on protected teams, measures, and decision rights",
+          "url": "https://stream.syscoi.com/2026/09/22/the-system-is-inside-the-practice-making-relational-place-based-public-services-ordinary-benjamin-p-taylor-thursday-8-october-2026-1230-1400-online-free/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28841_0054055c70",
+      "source": "publication_syscoi_post_28841",
+      "target": "concept_observer",
+      "relation_type": "illustrates",
+      "plain_phrase": "puts the consultant in the position of a participating",
+      "scope_conditions": "A question changes what client and consultant can subsequently do. The offer of help itself becomes part of what needs explaining.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28841,
+          "locator": "Workshop description, opening account of diagnosis and contracting",
+          "url": "https://stream.syscoi.com/2026/09/22/the-consultant-is-in-the-system-a-practice-lab-for-helping-without-taking-over-benjamin-p-taylor-wednesday-30-september-2026-1215-1345-online-free/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28842_e62a76868a",
+      "source": "publication_syscoi_post_28842",
+      "target": "concept_boundary",
+      "relation_type": "questions_default_boundary",
+      "plain_phrase": "asks what a choice of six diagrams puts outside the reader’s",
+      "scope_conditions": "Taylor describes one account of the field and acknowledges the circumstances in which he drew it. A reader with a different starting question could reasonably redraw the map.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28842,
+          "locator": "Opening explanation of the six diagrams and contextual meaning",
+          "url": "https://stream.syscoi.com/2026/09/22/the-fly-bottle-is-where-the-work-happens-systems-cybernetics-complexity-and-changing-the-world-from-inside-the-world/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28848_bb6ecb5117",
+      "source": "publication_syscoi_post_28848",
+      "target": "practice_systems_practice",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "invites Patrick Hoverstadt to discuss",
+      "scope_conditions": "The evidence identifies the interview and its subject. Further claims about particular methods require the relevant part of the interview.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28848,
+          "locator": "Cyb3rsyn episode introduction, Systems Practice",
+          "url": "https://stream.syscoi.com/2026/09/22/systems-practice-patrick-hoverstadt-2/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28852_2fdf0f3027",
+      "source": "publication_syscoi_post_28852",
+      "target": "concept_modelling",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "asks how a theory and its objects enter into",
+      "scope_conditions": "Awbrey distinguishes the object, the model, and the theory. The question is what relationship each bears to the others.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28852,
+          "locator": "Opening question of Objects, Models, Theories, part 4",
+          "url": "https://stream.syscoi.com/2026/09/22/objects-models-theories-4/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28883_782191e53c",
+      "source": "publication_syscoi_post_28883",
+      "target": "concept_purpose",
+      "relation_type": "illustrates",
+      "plain_phrase": "uses Beer’s card exercise to question an organisation’s stated",
+      "scope_conditions": "Try describing what an organisation repeatedly produces. What evidence would justify attributing a purpose to it on that basis? This question is a reading of the exercise.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28883,
+          "locator": "Australian National University, centenary event description of the POSIWID cards",
+          "url": "https://stream.syscoi.com/2026/09/24/celebrating-100-years-of-stafford-beer-playing-the-posiwid-cards/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28917_02096b930b",
+      "source": "publication_syscoi_post_28917",
+      "target": "person_stafford_beer",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "collects personal accounts of the work of",
+      "scope_conditions": "The contributors remember different aspects of organisational cybernetics. Each account has its own author and standpoint.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28917,
+          "locator": "Opening announcement of the centenary essay collection",
+          "url": "https://stream.syscoi.com/2026/09/25/100-years-of-stafford-beer-organisational-cybernetics-a-legacy-whose-time-has-come-eds-espinosa-schwaninger-perez-rios-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28962_22fca5573f",
+      "source": "publication_syscoi_post_28962",
+      "target": "concept_feedback",
+      "relation_type": "illustrates",
+      "plain_phrase": "invites a reading of Boyd’s cycle in terms of",
+      "scope_conditions": "Compare what is observed after an action with the situation that prompted it. This reading of the OODA cycle leaves its intellectual ancestry open.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28962,
+          "locator": "AGLX, the discussion of observation and action in the OODA loop",
+          "url": "https://stream.syscoi.com/2026/09/28/aglx-ooda-loop-cybernetics-john-boyds-cybernetic-engine/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28985_aa2ed69929",
+      "source": "publication_syscoi_post_28985",
+      "target": "practice_systems_practice",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "identifies Hoebeke’s book as an example of writing across methods in",
+      "scope_conditions": "Taylor names Making Work Systems Better as a model for his own attempts to write across methodological divides. The attribution is personal.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28985,
+          "locator": "Opening recollection of reading the 1994 book",
+          "url": "https://stream.syscoi.com/2026/09/29/rip-luc-hoebeke-27-december-1941-26-september-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29030_a639421b42",
+      "source": "publication_syscoi_post_29030",
+      "target": "person_w_ross_ashby",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "reconsiders complexity and emergence through the writing of",
+      "scope_conditions": "O’Rourke supplies a historical reading. The interpretation is his, and the invitation to compare accounts of the field is ours.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29030,
+          "locator": "Subtitle of O’Rourke’s historical discussion, reproduced in the post",
+          "url": "https://stream.syscoi.com/2026/10/02/a-second-look-at-the-fly-bottle-orourke-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29037_0a4e6dac6a",
+      "source": "publication_syscoi_post_29037",
+      "target": "practice_systems_practice",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "describes the use of systems tools in government as an example of",
+      "scope_conditions": "The announcement concerns the remit of the Systems Insight Team. Whether its advice changed any particular decision needs separate evidence.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29037,
+          "locator": "GOV.UK, Systems Insight Team, description of the team’s work",
+          "url": "https://stream.syscoi.com/2026/10/02/systems-insight-team/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29077_0d3cbee1c4",
+      "source": "publication_syscoi_post_29077",
+      "target": "concept_complexity",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "asks who helps researchers work with",
+      "scope_conditions": "Bammer and colleagues give the work of bringing complexity into research to identifiable people. This raises a practical question about who has time to do it.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29077,
+          "locator": "Integration and Implementation Insights, explanation of complexity entrepreneurs",
+          "url": "https://stream.syscoi.com/2026/10/06/why-research-needs-complexity-entrepreneurs-by-gabriele-bammer-and-jean-boulton/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29080_d16e3b6094",
+      "source": "publication_syscoi_post_29080",
+      "target": "concept_observer",
+      "relation_type": "illustrates",
+      "plain_phrase": "uses the switch and the thermostat to ask what counts as complex for an",
+      "scope_conditions": "What matters to someone operating a switch may differ from what matters to someone responsible for maintaining a temperature. The task affects the distinctions each has to make.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29080,
+          "locator": "Harish’s Notebook, discussion of the switch and thermostat",
+          "url": "https://stream.syscoi.com/2026/10/06/harishs-notebook-euthyphros-complexity/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29094_da94bc5599",
+      "source": "publication_syscoi_post_29094",
+      "target": "practice_lab_participative_inquiry",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "offers a test of consent in",
+      "scope_conditions": "Helping to design a change can give someone grounds to oppose it. This question transfers to participative inquiry. Taylor is commenting on Rogers’s maxims.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29094,
+          "locator": "Opening example of learning enough through participation to object",
+          "url": "https://stream.syscoi.com/2026/10/07/myrons-maxims-participation-power-and-the-work-of-change-taylor-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29101_b8ec1618a8",
+      "source": "publication_syscoi_post_29101",
+      "target": "framework_multi_level_perspective",
+      "relation_type": "explains",
+      "plain_phrase": "distinguishes niche, regime, and landscape in the",
+      "scope_conditions": "The post explains how a stable arrangement can come under pressure while an alternative develops elsewhere. The levels describe different processes.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29101,
+          "locator": "Paragraph beginning with the two approaches and its description of niches",
+          "url": "https://stream.syscoi.com/2026/10/07/johan-schot-socio-technical-transitions-the-multi-level-perspective-and-deep-transitions/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29101_8252131bf3",
+      "source": "publication_syscoi_post_29101",
+      "target": "framework_deep_transitions",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "asks how rules travel across provision systems in",
+      "scope_conditions": "A rule shared by mobility and energy provision poses a different historical question from the fate of a single innovation.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29101,
+          "locator": "Schot article, distinction between multi-level analysis and deep transitions",
+          "url": "https://stream.syscoi.com/2026/10/07/johan-schot-socio-technical-transitions-the-multi-level-perspective-and-deep-transitions/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29170_add862c093",
+      "source": "publication_syscoi_post_29170",
+      "target": "concept_unpredictability",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "questions the inference of chaos from apparent",
+      "scope_conditions": "The news report describes a nonchaotic example. The reported example gives no general criterion for deciding which observed patterns will persist.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29170,
+          "locator": "Science news headline and 18 October reading note about nonchaotic dynamics",
+          "url": "https://stream.syscoi.com/2026/10/13/nonchaotic-model-reveals-how-predictability-can-emerge-from-seemingly-unpredictable-dynamics-by-daniel-inafuku/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29172_0afa22ebbb",
+      "source": "publication_syscoi_post_29172",
+      "target": "concept_systemic_governance",
+      "relation_type": "illustrates",
+      "plain_phrase": "makes diagnosis of a public problem a question for",
+      "scope_conditions": "Which part of government gets to describe the problem? The question follows from the review’s introduction. The individual papers argue their own cases.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29172,
+          "locator": "42, opening account of diagnosis and systems principles",
+          "url": "https://stream.syscoi.com/2026/10/13/42-the-systemic-review-a-publication-of-scio/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29180_625ca96439",
+      "source": "publication_syscoi_post_29180",
+      "target": "concept_regulation",
+      "relation_type": "proposes_condition_for",
+      "plain_phrase": "asks how much time an unstable process allows for",
+      "scope_conditions": "A control action may reach a process too late. The question to ask of Bayless’s claim is how the response time compares with the rate of divergence.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29180,
+          "locator": "Bayless’s title and 18 October reading note on response speed",
+          "url": "https://stream.syscoi.com/2026/10/14/unstable-systems-demand-fast-reflexes/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29194_72ef25c78d",
+      "source": "publication_syscoi_post_29194",
+      "target": "concept_purposeful_behaviour",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "revisits Wiener’s language for explaining",
+      "scope_conditions": "The SCiO resource follows a change in terminology from teleology to artificial intelligence. The terms carry different commitments about purpose.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29194,
+          "locator": "SCiO resource heading and the 18 October account of its scope",
+          "url": "https://stream.syscoi.com/2026/10/15/whats-in-a-name-from-norbert-wieners-teleology-to-artificial-intelligence/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29197_19f7c1a4e5",
+      "source": "publication_syscoi_post_29197",
+      "target": "method_or_methodology_system_dynamics",
+      "relation_type": "applies",
+      "plain_phrase": "models prevention in English council-funded social care using",
+      "scope_conditions": "The paper identifies a modelling approach to prevention policy. A modelled change in demand cannot by itself establish what happened in a council.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29197,
+          "locator": "Applied Sciences paper, title specifying population, funding, and modelling approach",
+          "url": "https://stream.syscoi.com/2026/10/15/modelling-prevention-policy-impacts-on-local-authority-funded-social-care-services-in-england-a-system-dynamics-modelling-approach/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29286_d5f0c4c62b",
+      "source": "publication_syscoi_post_29286",
+      "target": "concept_observer",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "makes learnable structure depend on the resources of the",
+      "scope_conditions": "The same data can offer different amounts of structure to learners with different computational budgets. The comparison is specific to a bounded learner.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29286,
+          "locator": "Quoted definition of epiplexity in the first paragraph",
+          "url": "https://stream.syscoi.com/2026/10/16/epiplexity-epistemic-complexity/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29297_a873446bb7",
+      "source": "publication_syscoi_post_29297",
+      "target": "concept_complexity",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "puts Neo-Kantian questions about knowledge alongside",
+      "scope_conditions": "The talk description identifies the comparison Sterchi proposes. It leaves the outcome of that comparison open.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29297,
+          "locator": "Complexity Lounge event listing, subject of Sterchi’s proposed comparison",
+          "url": "https://stream.syscoi.com/2026/10/18/bernhard-sterchi-complexity-theory-and-neo-kantian-theory-of-science-tuesday-oct-20-%c2%b7-500pm-uk-time-the-complexity-lounge-online/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29300_87849efbc0",
+      "source": "publication_syscoi_post_29300",
+      "target": "tradition_cybernetics",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "uses a tarot deck to depict contested histories of",
+      "scope_conditions": "Treister rearranges people, institutions, and technologies as material for an artwork. The juxtaposition of two cards establishes no historical connection.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29300,
+          "locator": "Artist’s introduction to HEXEN 2.0, description of historical research and tarot",
+          "url": "https://stream.syscoi.com/2026/10/18/hezen-2-0-treister-2009-2011-cybernetic-tarot/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29305_6e91771109",
+      "source": "publication_syscoi_post_29305",
+      "target": "concept_observer",
+      "relation_type": "explains",
+      "plain_phrase": "locates the construction of meaning in the experience of the",
+      "scope_conditions": "Jose’s account asks how a person’s experience shapes what they take a message to mean. The attribution concerns his introduction to cybernetic constructivism.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29305,
+          "locator": "The Firm Grip and the Light Hand, introductory account recorded on 24 October",
+          "url": "https://stream.syscoi.com/2026/10/18/the-firm-grip-and-the-light-hand-jose-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29311_b64e3db696",
+      "source": "publication_syscoi_post_29311",
+      "target": "concept_viability",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "asks how a proposed change in higher education bears on organisational",
+      "scope_conditions": "Clark couples a theory of change with the question of what the organisation must sustain. A framework proposal needs testing in use.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29311,
+          "locator": "Publisher’s title and 24 October reading note on quality enhancement",
+          "url": "https://stream.syscoi.com/2026/10/19/the-viable-change-framework-linking-theory-of-change-and-organisational-viability-for-quality-enhancement-in-higher-education/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29319_54b9f5a4de",
+      "source": "publication_syscoi_post_29319",
+      "target": "concept_emergence",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "takes cooperation in adaptive threshold networks as a question about",
+      "scope_conditions": "The article identifies a particular kind of network. Extending the result to social cooperation would require an argument about how the two settings correspond.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29319,
+          "locator": "Research paper title, cooperative structures in adaptive threshold networks",
+          "url": "https://stream.syscoi.com/2026/10/20/life-finds-a-way-emergence-of-cooperative-structures-in-adaptive-threshold-networks/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29724_e0fc3f01d2",
+      "source": "person_christopher_alexander",
+      "target": "concept_pattern_language",
+      "relation_type": "co_developed",
+      "plain_phrase": "worked with colleagues to develop the architectural",
+      "scope_conditions": "The early work on a multi-service centre involved Ishikawa and Silverstein. The later book credits a wider group of collaborators.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29724,
+          "locator": "Opening account of the multi-service centre and the credits for A Pattern Language",
+          "url": "https://stream.syscoi.com/2026/12/11/what-is-a-pattern-language-start-at-the-entrance/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29724_29cc28820c",
+      "source": "publication_pattern_manual_service_systems_thinking",
+      "target": "concept_pattern_language",
+      "relation_type": "adapts",
+      "plain_phrase": "asks how a service arrangement changes the use of a",
+      "scope_conditions": "A board can have a good position in a building and still advertise vacancies that have been filled. Ing’s questions bring responsibility for updating it into the design.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29724,
+          "locator": "Discussion of Ing’s tables 1 and 2 and the noticeboard",
+          "url": "https://stream.syscoi.com/2026/12/11/what-is-a-pattern-language-start-at-the-entrance/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29664_ca4ca24967",
+      "source": "person_stafford_beer",
+      "target": "concept_biological_computing",
+      "relation_type": "researches",
+      "plain_phrase": "experimented with",
+      "scope_conditions": "The research involved several different arrangements. It documents experiments and a proposal to couple a living system to a factory. The proposal remains distinct from an operational installation.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29664,
+          "locator": "Items 3–5, Pickering, Beer’s proposal, and Hancock",
+          "url": "https://stream.syscoi.com/2026/11/30/stafford-beer-and-the-factory-managed-by-a-pond-five-sources/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29664_fe28fff886",
+      "source": "publication_syscoi_post_29664",
+      "target": "publication_syscoi_post_29607",
+      "relation_type": "complements",
+      "plain_phrase": "offers a practical test of the steering distinction in",
+      "scope_conditions": "A kayak can be observed drifting off course. Which change to the paddle stroke will correct it? For the proposed controller, ask separately what the organisms could sense and what they could alter.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29664,
+          "locator": "Five sources and the concluding distinction between the experiments",
+          "url": "https://stream.syscoi.com/2026/11/30/stafford-beer-and-the-factory-managed-by-a-pond-five-sources/"
+        },
+        {
+          "post_id": 29607,
+          "locator": "Part 1, ‘Intuitions and Equations’, especially ‘Two Intuitions’",
+          "url": "https://virati.github.io/blog/research-notes/in-control-theory/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29551_31055623cb",
+      "source": "publication_syscoi_post_29551",
+      "target": "publication_syscoi_post_29546",
+      "relation_type": "complements",
+      "plain_phrase": "poses the question of authority in a different setting from",
+      "scope_conditions": "People in Lochaber may be able to investigate a shared difficulty. In the fictional programme, staff can learn to deal with a difficulty and still need permission to act. Who can change the rule?",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29551,
+          "locator": "‘Start Somewhere’ learnbook and linked Chosen Path discussion",
+          "url": "https://www.in-controlscotland.org/start-somewhere"
+        },
+        {
+          "post_id": 29546,
+          "locator": "The Programme Worked; Three Tensions to Carry Forward; What Lewin Was Really Investigating; Bennis and the Problem of Changing Organisations",
+          "url": "https://richardclaydon.substack.com/p/we-keep-training-leaders-for-problems"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29616_96e1322326",
+      "source": "publication_syscoi_post_29616",
+      "target": "publication_syscoi_post_29608",
+      "relation_type": "complements",
+      "plain_phrase": "raises a question about map boundaries also posed by",
+      "scope_conditions": "An offence can be counted where it happens. Which links to places outside the area disappear from view? Compare a policy map that deliberately omits connections within an area.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29616,
+          "locator": "Opening argument and hot-spot map example",
+          "url": "https://curtistim.weebly.com/places-that-make-crime.html"
+        },
+        {
+          "post_id": 29608,
+          "locator": "Map introduction and key to the arrows",
+          "url": "https://www.gla.ac.uk/research/az/publicpolicy/research/state-of-poverty/headline_1301245_en.html"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29656_657f32f681",
+      "source": "publication_freud_project_1895",
+      "target": "publication_syscoi_post_29607",
+      "relation_type": "analogous_to",
+      "plain_phrase": "can be read alongside the distinction between sensing and steering in",
+      "scope_conditions": "The report of a movement can affect what receives attention next. Comparing these functions does not imply any influence on the later theory of control.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29656,
+          "locator": "‘The Primary and Secondary Processes in Ψ’, p. 388",
+          "url": "https://stream.syscoi.com/2026/11/30/sigmund-freud-project-for-a-scientific-psychology-selection-3-4/"
+        },
+        {
+          "post_id": 29607,
+          "locator": "Part 1, ‘Intuitions and Equations’, especially ‘Two Intuitions’",
+          "url": "https://virati.github.io/blog/research-notes/in-control-theory/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29094_b9ad55c41d",
+      "source": "publication_syscoi_post_29094",
+      "target": "publication_syscoi_post_29086",
+      "relation_type": "responds_to",
+      "plain_phrase": "examines the case for participation made in",
+      "scope_conditions": "Taylor links back to the workshop notice and asks what happens when participation enables a better informed refusal.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29094,
+          "locator": "First paragraph, link to Rogers’s workshop and the ensuing example of opposition",
+          "url": "https://stream.syscoi.com/2026/10/07/myrons-maxims-participation-power-and-the-work-of-change-taylor-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28841_a282ee9182",
+      "source": "publication_syscoi_post_28841",
+      "target": "publication_syscoi_post_29166",
+      "relation_type": "complements",
+      "plain_phrase": "provides a practical example for the criticism in",
+      "scope_conditions": "The consultant’s offer changes the situation. Where would the consultant stand to identify a single point at which to intervene?",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 28841,
+          "locator": "Workshop opening on contracting and advice",
+          "url": "https://stream.syscoi.com/2026/09/22/the-consultant-is-in-the-system-a-practice-lab-for-helping-without-taking-over-benjamin-p-taylor-wednesday-30-september-2026-1215-1345-online-free/"
+        },
+        {
+          "post_id": 29166,
+          "locator": "Original LinkedIn embed and 'Update, 17 November 2026' paragraph",
+          "url": "https://stream.syscoi.com/2026/10/13/doing-serious-systems-thinking-means-getting-rid-of-elephants-icebergs-and-leverage-points-jackson-2026-on-linkedin/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29030_79fca1dba0",
+      "source": "publication_syscoi_post_29030",
+      "target": "publication_syscoi_post_28842",
+      "relation_type": "complements",
+      "plain_phrase": "invites a comparison with",
+      "scope_conditions": "What difference does it make to a history of the field to begin with Ashby’s account of complexity? Compare the choices made in Taylor’s six diagrams.",
+      "assertion_mode": "editorial_interpretation",
+      "passages": [
+        {
+          "post_id": 29030,
+          "locator": "Titles and opening descriptions of the two accounts",
+          "url": "https://stream.syscoi.com/2026/10/02/a-second-look-at-the-fly-bottle-orourke-2026/"
+        },
+        {
+          "post_id": 28842,
+          "locator": "Titles and opening descriptions of the two accounts",
+          "url": "https://stream.syscoi.com/2026/09/22/the-fly-bottle-is-where-the-work-happens-systems-cybernetics-complexity-and-changing-the-world-from-inside-the-world/"
+        }
+      ]
+    }
+  ]
+}

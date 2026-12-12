@@ -184,6 +184,10 @@ def main():
             return '<li>Source record unavailable: ' + esc(ident) + '</li>'
         url = source.get('url', '')
         title = '<a href="' + esc(url) + '">' + esc(source['title']) + '</a>' if url.startswith(('https://', 'http://')) else esc(source['title']) + ' · No public link'
+        if 'syscoi_relationships_47' in data and ident.startswith('src_syscoi_post_'):
+            key = ident.removeprefix('src_syscoi_post_')
+            if any(str(p['post_id']) == key for p in data['syscoi_intake']['posts']):
+                title += ' · <a href="/library/syscoi/#post-' + esc(key) + '">Read the passage notes</a>'
         return '<li>' + title + ' <small>(' + esc(human(source.get('review_status'))) + ')</small></li>'
 
     sections = [('Summary', 'summary'), ('Implications for practice', 'why_it_matters'), ('Key distinctions', 'key_distinctions'), ('Historical development', 'historical_lineage'), ('Ideas it depends on', 'logical_antecedents'), ('Further developments', 'dependent_subsequents'), ('Connections to practice', 'practice_connections'), ('Common confusions', 'common_misreadings'), ('Further checks', 'open_checks')]

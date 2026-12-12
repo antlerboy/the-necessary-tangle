@@ -1,5 +1,9 @@
 # Next work
 
+## SysCoI connections, 12 December 2026
+
+Supersedes the instruction immediately below to hold the graph at 0.46. Follow the 22 additions into the atlas, review the earlier intakes against the same test, and keep evidence, comparison, and outstanding reading distinct. Extend the existing publication process to check actual public relationships on every run. Release 0.47 covers this work only. The other research and teaching requests remain open.
+
 ## SysCoI reading, 12 December 2026
 
 Add the four public posts since 9 December, reconcile the late November gap and revised posts, check their source links and summaries, and make the introduction to the reading list clearer. Correct the stale October homepage link and garbled 0.46 punctuation. Link to the version history and recent reading. Use the repairs example to explain the release and preserve its editorial limits. Verify the collection, search, post links, and public counts on desktop and mobile. Keep edition 0.46, the atlas relationships, and the outstanding research requests in issue #2 unchanged.
