@@ -182,7 +182,7 @@ def reader(data, packet):
     shutil.copyfile(PACKET, destination / 'research-packet.json')
     shutil.copyfile(SOURCE / 'source-checks.json', destination / 'source-checks.json')
     body = '<p class="lead">Choose a representation by the question it can answer, the assumptions it needs, and the evidence that could change your mind.</p>'
-    body += '<nav class="question-links" aria-label="Reading sections">' + ' Â· '.join(link('#' + ident, label) for ident, label in [('case', 'The repairs case'), ('choose', 'Choose a model'), ('experiment', 'Try the loop'), ('journeys', 'Three reading routes'), ('sources', 'Sources and limits')]) + '</nav>'
+    body += '<nav class="question-links" aria-label="Reading sections">' + ' · '.join(link('#' + ident, label) for ident, label in [('case', 'The repairs case'), ('choose', 'Choose a model'), ('experiment', 'Try the loop'), ('journeys', 'Three reading routes'), ('sources', 'Sources and limits')]) + '</nav>'
     body += '<section id="case"><h2>The repairs queue</h2><p><strong>Fictional teaching case.</strong> ' + escape(packet['teaching_case']['text']) + '</p><p>Begin by writing the decision, time horizon, and evidence you need. The examples below offer questions for investigation; they report no client findings or measured service improvements.</p></section>'
     body += '<section id="choose"><h2>Choose by the question</h2><p>A model can explain, guide observation, test an assumption, or compare options without forecasting an exact event. The four choices below retain different distinctions. They can be compared or combined when the question warrants it.</p><table class="model-choice"><caption>Four representations of the fictional repairs case</caption><thead><tr><th scope="col">Question</th><th scope="col">Representation</th><th scope="col">Evidence needed</th><th scope="col">What it does not establish</th></tr></thead><tbody>'
     choices = [
@@ -205,27 +205,48 @@ def reader(data, packet):
     for check in packet['source_checks']:
         body += '<details class="source-detail"><summary>' + escape(check['title']) + '</summary><p>' + link(check['canonical_url'], 'Source record')
         if check['reading_url'] != check['canonical_url']:
-            body += ' Â· ' + link(check['reading_url'], 'Public copy used for reading')
+            body += ' · ' + link(check['reading_url'], 'Public copy used for reading')
         body += '</p><p><strong>Read:</strong> ' + escape(check['reading_scope']) + '</p><p><strong>Limit:</strong> ' + escape(check['limits']) + '</p></details>'
-    body += '<p>Source rights remain with their owners. The atlas links to the works and supplies original paraphrases, rather than republishing their full text or figures. ' + link('source-checks.json', 'Download reading scopes and source checks (JSON)') + ' Â· ' + link('research-packet.json', 'Download the original accounts and located assertions (JSON)') + '.</p><p>Continue with ' + link('/reading/whose-change-whose-evidence/', 'Whose change, whose evidence?') + ', the existing six-reading guide, or ' + link('/systems-thinking/practice/', 'the practice labs') + '.</p></section>'
+    body += '<p>Source rights remain with their owners. The atlas links to the works and supplies original paraphrases, rather than republishing their full text or figures. ' + link('source-checks.json', 'Download reading scopes and source checks (JSON)') + ' · ' + link('research-packet.json', 'Download the original accounts and located assertions (JSON)') + '.</p><p>Continue with ' + link('/reading/whose-change-whose-evidence/', 'Whose change, whose evidence?') + ', the existing six-reading guide, or ' + link('/systems-thinking/practice/', 'the practice labs') + '.</p></section>'
     text = page(packet['title'], 'Choose models, inspect assumptions, and test a finite feedback example.', route, body, RELEASE)
     text = text.replace('</head>', '<link rel="stylesheet" href="' + route + 'reader.css"><script defer src="' + route + 'loop-model.js"></script><script defer src="' + route + 'loop-reader.js"></script></head>', 1)
     (destination / 'index.html').write_text(text, encoding='utf-8')
 
 
 def release_outputs(data, packet):
-    summary = ('Sixteen existing entries gain developed accounts with located public sources; sixteen connections are added and eleven provisional crosswalks tightened. Three question-led journeys and a finite loop calculation support learning and model choice. Curatorial acceptance remains open.')
+    summary = ('A council’s repair queue is growing and more people are ringing. Would you take on more call handlers? '
+               'The fictional case lets you try four ways of investigating the same decision. '
+               'This edition adds 16 profiles, 16 connections, three reading routes, and a feedback experiment. '
+               'Eleven provisional links have been revised. Editorial review is still open.')
     edition = dict(reader_release=RELEASE, graph_release=RELEASE, date=DATE, title=packet['title'],
                    reading_url=packet['route'], release_url=packet['release_route'], summary=summary)
     (DOCS / 'reader-edition.json').write_text(json.dumps(edition, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     update = DOCS / packet['release_route'].strip('/')
     update.mkdir(parents=True, exist_ok=True)
-    body = '<p>Release 0.46 Â· 2 December 2026</p><p>' + escape(summary) + '</p><p>' + link(packet['route'], 'Read Can this model answer that question?') + '</p><h2>What changed</h2><p>The finite cohort covers modelling, black boxes, uncertainty, randomness, predictability, nonlinear dynamics, networks, whole/part inquiry, System Dynamics, and agent-based modelling. The graph keeps all 1,290 canonical public identities. It now has 439 developed profiles and 33 journeys; 851 canonical public entries still lack profiles.</p><p>Six new source records and 29 located evidence or derivation records support the work. Existing source identities are reused. The former generic implication that non-linearity is required for every initial-state sensitivity is replaced by a scoped distinction; no new universal prerequisite is inferred.</p><h2>Evidence and preservation</h2><p>Eleven public works were used within recorded reading scopes. Selected Lorenz pages were visually read from the MIT scan; computations and proofs were not independently reproduced. The Bertalanffy copy is a selected reprint, and the Walker repository copy has proof-style pagination. Forresterâ€™s methodological advocacy is attributed as such.</p><p>The six-reading guide remains edition 1.0. Its initial 73-destination register had 67 queued accounts; the current reading register records later progress. Its historical introduction at graph release 0.45 is kept explicit. Intake, aliases, historical editions, source-owner-reviewed material, adventure mechanics, and contribution privacy are preserved. Publication identity and live verification belong to deployment.json and the Publish workflow.</p>'
+    body = (
+        '<p>Release 0.46 · 2 December 2026</p><p>' + escape(summary) + '</p><p>'
+        + link(packet['route'], packet['title']) + '</p>'
+        '<h2>What changed</h2>'
+        '<p>One question in this edition is whether a small difference at the start can grow over time. '
+        'An earlier entry implied that this always required non-linearity. Try changing the two multipliers in the '
+        + link(packet['route'] + '#experiment', 'feedback experiment') + ' to see how a linear system can amplify a difference.</p>'
+        '<p>The 16 profiles cover modelling, black boxes, uncertainty, randomness, predictability, nonlinear dynamics, networks, '
+        'the relationship between parts and wholes, System Dynamics, and agent-based modelling. '
+        'The atlas still has 1,290 entries. Of these, 439 now have profiles and 851 await one. There are 33 reading routes.</p>'
+        '<h2>What the sources support</h2>'
+        '<p>The ' + link(packet['route'] + '#sources', 'source notes') + ' tell you which parts of 11 works were used. '
+        'The atlas adds six source records and 29 records showing where evidence or calculations came from. '
+        'The reading of Lorenz used selected pages of the MIT scan. The calculations and proofs were not independently reproduced. '
+        'The Bertalanffy text is a selection, and the Walker copy uses page numbers from the proofs. '
+        'The guide attributes the case for using System Dynamics to Forrester.</p>'
+        '<p>The ' + link('/reading/whose-change-whose-evidence/', 'six-reading guide') + ' remains at edition 1.0. '
+        'It first appeared with release 0.45, when 67 of 73 accounts were still to be written.</p>'
+    )
     (update / 'index.html').write_text(page(packet['title'], summary, packet['release_route'], body, RELEASE), encoding='utf-8')
     for filename, anchor, block in [
         ('README.md', '# The Necessary Tangle\n', 'Current research and reader release **0.46, 2 December 2026**. [Can this model answer that question?](https://transduction.systems' + packet['route'] + '). ' + summary),
         ('documentation/TANGLE_STATE.md', '# Current Tangle state\n', '## Current research and reader edition 0.46\n\n' + summary + '\n\nThe source packet is sources/modelling-depth-46/. Canonical IDs, prior intake, historical editions, source-owner approvals, and adventure mechanics are preserved. The change-making guide remains edition 1.0; its initial queue had 67 accounts, and the current reading register records later progress. Publication and live verification are separate evidence.'),
-        ('docs/updates/index.html', '<main>\n', '<section><h2>' + link(packet['release_route'], 'Release 0.46 Â· ' + packet['title']) + '</h2><p>' + escape(summary) + '</p></section>')]:
+        ('docs/updates/index.html', '<main>\n', '<section><h2>' + link(packet['release_route'], 'Release 0.46 · ' + packet['title']) + '</h2><p>' + escape(summary) + '</p></section>')]:
         replace_marked(ROOT / filename, block, anchor, marker=MARK)
     next_work = ('## Current packet: models, assumptions, and decisions 0.46\n\n' + summary + '\n\nThe bounded sixteen-profile implementation is complete when its validation gates pass. Publication identity and live readback are recorded separately, not inferred from generated files. All broader corpus research, 851 remaining profile gaps, the remaining change-making accounts, fuller primary readings, and independent teaching review remain open. No further profile expansion is authorised by this finite packet.\n')
     replace_marked(ROOT / 'documentation/NEXT_WORK.md', next_work, '# Next work\n', marker=MARK)
@@ -235,9 +256,14 @@ def release_outputs(data, packet):
         text = re.sub(r'(<!-- biographies_107_45 -->.*?)(<!-- /biographies_107_45 -->)', lambda m: m[1].replace('Current research and reader', 'Previous research and reader').replace('Current authorised packet:', 'Previous packet:') + m[2], text, flags=re.S)
         file.write_text(text, encoding='utf-8')
     home = DOCS / 'index.html'
-    card = '<section class="resource-pathways" id="modelsDecisions"><h2>' + link(packet['route'], packet['title']) + '</h2><p>Compare representations, question assumptions, and test a two-variable example.</p></section>'
+    card = '<section class="resource-pathways" id="modelsDecisions"><h2>' + link(packet['route'], packet['title']) + '</h2><p>More people are ringing about repairs. Would hiring more call handlers shorten the wait for a repair?</p></section>'
     replace_marked(home, card, '<!-- readable-atlas-20261105 -->', before=True, marker=MARK)
     text = home.read_text(encoding='utf-8')
+    # The October history panel predates the version index. Link to the maintained lists.
+    text = re.sub(r'<a href="/updates/[^"]+">Latest update and remaining work</a>',
+                  link('/versions/', 'Version history') + ' · ' + link('/library/syscoi/', 'New reading from SysCoI'),
+                  text, count=1)
+    text = text.replace('Chosen Path, SysCoi,', 'Chosen Path, SysCoI,')
     text = re.sub(r'<a id="releaseBadge"[^>]*>Release [^<]+</a>', '<a id="releaseBadge" data-reader-release="0.46" href="/versions/" aria-label="Version history, current release 0.46">Release 0.46</a>', text, count=1)
     text = re.sub(r'assets/public-data.js\?v=[^"\s]+', 'assets/public-data.js?v=0.46-models-20261202', text)
     aggregate = data['relational_depth']['aggregate']
@@ -249,8 +275,8 @@ def release_outputs(data, packet):
     home.write_text(re.sub(pattern, '<div class="metrics" id="homeMetrics" aria-label="Atlas counts">' + cells + '</div>', text, count=1, flags=re.S), encoding='utf-8')
     changelog = ROOT / 'CHANGELOG.md'
     text = changelog.read_text(encoding='utf-8')
-    if not re.search(r'^## 0\.46 [â€“â€”] ', text, re.M):
-        text = text.replace('# Changelog\n', '# Changelog\n\n## 0.46 â€“ 2 December 2026\n\n' + summary + '\n', 1)
+    if not re.search(r'^## 0\.46 [–—] ', text, re.M):
+        text = text.replace('# Changelog\n', '# Changelog\n\n## 0.46 – 2 December 2026\n\n' + summary + '\n', 1)
     changelog.write_text(text, encoding='utf-8')
     citation = ROOT / 'CITATION.cff'
     text = re.sub(r'^version:.*$', "version: '0.46'", citation.read_text(encoding='utf-8'), flags=re.M)

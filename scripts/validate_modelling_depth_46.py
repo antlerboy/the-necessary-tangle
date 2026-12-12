@@ -174,6 +174,13 @@ def validate_graph(data, packet):
 def main():
     packet, data = load(PACKET), load(ROOT / 'data/public-data.json')
     validate_graph(data, packet)
+    home = (DOCS / 'index.html').read_text(encoding='utf-8')
+    assert 'Latest update and remaining work' not in home
+    assert 'href="/versions/">Version history</a>' in home
+    assert 'href="/library/syscoi/">New reading from SysCoI</a>' in home
+    for route in (packet['route'], packet['release_route'], '/updates/'):
+        page_text = (DOCS / route.strip('/') / 'index.html').read_text(encoding='utf-8')
+        assert '\u00c2\u00b7' not in page_text and '\u00e2\u20ac\u2122' not in page_text, route
     routes = [packet['route'], packet['release_route']]
     routes += ['/entries/' + ident + '/' for ident in packet['cohort']]
     routes += ['/journeys/' + j['id'] + '/' for j in packet['journeys']]
