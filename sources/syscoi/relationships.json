@@ -804,7 +804,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "asks who decides what counts as complex, bringing in the",
       "scope_conditions": "Aziz questions the practitioner’s choice of method. The account of complexity already depends on a choice about what to observe.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 27809,
@@ -820,7 +820,7 @@
       "relation_type": "questions_default_boundary",
       "plain_phrase": "asks where an organising idea ceases to determine the actual",
       "scope_conditions": "Who deals with what happens between the initial idea and the structures eventually installed? The question concerns the work of organising.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 27809,
@@ -836,7 +836,7 @@
       "relation_type": "teaching_account_of",
       "plain_phrase": "contrasts cars and kayaks to introduce",
       "scope_conditions": "Choosing a street changes the route. A current changes what the kayaker can achieve with the same movement. Separate the possible actions from the disturbances.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29607,
@@ -852,7 +852,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "distinguishes what can be measured from what can be changed in",
       "scope_conditions": "Knowing a state precisely still leaves the question of whether the available actions can bring about the required state.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29607,
@@ -868,7 +868,7 @@
       "relation_type": "applies",
       "plain_phrase": "uses three composite accounts to demonstrate",
       "scope_conditions": "The signs on the arrows distinguish effects that aggravate a difficulty from those that ease it. A composite account cannot establish an effect size.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29608,
@@ -884,7 +884,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "excludes links within a policy area by drawing a particular",
       "scope_conditions": "The map deliberately concentrates on effects between policy areas. A missing arrow inside one area tells us about the drawing convention.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29608,
@@ -916,7 +916,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "sets questions about the behaviour of random",
       "scope_conditions": "The handout sets a research problem about the behaviour of a network under specified assumptions. The question itself establishes no result.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29609,
@@ -932,7 +932,7 @@
       "relation_type": "teaching_account_of",
       "plain_phrase": "offers problems for students of",
       "scope_conditions": "The list places information theory alongside automata and epistemology. Its organising purpose is teaching and exploration.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29609,
@@ -948,7 +948,7 @@
       "relation_type": "presents_practice_synthesis",
       "plain_phrase": "uses work in Lochaber to teach",
       "scope_conditions": "McNeill and Lunn start with what participants in a particular place can investigate and do together. Transfer to another place requires a fresh enquiry.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29551,
@@ -964,7 +964,7 @@
       "relation_type": "compares_method",
       "plain_phrase": "is read in Taylor’s commentary through the",
       "scope_conditions": "Which unit can act on what has been learnt? The comparison with Beer is Taylor’s reading of the learnbook and makes no claim about its authors’ intellectual debt.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29551,
@@ -980,7 +980,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "prompts Taylor to ask at what level people can act, a question of",
       "scope_conditions": "A group may learn something useful and have to negotiate with another level for the authority to change practice. Compare this with Claydon’s fictional leadership programme.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29551,
@@ -996,7 +996,7 @@
       "relation_type": "operationalises",
       "plain_phrase": "offers ways for local partners to judge",
       "scope_conditions": "The model asks how partners would recognise a change that lasted beyond a funding programme. A maturity judgement is a prompt for enquiry, not a measured effect.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29615,
@@ -1012,7 +1012,7 @@
       "relation_type": "applies",
       "plain_phrase": "asks how a partnership can assess progress in",
       "scope_conditions": "A change may matter locally for much longer than one political term. Ask whose timescale a review uses.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29615,
@@ -1028,7 +1028,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "invites an interpretation of a neighbourhood as an",
       "scope_conditions": "Curtis asks how routine practices and institutions reproduce local conditions. This is an editorial comparison with open causation, with no claim about his theoretical allegiance.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29616,
@@ -1044,7 +1044,7 @@
       "relation_type": "questions_default_boundary",
       "plain_phrase": "asks what a map of offences leaves out of",
       "scope_conditions": "A cluster of recorded events locates recurrence. Identifying the practices that sustain the cluster requires a different investigation.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29616,
@@ -1060,7 +1060,7 @@
       "relation_type": "questions_default_boundary",
       "plain_phrase": "asks who is responsible on the far side of an institutional",
       "scope_conditions": "Leaving education and taking up a place elsewhere are separate administrative events. Which institution follows the young person during the interval?",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29628,
@@ -1076,7 +1076,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "traces how separate targets can hide",
       "scope_conditions": "The paper locates a problem between services that may each be meeting their own targets. Its account is a proposed explanation of disconnection.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29628,
@@ -1092,7 +1092,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "examines the renin–angiotensin system as a distributed example of",
       "scope_conditions": "The paper revisits a proposed network of regulatory mechanisms. It distinguishes activity in that network from an observed change in a patient outcome.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29635,
@@ -1108,7 +1108,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "separates a proposed mechanism from a testable prediction in",
       "scope_conditions": "The tables allow a reader to ask which finding would count against a proposition. A prediction and evidence of clinical benefit have different evidential requirements.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29635,
@@ -1124,7 +1124,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "offers a historical comparison for the",
       "scope_conditions": "One period’s output makes the next period’s production possible. This is a comparison of structures, with no claim of transmission from Quesnay to the cyberneticians.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29644,
@@ -1140,7 +1140,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "shows how an assumption about who creates a surplus enters economic",
       "scope_conditions": "Quesnay’s classes carry the assumption that agriculture produces the net surplus. Change that assumption and the same flows need another interpretation.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29644,
@@ -1156,7 +1156,7 @@
       "relation_type": "compares_method",
       "plain_phrase": "invites comparison of its account of circulation with",
       "scope_conditions": "The comparison concerns reproduction over time. A table of transactions alone specifies neither the stock equations nor the adjustment rules of a dynamic simulation.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29644,
@@ -1172,7 +1172,7 @@
       "relation_type": "source_text_mentions",
       "plain_phrase": "introduces the calculus of",
       "scope_conditions": "The films credit Spencer-Brown. Taylor is responsible for the service illustration and commentary.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29662,
@@ -1188,7 +1188,7 @@
       "relation_type": "teaching_account_of",
       "plain_phrase": "begins by asking what a mark does in drawing a",
       "scope_conditions": "Adjacency and enclosure have different consequences for reading an expression. The first film works through examples.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29662,
@@ -1204,7 +1204,7 @@
       "relation_type": "teaching_account_of",
       "plain_phrase": "shows the effect of adjacent marks in the",
       "scope_conditions": "Repeated calling on the same side of a boundary is the first operation to compare with crossing.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29662,
@@ -1220,7 +1220,7 @@
       "relation_type": "teaching_account_of",
       "plain_phrase": "contrasts adjacency with enclosure in the",
       "scope_conditions": "Compare two adjacent marks with one mark placed inside another. The spatial relation affects the calculation.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29662,
@@ -1236,7 +1236,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "asks what happens when the classification returns to the",
       "scope_conditions": "The second film follows a service classification through time. This is a teaching use of re-entry, with no assertion that a service literally computes the calculus.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29662,
@@ -1252,7 +1252,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "documents a proposed factory controller devised by",
       "scope_conditions": "Beer’s proposal and progress note describe experiments. No evidence here establishes that a pond ran a factory.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29664,
@@ -1268,7 +1268,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "separates three experimental arrangements in",
       "scope_conditions": "Magnetic interaction with Daphnia, optical coupling to Euglena, and the later tank of organisms were distinct arrangements. The iron filings belong to the earlier experiment.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29664,
@@ -1284,7 +1284,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "shows why a living system’s own adaptation may fail to provide industrial",
       "scope_conditions": "An organism responding to light need not keep a factory variable within limits. What would carry the disturbance into the tank and the corrective action back out?",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29664,
@@ -1300,7 +1300,7 @@
       "relation_type": "qualifies_practice_claim",
       "plain_phrase": "questions what a designer can demand of",
       "scope_conditions": "The behaviour of an ecosystem and the behaviour required of the proposed controller need separate tests. This is an interpretation of the engineering problem.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29664,
@@ -1348,7 +1348,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "traces the entrance example to the collaborative work of",
       "scope_conditions": "Alexander, Sara Ishikawa, and Murray Silverstein are credited together for the multi-service centre. The article also discusses the later collaborators on the pattern language.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29724,
@@ -1364,7 +1364,7 @@
       "relation_type": "explains",
       "plain_phrase": "shows how one choice changes the next in a",
       "scope_conditions": "The entrance can allow a transition between street and home. At a market stall, keeping the activity visible may be the point. A pattern includes conditions for using it.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29724,
@@ -1380,7 +1380,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "uses the entrance and market stall to demonstrate",
       "scope_conditions": "Copying the form of the entrance can frustrate the very purpose of the next setting. The comparison concerns when a relationship will help.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29724,
@@ -1428,7 +1428,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "makes an infant’s relief depend on",
       "scope_conditions": "In this account, another person’s intervention changes what the infant can accomplish. The unit under consideration extends beyond a single nervous system.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29554,
@@ -1444,7 +1444,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "describes the ego as a particular",
       "scope_conditions": "For Freud, the way the neurones are invested and connected affects what excitation can do next. This is a historical model of the ego.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29584,
@@ -1460,7 +1460,7 @@
       "relation_type": "explains",
       "plain_phrase": "uses the diversion of excitation to explain",
       "scope_conditions": "In the 1895 proposal, occupation of an adjoining neurone can divert excitation from a facilitated path. The comparison concerns a proposed mechanism within the model.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29596,
@@ -1476,7 +1476,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "makes inhibition depend on alternative paths in",
       "scope_conditions": "Figure 14 lets the reader follow a path that changes when a neighbouring neurone is occupied. This is a diagrammatic argument, with no measurement of actual connectivity.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29617,
@@ -1492,7 +1492,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "makes the timing of recognition a problem of",
       "scope_conditions": "An early indication of pain might allow intervention. Once the release is complete, the same indication has a different practical value.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29629,
@@ -1508,7 +1508,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "treats a report of perceptual activity as possible",
       "scope_conditions": "The proposed indication of reality has a job to do. It must allow the system to distinguish a perception from an investment in a memory.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29636,
@@ -1524,7 +1524,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "shows how a strong wish can defeat a proposed",
       "scope_conditions": "If an imagined object can elicit the very signal used to establish external presence, that signal alone cannot discriminate the two cases.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29646,
@@ -1540,7 +1540,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "describes a return signal that can be read as",
       "scope_conditions": "A reflex movement of a sense organ is reported back and can redirect attention. This is a functional comparison with feedback, without a claim about the history of cybernetics.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29656,
@@ -1556,7 +1556,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "makes reality testing conditional on",
       "scope_conditions": "A moderated wish allows the indication of reality to do a job that a hallucinatory investment would frustrate. Compare the counterexample on pp. 387–388.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29672,
@@ -1572,7 +1572,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "locates judgement in a partial match and a",
       "scope_conditions": "A relatively constant component of perception can be held apart from variable activity. The passage asks how this division is accomplished.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29682,
@@ -1588,7 +1588,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "suggests how a disparity can direct",
       "scope_conditions": "In Freud’s example, a remembered movement might bring the current perception closer to the desired one. The question is which movement would narrow the disparity.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29691,
@@ -1604,7 +1604,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "distinguishes reproductive thought from free association by its",
       "scope_conditions": "The intended outcome affects which path is followed among available associations. Fixed connections alone do not account for the selection.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29699,
@@ -1620,7 +1620,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "describes a search for perceptual",
       "scope_conditions": "Here identity concerns a match sought in thinking. This is a different use of the word from the continuing identity of an organisation.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29715,
@@ -1636,7 +1636,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "suggests how a failed match might prompt",
       "scope_conditions": "A mismatch can prompt the use of a different memory in pursuing the same aim. This is a comparison at the level of the proposed process.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29725,
@@ -1652,7 +1652,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "makes recognition of another person depend on the bodily history of the",
       "scope_conditions": "Movement and pain in someone else are interpreted through recollections of the perceiver’s own body. The role of the observer is an editorial reading.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29736,
@@ -1668,7 +1668,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "gives remembering and judging a role in",
       "scope_conditions": "The wish to recover a satisfactory situation organises the course of reflection. This claim belongs to Freud’s account of judgement.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29745,
@@ -1684,7 +1684,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "asks how belief depends on the",
       "scope_conditions": "Judging a perception against bodily experience and reproducing a memory are different routes to a match. Freud then asks what warrants treating the result as real.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29751,
@@ -1700,7 +1700,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "locates imitative and sympathetic responses in the experience of the",
       "scope_conditions": "The sight of a movement may prompt its imitation. The sight of pain may be understood through remembered pain. The two responses give different senses to recognising another person.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29759,
@@ -1716,7 +1716,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "lets a reader ask where judgement draws its",
       "scope_conditions": "Freud calls the part that resists judgement a thing. What falls on that side depends on the bodily associations available to the person judging.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29768,
@@ -1732,7 +1732,7 @@
       "relation_type": "teaches_subject",
       "plain_phrase": "brings together different readings of the",
       "scope_conditions": "The conference programme documents proposed contributions on the calculus and its uses. A programme listing gives no evidence that participants agreed.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 26884,
@@ -1748,7 +1748,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "takes its subject from the work of",
       "scope_conditions": "The event concerns Laws of Form. Its programme and abstracts establish the scope of discussion.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 26884,
@@ -1764,7 +1764,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "recalls attempts to explain purposive behaviour in terms of",
       "scope_conditions": "The letter records McCulloch’s retrospective account of the group’s learning ahead of its tenth meeting. It is one participant’s account of the discussions.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29126,
@@ -1828,7 +1828,7 @@
       "relation_type": "distinguishes_from",
       "plain_phrase": "distinguishes thermodynamic entropy from the use of entropy in",
       "scope_conditions": "O’Rourke treats physical flows and information as different aspects of the enquiry. The comparison concerns what the two measures describe.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29386,
@@ -1844,7 +1844,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "reports a material experiment in",
       "scope_conditions": "The account describes coordinated oscillations emerging through local non-reciprocal interactions. It concerns the particular mechanical units in the experiment.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29398,
@@ -1860,7 +1860,7 @@
       "relation_type": "teaching_account_of",
       "plain_phrase": "uses a steering simulation to teach",
       "scope_conditions": "Victor varies parameters to move from one trajectory to a family of possible behaviours. What looked inevitable in a single run becomes a question about initial choices.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29411,
@@ -1876,7 +1876,7 @@
       "relation_type": "qualifies_practice_claim",
       "plain_phrase": "asks who can stop work when evidence calls a routine into question in",
       "scope_conditions": "The publisher’s description distinguishes noticing an anomaly from having authority to change the operating model. It does not establish the effectiveness of a particular intervention.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29414,
@@ -1892,7 +1892,7 @@
       "relation_type": "applies",
       "plain_phrase": "uses learned perturbations to study the resilience of",
       "scope_conditions": "The authors’ account connects structure with the state of the dynamics on that structure. The citation supports a methodological claim limited to the models studied.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29420,
@@ -1908,7 +1908,7 @@
       "relation_type": "teaches_through",
       "plain_phrase": "uses the late bus and school attendance to teach",
       "scope_conditions": "The first edition starts with an enquiry into a familiar difficulty. The second asks how a young person can act on the situation. The two maps preserve the different starting questions.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29454,
@@ -1924,7 +1924,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "turns the choice of what should change into a question of",
       "scope_conditions": "Counting lateness, making a journey possible, and getting to a lesson are different tests of what the enquiry is for.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29454,
@@ -1940,7 +1940,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "uses assembly and disassembly to explain",
       "scope_conditions": "Challoner’s account asks which interactions keep entities participating in a system and how those conditions can cease to hold. The connection is to the version indicated.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29453,
@@ -1956,7 +1956,7 @@
       "relation_type": "questions_default_boundary",
       "plain_phrase": "asks whose knowledge design can exclude, a question of",
       "scope_conditions": "The advertised discussion of Makawalu and cognitive justice provides a way to examine that exclusion. The programme records the proposed discussion, not its outcome.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29446,
@@ -1972,7 +1972,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "uses a hierarchy of cognitive, emotional, and practical processes to discuss",
       "scope_conditions": "The authors propose a correspondence with the Tree of Life. The claim concerns their proposed interpretation, without empirical endorsement of the correspondence.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29464,
@@ -1988,7 +1988,7 @@
       "relation_type": "teaching_account_of",
       "plain_phrase": "uses a restaurant simulation to teach the",
       "scope_conditions": "Participants respond to events in a fictional week, then reflect on a floor layout. The model is used to inspect decisions made during the simulation.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29445,
@@ -2020,7 +2020,7 @@
       "relation_type": "depicts_recursive_units_in",
       "plain_phrase": "lets a reader open a nested unit to inspect",
       "scope_conditions": "Drilling down changes which unit is in focus. The recursion is an assumption of the diagram supplied to the renderer.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29466,
@@ -2036,7 +2036,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "uses repeated indexing of primes to demonstrate",
       "scope_conditions": "Awbrey’s example starts with 2025. Reapplying the same rule to prime indices generates a graph.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29469,
@@ -2052,7 +2052,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "proposes an integer representation of finite partial functions as a form of",
       "scope_conditions": "The proposal makes a claim about recoverable representation. The linked wiki was inaccessible during the recorded check, so the proof has not been independently established.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29504,
@@ -2068,7 +2068,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "collects worked explorations of",
       "scope_conditions": "The survey connects the wiki entry with earlier dialogues. The separate posts document the evolution of a single line of work.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29533,
@@ -2084,7 +2084,7 @@
       "relation_type": "teaches_subject",
       "plain_phrase": "includes a session on teaching through the lens of",
       "scope_conditions": "The programme associates Moore-Anderson’s teaching practice with cybernetics and enactivism. It records the announced subject of the session.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29478,
@@ -2100,7 +2100,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "presents a cosmological argument by",
       "scope_conditions": "Heylighen makes the proposal in conversation with Dempsey. The source is the episode description and its chapter guide.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29440,
@@ -2116,7 +2116,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "explains evolutionary change through",
       "scope_conditions": "The account attributes the proposed synthesis to Heylighen. Its status as a cosmological proposal remains distinct from the experimental material example.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29440,
@@ -2132,7 +2132,7 @@
       "relation_type": "qualifies_practice_claim",
       "plain_phrase": "asks when variation among components can help explain",
       "scope_conditions": "The reported effect depends on the magnitude and placement of heterogeneity in the model. The result cannot warrant a general prescription for diversity.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29486,
@@ -2148,7 +2148,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "offers periodic motion in interacting random walks as an instance of",
       "scope_conditions": "The walkers avoid one another’s planned future paths. Periodic behaviour and unstructured motion can coexist in this particular model.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29487,
@@ -2164,7 +2164,7 @@
       "relation_type": "qualifies_practice_claim",
       "plain_phrase": "asks what it takes to address inequity in",
       "scope_conditions": "The interviewees’ examples raise the question of whose circumstances a service can recognise. A relational approach by itself gives no guarantee of equity.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29430,
@@ -2212,7 +2212,7 @@
       "relation_type": "distinguishes_from",
       "plain_phrase": "distinguishes optimisation in a predictable setting from",
       "scope_conditions": "Gershenson points out that action can alter the very problem against which a solution was optimised.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29434,
@@ -2228,7 +2228,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "describes nested systems by specifying",
       "scope_conditions": "Levenchuk’s ontology asks how an entity can be distinguished from an environment at each level of enquiry.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29435,
@@ -2244,7 +2244,7 @@
       "relation_type": "presents_practice_synthesis",
       "plain_phrase": "treats the repair of relationships as part of",
       "scope_conditions": "Kania explicitly offers practitioner beliefs. The essay invites enquiry into what structural interventions leave untouched.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29461,
@@ -2260,7 +2260,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "asks what happens when people change the conditions for their own future",
       "scope_conditions": "The author proposes a description that can travel across scales. How well it does so remains a research question.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29516,
@@ -2276,7 +2276,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "treats a pupil’s response as a source of",
       "scope_conditions": "The episode introduces teaching as an activity in which teacher and pupil learn about one another’s meanings. The public episode description establishes the subject.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29520,
@@ -2292,7 +2292,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "proposes a professional enquiry into",
       "scope_conditions": "Hart’s invitation names this principle among the questions for the group. An invitation is evidence of intent only.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29522,
@@ -2308,7 +2308,7 @@
       "relation_type": "questions_default_boundary",
       "plain_phrase": "asks how responsibility for a neighbourhood should inform",
       "scope_conditions": "The publisher’s summary puts the role of Directors of Public Health in the frame. The published listing supports this limited attribution.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29523,
@@ -2324,7 +2324,7 @@
       "relation_type": "extends",
       "plain_phrase": "offers an embodied-agent reformulation of the",
       "scope_conditions": "Virgo and colleagues allow an observer to interpret successful regulation as belief updating. The interpretation map matters when deciding what it means for a regulator to have a model.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29524,
@@ -2340,7 +2340,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "places interpretation of the regulator with an",
       "scope_conditions": "The interpretation may be trivial. Success alone does not establish a particular internal representation.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29524,
@@ -2356,7 +2356,7 @@
       "relation_type": "applies",
       "plain_phrase": "asks whose definition counts in a local health enquiry by applying",
       "scope_conditions": "Kemp uses the interests and knowledge of voluntary and community organisations to question who gets to define a system.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29529,
@@ -2372,7 +2372,7 @@
       "relation_type": "applies",
       "plain_phrase": "uses a questionnaire to support diagnosis with the",
       "scope_conditions": "The published tool maps answers to possible organisational problems. A suggested diagnosis needs testing with people who do the work.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29530,
@@ -2388,7 +2388,7 @@
       "relation_type": "applies",
       "plain_phrase": "examines a municipal backlog with the stock and flow reasoning of",
       "scope_conditions": "Accumulated commitments can outstrip design capacity even when funds are available. The link concerns the treatment of commitments, throughput, and delay.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29531,
@@ -2404,7 +2404,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "traces how one disruption spreads through",
       "scope_conditions": "Schedules, spare capacity, crews, and equipment link separate decisions. The available account makes this an interpretation of propagation rather than a technical accident finding.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29539,
@@ -2420,7 +2420,7 @@
       "relation_type": "teaching_account_of",
       "plain_phrase": "uses mixed feedback and spiking behaviour to introduce",
       "scope_conditions": "The episode guide identifies stability, dissipativity, and event-driven behaviour as subjects. It supports an account of coverage, without certifying results.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29540,
@@ -2436,7 +2436,7 @@
       "relation_type": "questions_default_boundary",
       "plain_phrase": "asks how tackling health inequalities changes the",
       "scope_conditions": "The authors distinguish improving disease prevention from setting the wider conditions of unequal health as the object of enquiry.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29541,
@@ -2452,7 +2452,7 @@
       "relation_type": "questions_default_boundary",
       "plain_phrase": "asks which costs and savings fall outside a budget",
       "scope_conditions": "The comparative report follows decisions where one organisation pays now and benefits may appear later in another budget.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29545,
@@ -2468,7 +2468,7 @@
       "relation_type": "qualifies_practice_claim",
       "plain_phrase": "questions what staff can change as a result of",
       "scope_conditions": "The fictional programme develops capability while the authority to settle cross-functional questions remains elsewhere. Compare the Lochaber exercise.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29546,
@@ -2484,7 +2484,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "invites a test of regulatory",
       "scope_conditions": "The paper describes mismatches between a regulator’s model, the pace of change, and divided jurisdictions. The link is an editorial interpretation of these mismatches.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29547,
@@ -2516,7 +2516,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "describes inequalities that can persist through",
       "scope_conditions": "The paper proposes mutually reinforcing effects across health, education, and opportunity. Direction and magnitude would need separate empirical investigation.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29592,
@@ -2532,7 +2532,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "draws on correspondence involving",
       "scope_conditions": "The library introduces eight surviving letters with Shannon and traces visits to Britain. The letters document contact, without warranting a claim about transfer of ideas.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29593,
@@ -2548,7 +2548,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "reconstructs visits to Britain from letters exchanged with",
       "scope_conditions": "A later proposal to renew the club has a different status from the historical correspondence.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29593,
@@ -2564,7 +2564,7 @@
       "relation_type": "qualifies_practice_claim",
       "plain_phrase": "questions what successful prediction can establish about",
       "scope_conditions": "A usable account of what another person will do leaves open how that person decides. Taylor distinguishes this from a claim about a mechanism inside a head.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29665,
@@ -2580,7 +2580,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "considers what is meant by a model in the",
       "scope_conditions": "The question is which inference the theorem licenses. Compare the interpretation of an embodied agent by Virgo and colleagues.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29665,
@@ -2596,7 +2596,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "uses poetry to question the conventions that organise",
       "scope_conditions": "The reader’s work of making sense of a poem may change what can subsequently be communicated. The comparison with levels of communication is editorial.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29680,
@@ -2612,7 +2612,7 @@
       "relation_type": "applies",
       "plain_phrase": "analyses a manager caught between two sponsors through the",
       "scope_conditions": "Taylor uses Oshry’s positions to examine where responsibility moves. The proposal concerns what practitioners could demonstrate in an assessment.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29688,
@@ -2628,7 +2628,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "proposes recognition of the work of",
       "scope_conditions": "This is Taylor’s proposal to SCiO. It provides no evidence that the organisation adopted it.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29688,
@@ -2644,7 +2644,7 @@
       "relation_type": "provides_practice_for",
       "plain_phrase": "offers an exercise in investigating a",
       "scope_conditions": "Chapter 6 asks the reader to experiment with a machine whose workings are hidden. Which observations would separate two different explanations of the same output?",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29394,
@@ -2660,7 +2660,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "adapts questions from the textbook by",
       "scope_conditions": "The workshop gives Ashby as author of the book. The credit for the book does not identify the developer of the interactive exercises.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29394,
@@ -2676,7 +2676,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "turns repeated outcomes into a satirical account of",
       "scope_conditions": "A phone can perform several functions at once. Which of its effects would lead a user or an advertiser to describe its purpose differently? This reading draws on the published lyrics.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29711,
@@ -2692,7 +2692,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "relates sensing internal changes in the body to",
       "scope_conditions": "A change can be sensed inside the body and action can change what is sensed next. This locates the paper’s question about embodiment.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28825,
@@ -2708,7 +2708,7 @@
       "relation_type": "qualifies_practice_claim",
       "plain_phrase": "asks why a successful local exception can impede the spread of",
       "scope_conditions": "If a team quietly works round the budget rules, who else learns that the rules obstruct the work? Success can remove the evidence that would make the case for change.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28840,
@@ -2724,7 +2724,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "puts the consultant in the position of a participating",
       "scope_conditions": "A question changes what client and consultant can subsequently do. The offer of help itself becomes part of what needs explaining.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28841,
@@ -2740,7 +2740,7 @@
       "relation_type": "questions_default_boundary",
       "plain_phrase": "asks what a choice of six diagrams puts outside the reader’s",
       "scope_conditions": "Taylor describes one account of the field and acknowledges the circumstances in which he drew it. A reader with a different starting question could reasonably redraw the map.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28842,
@@ -2756,7 +2756,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "invites Patrick Hoverstadt to discuss",
       "scope_conditions": "The evidence identifies the interview and its subject. Further claims about particular methods require the relevant part of the interview.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28848,
@@ -2772,7 +2772,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "asks how a theory and its objects enter into",
       "scope_conditions": "Awbrey distinguishes the object, the model, and the theory. The question is what relationship each bears to the others.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28852,
@@ -2788,7 +2788,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "uses Beer’s card exercise to question an organisation’s stated",
       "scope_conditions": "Try describing what an organisation repeatedly produces. What evidence would justify attributing a purpose to it on that basis? This question is a reading of the exercise.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28883,
@@ -2804,7 +2804,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "collects personal accounts of the work of",
       "scope_conditions": "The contributors remember different aspects of organisational cybernetics. Each account has its own author and standpoint.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28917,
@@ -2820,7 +2820,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "invites a reading of Boyd’s cycle in terms of",
       "scope_conditions": "Compare what is observed after an action with the situation that prompted it. This reading of the OODA cycle leaves its intellectual ancestry open.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28962,
@@ -2836,7 +2836,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "identifies Hoebeke’s book as an example of writing across methods in",
       "scope_conditions": "Taylor names Making Work Systems Better as a model for his own attempts to write across methodological divides. The attribution is personal.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28985,
@@ -2852,7 +2852,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "reconsiders complexity and emergence through the writing of",
       "scope_conditions": "O’Rourke supplies a historical reading. The interpretation is his, and the invitation to compare accounts of the field is ours.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29030,
@@ -2868,7 +2868,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "describes the use of systems tools in government as an example of",
       "scope_conditions": "The announcement concerns the remit of the Systems Insight Team. Whether its advice changed any particular decision needs separate evidence.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29037,
@@ -2884,7 +2884,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "asks who helps researchers work with",
       "scope_conditions": "Bammer and colleagues give the work of bringing complexity into research to identifiable people. This raises a practical question about who has time to do it.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29077,
@@ -2900,7 +2900,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "uses the switch and the thermostat to ask what counts as complex for an",
       "scope_conditions": "What matters to someone operating a switch may differ from what matters to someone responsible for maintaining a temperature. The task affects the distinctions each has to make.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29080,
@@ -2916,7 +2916,7 @@
       "relation_type": "qualifies_practice_claim",
       "plain_phrase": "offers a test of consent in",
       "scope_conditions": "Helping to design a change can give someone grounds to oppose it. This question transfers to participative inquiry. Taylor is commenting on Rogers’s maxims.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29094,
@@ -2932,7 +2932,7 @@
       "relation_type": "explains",
       "plain_phrase": "distinguishes niche, regime, and landscape in the",
       "scope_conditions": "The post explains how a stable arrangement can come under pressure while an alternative develops elsewhere. The levels describe different processes.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29101,
@@ -2948,7 +2948,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "asks how rules travel across provision systems in",
       "scope_conditions": "A rule shared by mobility and energy provision poses a different historical question from the fate of a single innovation.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29101,
@@ -2964,7 +2964,7 @@
       "relation_type": "qualifies_practice_claim",
       "plain_phrase": "questions the inference of chaos from apparent",
       "scope_conditions": "The news report describes a nonchaotic example. The reported example gives no general criterion for deciding which observed patterns will persist.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29170,
@@ -2980,7 +2980,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "makes diagnosis of a public problem a question for",
       "scope_conditions": "Which part of government gets to describe the problem? The question follows from the review’s introduction. The individual papers argue their own cases.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29172,
@@ -2996,7 +2996,7 @@
       "relation_type": "proposes_condition_for",
       "plain_phrase": "asks how much time an unstable process allows for",
       "scope_conditions": "A control action may reach a process too late. The question to ask of Bayless’s claim is how the response time compares with the rate of divergence.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29180,
@@ -3012,7 +3012,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "revisits Wiener’s language for explaining",
       "scope_conditions": "The SCiO resource follows a change in terminology from teleology to artificial intelligence. The terms carry different commitments about purpose.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29194,
@@ -3028,7 +3028,7 @@
       "relation_type": "applies",
       "plain_phrase": "models prevention in English council-funded social care using",
       "scope_conditions": "The paper identifies a modelling approach to prevention policy. A modelled change in demand cannot by itself establish what happened in a council.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29197,
@@ -3044,7 +3044,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "makes learnable structure depend on the resources of the",
       "scope_conditions": "The same data can offer different amounts of structure to learners with different computational budgets. The comparison is specific to a bounded learner.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29286,
@@ -3060,7 +3060,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "puts Neo-Kantian questions about knowledge alongside",
       "scope_conditions": "The talk description identifies the comparison Sterchi proposes. It leaves the outcome of that comparison open.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29297,
@@ -3076,7 +3076,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "uses a tarot deck to depict contested histories of",
       "scope_conditions": "Treister rearranges people, institutions, and technologies as material for an artwork. The juxtaposition of two cards establishes no historical connection.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29300,
@@ -3092,7 +3092,7 @@
       "relation_type": "explains",
       "plain_phrase": "locates the construction of meaning in the experience of the",
       "scope_conditions": "Jose’s account asks how a person’s experience shapes what they take a message to mean. The attribution concerns his introduction to cybernetic constructivism.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29305,
@@ -3108,7 +3108,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "asks how a proposed change in higher education bears on organisational",
       "scope_conditions": "Clark couples a theory of change with the question of what the organisation must sustain. A framework proposal needs testing in use.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29311,
@@ -3124,7 +3124,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "takes cooperation in adaptive threshold networks as a question about",
       "scope_conditions": "The article identifies a particular kind of network. Extending the result to social cooperation would require an argument about how the two settings correspond.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29319,
@@ -3140,7 +3140,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "invites an account of how people and places develop through",
       "scope_conditions": "The event description asks how participation in a world helps constitute the participants. This records the advertised question, leaving Ingold’s answer open.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28822,
@@ -3156,7 +3156,7 @@
       "relation_type": "teaching_account_of",
       "plain_phrase": "collects recorded conversations about",
       "scope_conditions": "This is a route to the podcast series. The guest and particular argument must be identified for any claim drawn from an episode.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28828,
@@ -3188,7 +3188,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "distinguishes two uses of",
       "scope_conditions": "Belshaw describes using the questions to examine what happens and to ask what ought to happen. He identifies reconciling the answers as the difficulty.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28877,
@@ -3204,7 +3204,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "reports an exercise in",
       "scope_conditions": "McCormac and Hoverstadt asked participants to try combining methods. Belshaw gives an attendee’s account of the exercise.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28877,
@@ -3220,7 +3220,7 @@
       "relation_type": "proposes_condition_for",
       "plain_phrase": "asks when a dependence on a shared service erodes",
       "scope_conditions": "Velitchkov singles out the difficulty of replacing a provider. Coordination can increase what participants can do while making it harder to leave.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28881,
@@ -3236,7 +3236,7 @@
       "relation_type": "qualifies_practice_claim",
       "plain_phrase": "examines who bears the cost of",
       "scope_conditions": "The example of a platform serving many organisations suggests asking who could replace it and what they would lose if they did.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28881,
@@ -3252,7 +3252,7 @@
       "relation_type": "applies",
       "plain_phrase": "tests two social work dilemmas against",
       "scope_conditions": "One person has to influence colleagues from inside an organisation. The other wants practice to survive the end of a contract. The episode description sets out both situations.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28910,
@@ -3268,7 +3268,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "is a centenary documentary about",
       "scope_conditions": "Metaphorum presents the film as a commemoration. This identifies its subject and occasion without treating its title as evidence for a biographical claim.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28942,
@@ -3284,7 +3284,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "asks what enables a transition between",
       "scope_conditions": "Welsch asks how reason moves between forms of rationality. In a meeting that would raise a further question about how a judgement made in one vocabulary is heard in another.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28959,
@@ -3300,7 +3300,7 @@
       "relation_type": "introduces_distinction",
       "plain_phrase": "distinguishes active and passive forms of",
       "scope_conditions": "Hjorteland uses a response to cold to explain the distinction. The account of directive correlation then follows changes in the environment alongside changes in an organisation.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29014,
@@ -3316,7 +3316,7 @@
       "relation_type": "presents_account_of",
       "plain_phrase": "examines brains and artificial intelligence through",
       "scope_conditions": "The interviewer asks Raginsky about biological autonomy. The chapter list identifies where the conversation turns to perceptual control and active inference.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29091,
@@ -3332,7 +3332,7 @@
       "relation_type": "illustrates",
       "plain_phrase": "raises a prior question about the measurements used in",
       "scope_conditions": "Chang’s discussion of temperature asks how scientists acquire dependable ways of knowing. Before fitting a model, how did its measurements come to count as comparable?",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29132,
@@ -3348,7 +3348,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "challenges accounts of thinking that neglect physical and social",
       "scope_conditions": "The author questions a computational account of the mind by considering how people develop through responses from their surroundings and from each other.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29158,
@@ -3364,7 +3364,7 @@
       "relation_type": "teaching_account_of",
       "plain_phrase": "introduces a convention for the arrows used in strategic",
       "scope_conditions": "The collection invites readers to check what an arrow means in a business model. Its meaning cannot safely be inferred just from the two labels it joins.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29190,
@@ -3380,7 +3380,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "examines a theological objection to transferring the language of",
       "scope_conditions": "Haecker quotes Y-3’s challenge about retaining meaning across a translation. The analogy under discussion cannot settle a theological question on its own.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29316,
@@ -3396,7 +3396,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "asks how a supply chain can reconcile efficiency and sustainability with",
       "scope_conditions": "Davies names three demands. Consider what a purchasing decision that removes spare capacity might do to the ability to recover from a disruption. This example is an editorial question.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29114,
@@ -3412,7 +3412,7 @@
       "relation_type": "uses_in_argument",
       "plain_phrase": "questions how researchers credit work in",
       "scope_conditions": "Hertzberg alleges a rediscovery. A test would require a named AI paper, a corresponding passage in the transactions, and evidence about citation. The allegation alone establishes none of these.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29292,
@@ -3444,7 +3444,7 @@
       "relation_type": "adapts",
       "plain_phrase": "asks how a service arrangement changes the use of a",
       "scope_conditions": "A board can have a good position in a building and still advertise vacancies that have been filled. Ing’s questions bring responsibility for updating it into the design.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29724,
@@ -3476,7 +3476,7 @@
       "relation_type": "complements",
       "plain_phrase": "offers a practical test of the steering distinction in",
       "scope_conditions": "A kayak can be observed drifting off course. Which change to the paddle stroke will correct it? For the proposed controller, ask separately what the organisms could sense and what they could alter.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29664,
@@ -3497,7 +3497,7 @@
       "relation_type": "complements",
       "plain_phrase": "poses the question of authority in a different setting from",
       "scope_conditions": "People in Lochaber may be able to investigate a shared difficulty. In the fictional programme, staff can learn to deal with a difficulty and still need permission to act. Who can change the rule?",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29551,
@@ -3518,7 +3518,7 @@
       "relation_type": "complements",
       "plain_phrase": "raises a question about map boundaries also posed by",
       "scope_conditions": "An offence can be counted where it happens. Which links to places outside the area disappear from view? Compare a policy map that deliberately omits connections within an area.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29616,
@@ -3539,7 +3539,7 @@
       "relation_type": "analogous_to",
       "plain_phrase": "can be read alongside the distinction between sensing and steering in",
       "scope_conditions": "The report of a movement can affect what receives attention next. Comparing these functions does not imply any influence on the later theory of control.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29656,
@@ -3576,7 +3576,7 @@
       "relation_type": "complements",
       "plain_phrase": "provides a practical example for the criticism in",
       "scope_conditions": "The consultant’s offer changes the situation. Where would the consultant stand to identify a single point at which to intervene?",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 28841,
@@ -3597,7 +3597,7 @@
       "relation_type": "complements",
       "plain_phrase": "invites a comparison with",
       "scope_conditions": "What difference does it make to a history of the field to begin with Ashby’s account of complexity? Compare the choices made in Taylor’s six diagrams.",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29030,
@@ -3634,7 +3634,7 @@
       "relation_type": "complements",
       "plain_phrase": "offers material for a further round of",
       "scope_conditions": "Try writing two accounts of the purpose of a phone, one from its owner and one from the advertiser. Which observations would distinguish them?",
-      "assertion_mode": "editorial_interpretation",
+      "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29711,
@@ -3661,6 +3661,69 @@
           "post_id": 29132,
           "locator": "Episode 95, title and series credit",
           "url": "https://loveandphilosophy.buzzsprout.com/2229994/episodes/19713727-95-inventing-temperature-operational-coherence-activist-realism-and-more-with-cambridge-philosopher-of-history-and-science-hasok-chang?t=0"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28818_f2f48c361d",
+      "source": "publication_syscoi_post_28818",
+      "target": "practice_systems_practice",
+      "relation_type": "provides_practice_for",
+      "plain_phrase": "offers two workshops in",
+      "scope_conditions": "The linked workshop descriptions ask where authority sits in a public service and how a consultant can take over a client’s problem. In each, participants can ask how their own work affects the situation.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 28818,
+          "locator": "SysPrac26 workshop announcement and the two descriptions linking to the same booking page",
+          "url": "https://stream.syscoi.com/2026/09/21/my-apologies-for-sysprac26-and-two-online-workshops/"
+        },
+        {
+          "post_id": 28840,
+          "locator": "SysPrac26 workshop announcement and the two descriptions linking to the same booking page",
+          "url": "https://stream.syscoi.com/2026/09/22/the-system-is-inside-the-practice-making-relational-place-based-public-services-ordinary-benjamin-p-taylor-thursday-8-october-2026-1230-1400-online-free/"
+        },
+        {
+          "post_id": 28841,
+          "locator": "SysPrac26 workshop announcement and the two descriptions linking to the same booking page",
+          "url": "https://stream.syscoi.com/2026/09/22/the-consultant-is-in-the-system-a-practice-lab-for-helping-without-taking-over-benjamin-p-taylor-wednesday-30-september-2026-1215-1345-online-free/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28840_532da42f9f",
+      "source": "publication_syscoi_post_28840",
+      "target": "publication_syscoi_post_28841",
+      "relation_type": "complements",
+      "plain_phrase": "puts a question about help to the participants in",
+      "scope_conditions": "When a team shields a council from a difficulty, the council may have less reason to change. When a consultant takes responsibility for a client’s problem, who gets to practise solving it?",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 28840,
+          "locator": "Opening examples in both SysPrac26 workshop descriptions",
+          "url": "https://stream.syscoi.com/2026/09/22/the-system-is-inside-the-practice-making-relational-place-based-public-services-ordinary-benjamin-p-taylor-thursday-8-october-2026-1230-1400-online-free/"
+        },
+        {
+          "post_id": 28841,
+          "locator": "Opening examples in both SysPrac26 workshop descriptions",
+          "url": "https://stream.syscoi.com/2026/09/22/the-consultant-is-in-the-system-a-practice-lab-for-helping-without-taking-over-benjamin-p-taylor-wednesday-30-september-2026-1215-1345-online-free/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29130_18c6b32ddb",
+      "source": "publication_syscoi_post_29130",
+      "target": "concept_observer",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "asks how finding a way in the world can change the",
+      "scope_conditions": "Hiott describes the question that led her to make the series. The reciprocal effect of moving through a situation and being changed by it is a reading of her introduction.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29130,
+          "locator": "Andrea Hiott, Focusing on Care, opening retrospective on the research project and way making",
+          "url": "https://loveandphilosophy.buzzsprout.com/2229994/episodes/18857873-focusing-on-care-field-notes-from-love-and-philosophy"
         }
       ]
     }

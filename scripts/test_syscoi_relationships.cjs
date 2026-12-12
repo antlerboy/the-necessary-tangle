@@ -35,6 +35,18 @@ module.exports = async function checkConnections(base, page, context, width, con
     }
   }
   await contained(page, 'SysCoI reading at ' + width);
+  const reading = page.locator('#connections-29664');
+  const href = await reading.locator('a[href^="/#view=item"]').first().getAttribute('href');
+  const work = packet.nodes.find(n => n.id === 'publication_syscoi_post_29664');
+  assert.equal(href, '/#view=item&id=' + work.id);
+  await page.goto(base + href);
+  await page.locator('#drawerBody .entry-head h1').waitFor();
+  assert.equal(await page.locator('#drawerBody .entry-head h1').textContent(), work.label);
+  const back = page.locator('#drawerBody a[href="/library/syscoi/#post-29664"]').first();
+  await back.waitFor({state: 'attached'});
+  assert.ok(await page.locator('#drawerBody .inspect-edge').count() >= 4);
+  await back.click();
+  await page.waitForURL('**/library/syscoi/#post-29664');
   if (width === 1440) {
     const graph = await json('/assets/public-data.json');
     const {observed_posts, ...register} = intake;

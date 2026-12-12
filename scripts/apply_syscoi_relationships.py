@@ -105,7 +105,7 @@ def apply_packet(data, packet):
         sids = sorted(source_ids[i])
         assert sids and set(sids) <= index['sources'].keys(), i
         node = node_record(i, item['label'], item['entity_type'], item['description'], sids, x, y,
-                           ['syscoi'], level='catalogue')
+                           ['syscoi'], level='described')
         node.update(status='candidate', review_status='research_pass_needs_editor',
                     reviewed_by='', reviewed_at='', set_tags=enc(['systems', 'syscoi']),
                     connection_pass=MARK, inclusion_reason=MARK)
@@ -122,7 +122,7 @@ def apply_packet(data, packet):
         assert directed in ('true', 'false')
         pair = (a, b) if directed == 'true' else tuple(sorted([a, b]))
         mode = incoming['assertion_mode']
-        assert mode in ('editorial_interpretation', 'asserted')
+        assert mode in ('interpreted', 'asserted')
         assert typ not in ('catalogues_resource', 'related_to', 'conceptually_related_to', 'associated_with')
         assert len(incoming['scope_conditions'].split()) >= 10 and incoming['plain_phrase'].strip(), eid
         sids, evids, locators = [], [], []
@@ -146,7 +146,7 @@ def apply_packet(data, packet):
                                  review_status='research_pass_needs_editor', connection_pass=MARK))
             by_post[k].append(eid)
         assert sids
-        label = 'Editorial comparison' if mode == 'editorial_interpretation' else 'Source attribution'
+        label = 'Editorial comparison' if mode == 'interpreted' else 'Source attribution'
         row = edge_record(eid, a, b, typ, family, incoming['plain_phrase'], sids,
                           ' · '.join(locators), incoming['scope_conditions'], status='candidate',
                           mode=mode, confidence='not quantified', review_label=label + ', awaiting review')
@@ -195,6 +195,7 @@ def apply_packet(data, packet):
                  cohort={str(k): by_post[k] for k in packet['cohort']},
                  counts={s: sum(r['status'] == s for r in results) for s in
                          ['existing route', 'already connected', 'connected here', 'needs reading']})
+    audit['continuous_work_count'] = len({p['atlas_id'] for p in current.values() if p['atlas_id']})
     audit['continuous_edge_count'] = len({e for p in current.values() for e in p['edge_ids']})
     audit['cohort_edge_count'] = len({e for k in packet['cohort'] for e in by_post[k]})
     audit['cohort_work_count'] = len({current[k]['atlas_id'] for k in packet['cohort']})
@@ -326,10 +327,15 @@ def release_outputs(data, packet):
             + '. The selections share one entry for the 1895 manuscript. Each has its own reference to the translation.</p>'
             '<h2>Reading the connections</h2><p>The atlas distinguishes what a source says from a comparison made here. '
             'The connections are open to editorial review. A comparison between two authors says nothing by itself about whether either had read the other.</p>'
-            '<p>The latest 22 posts cover ' + str(audit['cohort_work_count']) + ' works and have '
+            '<p>The 22 posts added on 12 December cover ' + str(audit['cohort_work_count']) + ' works and have '
             + str(audit['cohort_edge_count']) + ' distinct connections. Across the continuous list, '
-            + str(audit['connected']) + ' of ' + str(audit['intake_count']) + ' posts have connections. '
+            + str(audit['connected']) + ' of ' + str(audit['intake_count']) + ' posts have connections to the atlas. They cover ' + str(audit['continuous_work_count']) + ' works. '
             + link(packet['route'], 'Read the whole list') + '.</p>')
+    labels = {p['post_id']: p['title'] for p in load(SOURCE / 'intake.json')['posts']}
+    body += '<details><summary>Read the 22 additions</summary><ul>'
+    for k in packet['cohort']:
+        body += '<li>' + reading(k, labels[k]) + '</li>'
+    body += '</ul></details>'
     for k in audit['pending']:
         body += '<p>' + reading(k, 'Post ' + str(k)) + ' · ' + escape(posts[k]['pending']) + '</p>'
     body += ('<h2>Earlier intakes</h2><p>We checked the October lists for connections beyond membership of a collection. '
@@ -356,6 +362,7 @@ def release_outputs(data, packet):
     text = home.read_text(encoding='utf-8')
     text = re.sub(r'<a id="releaseBadge"[^>]*>Release [^<]+</a>', '<a id="releaseBadge" data-reader-release="0.47" href="/versions/" aria-label="Version history, current release 0.47">Release 0.47</a>', text, count=1)
     text = re.sub(r'assets/public-data.js\?v=[^"\s]+', 'assets/public-data.js?v=0.47-syscoi-20261212', text)
+    text = re.sub(r'assets/app.js\?v=[^"\s]+', 'assets/app.js?v=0.47-syscoi', text)
     aggregate = data['relational_depth']['aggregate']
     measures = [(data['meta']['public_entry_count'], 'readable public entries'), (aggregate['reader_connected_entries'], 'with reader connections'),
                 (aggregate['connection_bands'].get('rich', 0) + aggregate['connection_bands'].get('developing', 0), 'developing or rich'), (aggregate['reader_statements'], 'reader relationship statements')]

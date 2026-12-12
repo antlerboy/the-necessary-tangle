@@ -323,6 +323,18 @@ def main():
         app = app.replace("      accepted: 'Accepted in this release',",
                           "      research_pass_needs_editor: 'Awaiting editorial review',\n"
                           "      accepted: 'Accepted in this release',", 1)
+    # The same evidence is visible from either endpoint, even for works without an essay.
+    if 'syscoi_relationships_47' in data and 'syscoi-passage-link' not in app:
+        anchor = "    const source = sourceById.get(evidence.source_id);"
+        assert app.count(anchor) == 1
+        app = app.replace(anchor, anchor + '''
+    const reading = DATA.syscoi_intake?.posts?.find(p => p.source_id === evidence.source_id);
+    const passage = evidence.connection_pass === 'syscoi_relationships_47' && evidence.url
+      ? `<p class="syscoi-passage-link"><a href="${esc(evidence.url)}">Open the source</a>${reading ? ` · <a href="/library/syscoi/#post-${esc(reading.post_id)}">Read the passage notes</a>` : ''}</p>`
+      : '';''', 1)
+        locator = "<p><strong>${esc(evidence.locator || 'Evidence record')}</strong></p>"
+        assert locator in app
+        app = app.replace(locator, locator + '${passage}', 1)
     app_path.write_text(app, encoding='utf-8')
 
     sitemap_path = DOCS / 'sitemap.xml'

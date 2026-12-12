@@ -42,6 +42,7 @@ for p in posts.values():
 for eid in data[MARK]['added_ids']['edges']:
     e = edges[eid]
     assert e['claim_status'] == 'candidate' and not e['reviewed_by'] and not e['reviewed_at']
+    assert e['assertion_mode'] in ('interpreted', 'asserted')
     assert e['source_locator'] and e['scope_conditions'] and e['source'] != e['target']
     assert [evidence[v]['source_id'] for v in parse(e['evidence_ids'])] == parse(e['source_ids'])
     assert all(evidence[v]['locator'] and evidence[v]['url'] for v in parse(e['evidence_ids']))
