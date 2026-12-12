@@ -178,6 +178,8 @@ def main():
     assert 'Latest update and remaining work' not in home
     assert 'href="/versions/">Version history</a>' in home
     assert 'href="/library/syscoi/">New reading from SysCoI</a>' in home
+    reading_list = (DOCS / 'library/syscoi/index.html').read_text(encoding='utf-8')
+    assert 'Reading list updated ' in reading_list and 'Graph research edition 0.41' not in reading_list
     for route in (packet['route'], packet['release_route'], '/updates/'):
         page_text = (DOCS / route.strip('/') / 'index.html').read_text(encoding='utf-8')
         assert '\u00c2\u00b7' not in page_text and '\u00e2\u20ac\u2122' not in page_text, route
