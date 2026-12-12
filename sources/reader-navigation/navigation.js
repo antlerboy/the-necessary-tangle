@@ -26,8 +26,12 @@
     controls.append(options);
     $('mapSearch').addEventListener('focus', event => event.target.select());
     const wrap = $('graphWrap');
-    // Keep the selected evidence available even in full screen.
-    wrap.prepend($('mapInspector'));
+    // The extended graph keeps its full entry and relationship list below the canvas.
+    // Only the selected claim needs to travel inside the full-screen view.
+    const label = document.createElement('a');
+    label.id = 'focusDirect';
+    label.textContent = 'Direct connections';
+    $('mapFocusStatus').after(label);
     $('mapInspector').addEventListener('keydown', event => {
       if (event.key === 'Escape' && mapSelectedEdge) {
         event.stopPropagation();
@@ -75,6 +79,11 @@
 
   function mapLayout() {
     const direct = $('mapDepth').value === '1';
+    const route = new URLSearchParams(location.hash.slice(1));
+    if (direct && route.get('view') === 'map' && !route.has('display')) {
+      route.set('display', 'graph');
+      history.replaceState(null, '', '#' + route.toString());
+    }
     const view = $('view-map');
     const changed = !view.hasAttribute('data-scale') || direct !== (view.dataset.scale === 'direct');
     view.dataset.scale = direct ? 'direct' : 'network';
@@ -86,7 +95,10 @@
     const wrap = $('graphWrap');
     wrap.classList.toggle('has-evidence', Boolean(mapSelectedEdge));
     wrap.setAttribute('aria-label', direct ? 'Direct connections' : 'Interactive graph. Drag to pan. Use plus and minus to zoom.');
-    $('mapInspector').hidden = !mapSelectedEdge && direct;
+    const inspector = $('mapInspector');
+    if (!mapSelectedEdge && inspector.parentElement === wrap) wrap.after(inspector);
+    inspector.hidden = !mapSelectedEdge && direct;
+    $('focusDirect').href = mapHref({focus:mapFocus,depth:'1',display:'graph'});
     if (!direct) $('directMap').replaceChildren();
     $('mapBasics').querySelector('.query-note').textContent = '';
     if (direct) drawDirectMap();
@@ -148,6 +160,7 @@
     const box = $('mapInspector');
     const wrap = $('graphWrap');
     wrap.classList.add('has-evidence');
+    if (box.parentElement !== wrap) wrap.prepend(box);
     box.hidden = false;
     const close = document.createElement('a');
     close.id = 'returnToMap';

@@ -113,6 +113,7 @@ async function main() {
     const first = page.locator('#directMap .destination').first();
     await first.waitFor();
     await checkWidth();
+    await page.screenshot({path:path.join(output, 'connections-' + width + '.png')});
     assert.equal(await page.locator('#mapDepth').inputValue(),'1');
     assert((await page.locator('#directMap .destination').count()) <= 6);
     const expected = new URLSearchParams((await first.getAttribute('href')).slice(1)).get('focus');

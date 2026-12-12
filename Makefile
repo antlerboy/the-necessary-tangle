@@ -275,8 +275,8 @@ validate: build-base
 	python3 scripts/reconcile_feedback_observations.py --check
 	python3 scripts/validate_change_readings_stage2.py
 	python3 scripts/test_portable_guide_publication.py
-	$(MAKE) validate-method-choice
 	$(MAKE) reader-navigation
+	$(MAKE) validate-method-choice
 
 apply-missing-entry-reports:
 	python3 scripts/apply_missing_entry_reports_27.py

@@ -134,7 +134,7 @@ body:has(#view-home.active) main { padding-bottom: 1rem; }
   cursor: auto; user-select: text; -webkit-user-select: text; touch-action: auto; height: auto; min-height: 0; max-height: none;
 }
 #view-map #graphWrap:fullscreen { height: 100dvh; overflow: auto; }
-#view-map[data-scale="direct"] :is(#graphSvg,.map-minimap-shell,.map-canvas-help,.map-zoom-slider,#mapScaleMode,.map-orbit-key,#mapFocusStatus),
+#view-map[data-scale="direct"] :is(#graphSvg,.map-minimap-shell,.map-canvas-help,.map-zoom-slider,#mapScaleMode,.map-orbit-key,#mapFocusStatus,#focusDirect),
 #view-map[data-scale="network"] #directMap, #graphWrap.map-card-mode #directMap { display: none !important; }
 #view-map #graphWrap:not(:fullscreen) { height: auto; max-height: none; min-height: 0; }
 #view-map #graphWrap #graphSvg { height: min(74dvh,57rem); min-height: 30rem; }
@@ -149,7 +149,7 @@ body:has(#view-home.active) main { padding-bottom: 1rem; }
 #mapInspector .eyebrow { margin-top: 1rem; }
 #mapInspector #returnToMap { display: inline-block; padding-block: .5rem; }
 #mapInspector :is(h2,h3) { line-height: 1.22; }
-#view-map #graphWrap:has(.has-evidence), #view-map #graphWrap.has-evidence { touch-action: auto; }
+#view-map #graphWrap.has-evidence { touch-action: auto; }
 #graphSvg .graph-node-group :is(.graph-label,tspan,.graph-node),
 #graphSvg .graph-edge-group :is(.graph-edge-label,.graph-edge) { cursor: pointer; pointer-events: visiblePainted; }
 #graphSvg .graph-edge-hit { stroke-width: 16px; vector-effect: non-scaling-stroke; pointer-events: stroke; }
@@ -218,4 +218,19 @@ body:has(#view-home.active) main { padding-bottom: 1rem; }
   #view-map #directMap { padding: 1rem .8rem; }
   #view-map #graphWrap .map-history-controls button { min-width: 34px; }
   #mapOptions .button-row { display: block; }
+}
+
+#view-map .map-layout > #mapInspector { width: 100%; box-sizing: border-box; user-select: text; }
+#view-map .map-layout > #mapInspector > h2 { margin-top: 0; }
+#view-map .map-layout > #mapInspector > .relation-statement { padding: .75rem 0; }
+#mapOptions .button-row, #mapOptions select, #mapOptions .smart-search, .map-controls .suggestions { max-width: 100%; }
+#mapBasics .suggestions { width: max(100%, min(26rem, 85vw)); max-width: none; }
+#mapOptions p, #view-reading [data-shelf] :is(.card,.resource-pathway-card), #mapInspector { overflow-wrap: anywhere; }
+#view-reading a { max-width: 100%; white-space: normal; }
+@media(max-width:600px) {
+  #mapOptions .map-shape-key, #mapOptions .map-orientation-links { grid-template-columns: 1fr; }
+  #view-reading .card-grid, #view-reading .grid, #view-reading .resource-pathway-grid, #view-reading .six-systems-grid { grid-template-columns: minmax(0,1fr); }
+  #view-reading .section-head { flex-wrap: wrap; }
+  #view-reading .section-head > * { min-width:0; }
+  #mapOptions :is(.button-row,.constellation-controls) { display:flex; flex-wrap:wrap; }
 }
