@@ -1,5 +1,11 @@
 # Current Tangle state
 
+## Reader navigation, 12 December 2026
+
+The homepage introduces the atlas and offers lookup and one example. Reading groups the former homepage material by subject. The source register, guided routes, and map answer different needs. The map opens on Ashby with six direct statements at a time. Other graph scales, the card view, and path finder remain available. Only a drag captures the pointer. Names and statements have separate links.
+
+The final reader projection runs after the historical build stages. New topic selections belong in Reading. Check the final interface with scripts/test_home_carry_forward.cjs, including actual pointer and touch activation and the previous logo and count requirements. Keep the source register and atlas integration checks in place. No research edition change, new attribution, or new editorial acceptance is implied. The wider coverage and review requests in issue 2 remain open.
+
 ## SysCoI integration, release 0.47, 12 December 2026
 
 The 22 additions were registered by the source stage with no graph changes. This release attaches each to located evidence. The same check covers the continuous register and the 7, 18, and 24 October lists, with overlapping IDs reconciled. The generated audit distinguishes earlier links, repairs, other reading routes, and readings still needed. Editorial comparisons remain candidates. This addresses the request in issue 2 to use sources to make specific connections. Wider research, independent review, and source-owner decisions remain open. Publish and verify the live commit separately.
