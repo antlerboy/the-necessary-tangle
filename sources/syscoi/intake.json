@@ -70,6 +70,55 @@
       ]
     },
     {
+      "post_id": 27809,
+      "post_url": "https://stream.syscoi.com/2026/05/13/the-hand-that-thinks-complexity-causality-and-the-gap-nobody-manages-aziz-2026/",
+      "title": "The Hand That Thinks – Complexity, causality and the gap nobody manages – Aziz (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-05-13T22:27:53Z",
+      "modified_local": "2026-11-16T14:04:16",
+      "content_sha256": "36046fd8715ac2f85e72e953829f1a4f31fb2285ec651b842c51dac1a754bd5a",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://abaz786.substack.com/p/the-hand-that-thinks",
+      "original_urls": [
+        "https://abaz786.substack.com/p/the-hand-that-thinks",
+        "https://www.linkedin.com/search/results/all/",
+        "https://open.substack.com/pub/abaz786/p/the-hand-that-thinks"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Abdul Aziz"
+      ],
+      "description": "Abdul Aziz asks what assumptions a practitioner makes in choosing a method for dealing with complexity. He argues that the observer helps determine the complexity they describe, and asks who attends to the gap between an organising idea and the structures put in place.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://abaz786.substack.com/p/the-hand-that-thinks",
+          "locator": "Opening discussion of Senge and the author’s numbered account on SysCoI",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://stream.syscoi.com/2026/05/13/the-hand-that-thinks-complexity-causality-and-the-gap-nobody-manages-aziz-2026/",
+          "locator": "Author’s précis, points 2–5",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-16T14:04:16",
+          "content_sha256": "36046fd8715ac2f85e72e953829f1a4f31fb2285ec651b842c51dac1a754bd5a",
+          "observed_at": "2026-12-12T00:40:50.742Z",
+          "post_url": "https://stream.syscoi.com/2026/05/13/the-hand-that-thinks-complexity-causality-and-the-gap-nobody-manages-aziz-2026/",
+          "original_urls": [
+            "https://abaz786.substack.com/p/the-hand-that-thinks",
+            "https://www.linkedin.com/search/results/all/",
+            "https://open.substack.com/pub/abaz786/p/the-hand-that-thinks"
+          ]
+        }
+      ]
+    },
+    {
       "post_id": 29126,
       "post_url": "https://stream.syscoi.com/2026/10/08/warren-mcculloch-chairman-sic-of-the-macy-conferences-on-cybernetics-in-a-letter-to-the-cybernetics-group-before-the-tenth-and-final-conference-1953-discovered-and-shared-by-sean-manion/",
       "title": "Warren McCulloch, chairman [sic] of the Macy Conferences on Cybernetics, in a letter to the cybernetics group before the tenth and final conference, 1953. Discovered and shared by Sean Manion.",
@@ -124,7 +173,7 @@
       "password_protected": false,
       "published_gmt": "2026-10-13T17:19:14Z",
       "modified_local": "2026-11-18T03:07:14",
-      "content_sha256": "f41539652454f536ccb83f1dcdc37cd233e1ab038b1b5faed346f8800e0b054a",
+      "content_sha256": "89bdf61eb22998f847de68d18e85286e205891769dccaa21d3ff70f91ea9390b",
       "author_id": 1379014,
       "author_name": "Benjamin P Taylor",
       "primary_url": "https://www.linkedin.com/pulse/doing-serious-systems-thinking-means-getting-rid-jackson-obe-pswoe",
@@ -162,6 +211,17 @@
           "observed_at": "2026-11-19T06:59:11.287Z",
           "post_url": "https://stream.syscoi.com/2026/10/13/doing-serious-systems-thinking-means-getting-rid-of-elephants-icebergs-and-leverage-points-jackson-2026-on-linkedin/",
           "original_urls": [
+            "https://www.linkedin.com/pulse/doing-serious-systems-thinking-means-getting-rid-jackson-obe-pswoe",
+            "https://i2insights.org/2026/11/17/serious-systems-thinking/"
+          ]
+        },
+        {
+          "modified_local": "2026-11-18T03:07:14",
+          "content_sha256": "89bdf61eb22998f847de68d18e85286e205891769dccaa21d3ff70f91ea9390b",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/10/13/doing-serious-systems-thinking-means-getting-rid-of-elephants-icebergs-and-leverage-points-jackson-2026-on-linkedin/",
+          "original_urls": [
+            "https://www.linkedin.com/in/dr-mike-c-jackson-obe-b27b7a12/",
             "https://www.linkedin.com/pulse/doing-serious-systems-thinking-means-getting-rid-jackson-obe-pswoe",
             "https://i2insights.org/2026/11/17/serious-systems-thinking/"
           ]
@@ -463,12 +523,13 @@
       "status": "publish",
       "password_protected": false,
       "published_gmt": "2026-11-10T13:08:02Z",
-      "modified_local": "2026-11-10T08:08:02",
-      "content_sha256": "eb2ebd4d30ce019a09889b046be4810f926aa34f943f6c443c9d99138a4c0e1e",
+      "modified_local": "2026-12-10T09:55:57",
+      "content_sha256": "671a9a5e4ef68e63bcd1461a6a72ed6b366a89b759c0a62eb9d01b17c82ae037",
       "author_id": 1379014,
       "author_name": "Benjamin P Taylor",
       "primary_url": "https://chosenpath.wordpress.com/wp-content/uploads/2026/11/a-systems-change-guide-for-young-people-making-things-change.pdf",
       "original_urls": [
+        "https://chosenpath.wordpress.com/wp-content/uploads/2026/11/2026-12-10-making-things-change-visual-roadmaps-v0.01-bt.pdf",
         "https://chosen-path.org/2026/11/10/ive-written-making-things-change-a-free-illustrated-32-page-guide-to-systems-change-for-young-people/",
         "https://chosenpath.wordpress.com/wp-content/uploads/2026/11/a-systems-change-guide-for-young-people-making-things-change.pdf",
         "https://www.linkedin.com/posts/antlerboy_making-things-change-ugcPost-7525816816741511168-k3OO"
@@ -477,7 +538,7 @@
       "source_authors": [
         "Benjamin P Taylor"
       ],
-      "description": "Benjamin P Taylor's free, illustrated 32-page working draft introduces systems change to younger readers through a fictional student whose unreliable bus leads to an attendance warning. The associated Chosen Path article explains why competing definitions of the problem, institutional rules, authority, power, and different people's experiences matter. Taylor distinguishes the wider systems, cybernetics, and complexity traditions, questions claims that deeper interventions necessarily last longer, and cautions that changing the account of a situation does not itself change timetables, funding, or rules. The guide includes diagrams, a worksheet, references, and a worked example whose results are mixed. Taylor explicitly invites criticism and practical testing.",
+      "description": "Two illustrated editions of Benjamin Taylor’s guide for young people explore how to change something that matters to them. New maps take readers from the late bus enquiry in the systems practice edition to questions of purpose and action in the systems change edition.",
       "description_status": "source_scoped_summary",
       "description_sources": [
         {
@@ -489,6 +550,11 @@
           "url": "https://stream.syscoi.com/2026/11/10/making-things-change-a-free-illustrated-32-page-guide-to-systems-change-for-young-people-taylor-2026/",
           "locator": "Published SysCoI embed of Chosen Path post 5730",
           "checked_at": "2026-11-10"
+        },
+        {
+          "url": "https://stream.syscoi.com/2026/11/10/making-things-change-a-free-illustrated-32-page-guide-to-systems-change-for-young-people-taylor-2026/",
+          "locator": "Visual roadmaps to both editions, linked after the original guide",
+          "checked_at": "2026-12-12"
         }
       ],
       "versions": [
@@ -498,6 +564,18 @@
           "observed_at": "2026-11-10",
           "post_url": "https://stream.syscoi.com/2026/11/10/making-things-change-a-free-illustrated-32-page-guide-to-systems-change-for-young-people-taylor-2026/",
           "original_urls": [
+            "https://chosen-path.org/2026/11/10/ive-written-making-things-change-a-free-illustrated-32-page-guide-to-systems-change-for-young-people/",
+            "https://chosenpath.wordpress.com/wp-content/uploads/2026/11/a-systems-change-guide-for-young-people-making-things-change.pdf",
+            "https://www.linkedin.com/posts/antlerboy_making-things-change-ugcPost-7525816816741511168-k3OO"
+          ]
+        },
+        {
+          "modified_local": "2026-12-10T09:55:57",
+          "content_sha256": "671a9a5e4ef68e63bcd1461a6a72ed6b366a89b759c0a62eb9d01b17c82ae037",
+          "observed_at": "2026-12-12T00:40:50.742Z",
+          "post_url": "https://stream.syscoi.com/2026/11/10/making-things-change-a-free-illustrated-32-page-guide-to-systems-change-for-young-people-taylor-2026/",
+          "original_urls": [
+            "https://chosenpath.wordpress.com/wp-content/uploads/2026/11/2026-12-10-making-things-change-visual-roadmaps-v0.01-bt.pdf",
             "https://chosen-path.org/2026/11/10/ive-written-making-things-change-a-free-illustrated-32-page-guide-to-systems-change-for-young-people/",
             "https://chosenpath.wordpress.com/wp-content/uploads/2026/11/a-systems-change-guide-for-young-people-making-things-change.pdf",
             "https://www.linkedin.com/posts/antlerboy_making-things-change-ugcPost-7525816816741511168-k3OO"
@@ -754,7 +832,7 @@
       "password_protected": false,
       "published_gmt": "2026-11-11T22:18:06Z",
       "modified_local": "2026-11-14T11:02:52",
-      "content_sha256": "d5b12944da4374351ea9dab0ba7464c7caa4bb93eb3a02945257cb6cb3331dae",
+      "content_sha256": "26f54e38904bf042aa65b840da9dfa26783f42d56539e2602dab56fcbfc76344",
       "author_id": 10781160,
       "author_name": "Jon Awbrey",
       "primary_url": "https://oeis.org/wiki/Riffs_and_Rotes",
@@ -820,6 +898,26 @@
             "https://mathstodon.xyz/@Inquiry/113765962017439989",
             "https://www.researchgate.net/post/Riffs_and_Rotes_Overview",
             "https://inquiryintoinquiry.com/2025/01/01/riffs-and-rotes-happy-new-year-2025/"
+          ]
+        },
+        {
+          "modified_local": "2026-11-14T11:02:52",
+          "content_sha256": "26f54e38904bf042aa65b840da9dfa26783f42d56539e2602dab56fcbfc76344",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/11/11/riffs-and-rotes-overview/",
+          "original_urls": [
+            "https://i0.wp.com/inquiryintoinquiry.wordpress.com/wp-content/uploads/2026/11/drf-2025.png?ssl=1",
+            "https://oeis.org/wiki/Riffs_and_Rotes",
+            "https://inquiryintoinquiry.com/2025/01/01/riffs-and-rotes-happy-new-year-2025/",
+            "https://www.academia.edu/community/VBRXgW",
+            "https://groups.google.com/g/cybcom/c/Jw38cbq_WQw",
+            "https://groups.io/g/lawsofform/topic/riffs_and_rotes_overview/122225479",
+            "https://mathstodon.xyz/@Inquiry/117597568641577606",
+            "https://groups.google.com/g/seqfan/c/IKNH_Lb_SvM",
+            "https://www.researchgate.net/post/Riffs_and_Rotes_Overview",
+            "https://groups.google.com/g/structural-modeling/c/SbrtCz6nuQ8",
+            "https://groups.google.com/g/syssciwg/c/UNQ278JDWUs",
+            "https://stream.syscoi.com/2026/11/11/riffs-and-rotes-overview/"
           ]
         }
       ]
@@ -1185,7 +1283,7 @@
       "password_protected": false,
       "published_gmt": "2026-11-15T21:36:21Z",
       "modified_local": "2026-11-16T02:56:43",
-      "content_sha256": "e1eeca71634a511f72c933385556d94d300cd8aeef0c8321c253d17e81b54b72",
+      "content_sha256": "0291eeeff8be79c05c90c44619000d6e9004eb2fd5a4df2c26fdd61f5768d358",
       "author_id": 10781160,
       "author_name": "Jon Awbrey",
       "primary_url": "https://oeis.org/wiki/Riffs_and_Rotes",
@@ -1248,6 +1346,26 @@
           "post_url": "https://stream.syscoi.com/2026/11/15/riffs-and-rotes-finite-partial-functions-overview/",
           "original_urls": [
             "https://inquiryintoinquiry.wordpress.com/wp-content/uploads/2026/11/integer-factorization-finite-partial-function-2.0.png",
+            "https://oeis.org/wiki/Riffs_and_Rotes",
+            "https://www.academia.edu/community/LZpQgJ",
+            "https://groups.google.com/g/cybcom/c/xWcne8BmXk4",
+            "https://groups.io/g/lawsofform/topic/riffs_and_rotes_finite/122282728",
+            "https://mathstodon.xyz/@Inquiry/117620705204765342",
+            "https://mathstodon.xyz/@Inquiry/117620756146346757",
+            "https://groups.google.com/g/seqfan/c/8KVNpH6ay6k",
+            "https://www.researchgate.net/post/Riffs_and_Rotes_Finite_Partial_Functions_Overview",
+            "https://groups.google.com/g/structural-modeling/c/2FPrTPfzncA",
+            "https://groups.google.com/g/syssciwg/c/pQMm26iW6Jw",
+            "https://stream.syscoi.com/2026/11/15/riffs-and-rotes-finite-partial-functions-overview/"
+          ]
+        },
+        {
+          "modified_local": "2026-11-16T02:56:43",
+          "content_sha256": "0291eeeff8be79c05c90c44619000d6e9004eb2fd5a4df2c26fdd61f5768d358",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/11/15/riffs-and-rotes-finite-partial-functions-overview/",
+          "original_urls": [
+            "https://i0.wp.com/inquiryintoinquiry.wordpress.com/wp-content/uploads/2026/11/integer-factorization-finite-partial-function-2.0.png?ssl=1",
             "https://oeis.org/wiki/Riffs_and_Rotes",
             "https://www.academia.edu/community/LZpQgJ",
             "https://groups.google.com/g/cybcom/c/xWcne8BmXk4",
@@ -1461,7 +1579,7 @@
       "password_protected": false,
       "published_gmt": "2026-11-16T15:51:07Z",
       "modified_local": "2026-11-16T10:51:07",
-      "content_sha256": "541ec5275647f61e0ac5b334f1f8a199415bfceef8c4f7457cf6afe2edc5ab70",
+      "content_sha256": "385c60df9f1a4152fe62669e0cc8473c5bf12cedbd4742d62a820f5bf0c17415",
       "author_id": 1379014,
       "author_name": "Benjamin P Taylor",
       "primary_url": "https://www.cyb3rsyn.com/p/teaching-meaning-christian-moore-anderson",
@@ -1499,6 +1617,18 @@
           "original_urls": [
             "https://www.youtube.com/watch?v=1hevoAfoWyU",
             "https://www.cyb3rsyn.com/p/teaching-meaning-christian-moore-anderson"
+          ]
+        },
+        {
+          "modified_local": "2026-11-16T10:51:07",
+          "content_sha256": "385c60df9f1a4152fe62669e0cc8473c5bf12cedbd4742d62a820f5bf0c17415",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/11/16/teaching-meaning-moore-anderson-with-raghavan-2026/",
+          "original_urls": [
+            "https://www.cyb3rsyn.com/p/teaching-meaning-christian-moore-anderson",
+            "https://www.systemspractice.org/events/scio-uk-virtual-open-meeting-november-2026",
+            "https://us06web.zoom.us/meeting/register/P3skP6F8T6-PRG5twV6npg",
+            "https://stream.syscoi.com/2026/09/03/moon-of-the-unforgotten-origin-story-of-the-term-artificial-intelligence/"
           ]
         }
       ]
@@ -1780,7 +1910,7 @@
       "status": "publish",
       "password_protected": false,
       "published_gmt": "2026-11-18T18:48:57Z",
-      "modified_local": "2026-11-18T13:48:57",
+      "modified_local": "2026-11-19T02:20:15",
       "content_sha256": "2787b18715d4827ba4a75a36f6a52eea2de17b7e5a7dd82c5cceefc885974153",
       "author_id": 10781160,
       "author_name": "Jon Awbrey",
@@ -1823,6 +1953,11 @@
           "url": "https://oeis.org/wiki/Riffs_and_Rotes",
           "locator": "Idea; doubly recursive factorisations; riff and rote graph representations",
           "checked_at": "2026-11-18"
+        },
+        {
+          "url": "https://stream.syscoi.com/2026/11/18/survey-of-riffs-and-rotes-1/",
+          "locator": "Opening discussion of generalised primes and revised list of links",
+          "checked_at": "2026-12-12"
         }
       ],
       "versions": [
@@ -1830,6 +1965,29 @@
           "modified_local": "2026-11-18T13:48:57",
           "content_sha256": "2787b18715d4827ba4a75a36f6a52eea2de17b7e5a7dd82c5cceefc885974153",
           "observed_at": "2026-11-18T22:49:23.000Z",
+          "post_url": "https://stream.syscoi.com/2026/11/18/survey-of-riffs-and-rotes-1/",
+          "original_urls": [
+            "https://oeis.org/wiki/Riffs_and_Rotes",
+            "https://inquiryintoinquiry.com/2013/01/28/riffs-and-rotes-1/",
+            "https://inquiryintoinquiry.com/2013/03/03/riffs-and-rotes-2/",
+            "https://inquiryintoinquiry.com/2016/02/03/riffs-and-rotes-3/",
+            "https://inquiryintoinquiry.com/2019/09/16/riffs-and-rotes-4/",
+            "https://inquiryintoinquiry.com/2020/07/23/riffs-and-rotes-5/",
+            "https://inquiryintoinquiry.com/2021/01/03/riffs-and-rotes-happy-new-year-2021/",
+            "https://inquiryintoinquiry.com/2023/01/01/riffs-and-rotes-happy-new-year-2023/",
+            "https://inquiryintoinquiry.com/2024/01/02/riffs-and-rotes-happy-new-year-2024/",
+            "https://inquiryintoinquiry.com/2025/01/01/riffs-and-rotes-happy-new-year-2025/",
+            "https://inquiryintoinquiry.com/2026/01/01/riffs-and-rotes-happy-new-year-2026/",
+            "https://inquiryintoinquiry.com/2014/08/17/forest-primeval-%e2%86%92-riffs-rotes/",
+            "https://inquiryintoinquiry.com/2026/11/14/riffs-and-rotes-overview/",
+            "https://inquiryintoinquiry.com/2026/11/14/riffs-and-rotes-finite-partial-functions-overview/",
+            "https://inquiryintoinquiry.com/2021/09/05/riffs-and-rotes-59281/"
+          ]
+        },
+        {
+          "modified_local": "2026-11-19T02:20:15",
+          "content_sha256": "2787b18715d4827ba4a75a36f6a52eea2de17b7e5a7dd82c5cceefc885974153",
+          "observed_at": "2026-12-12T00:40:50.742Z",
           "post_url": "https://stream.syscoi.com/2026/11/18/survey-of-riffs-and-rotes-1/",
           "original_urls": [
             "https://oeis.org/wiki/Riffs_and_Rotes",
@@ -2127,14 +2285,14 @@
       "post_id": 29554,
       "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 1",
       "published_gmt": "2026-11-21T14:20:12Z",
-      "modified_local": "2026-11-21T09:25:17",
+      "modified_local": "2026-11-22T12:16:22",
       "content_sha256": "9265953e541a1fa4b20d86b6b560c457fee84dec084b46812cca3bf7129255c0",
       "primary_url": "https://inquiryintoinquiry.com/2026/11/20/sigmund-freud-project-for-a-scientific-psychology-selection-1/",
       "original_urls": [
-        "https://inquiryintoinquiry.com/2026/11/20/sigmund-freud-project-for-a-scientific-psychology-selection-1/",
         "https://www.academia.edu/community/LYk81K",
         "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
         "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/11/21/sigmund-freud-project-for-a-scientific-psychology-selection-1/",
         "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
         "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
         "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
@@ -2153,6 +2311,11 @@
           "url": "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
           "locator": "Jon Awbrey announcement, 20 November 2026, linking his original post",
           "checked_at": "2026-11-21"
+        },
+        {
+          "url": "https://stream.syscoi.com/2026/11/21/sigmund-freud-project-for-a-scientific-psychology-selection-1/",
+          "locator": "‘The Experience of Satisfaction’, pp. 379–381",
+          "checked_at": "2026-12-12"
         }
       ],
       "post_url": "https://stream.syscoi.com/2026/11/21/sigmund-freud-project-for-a-scientific-psychology-selection-1/",
@@ -2173,6 +2336,21 @@
             "https://www.academia.edu/community/LYk81K",
             "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
             "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        },
+        {
+          "modified_local": "2026-11-22T12:16:22",
+          "content_sha256": "9265953e541a1fa4b20d86b6b560c457fee84dec084b46812cca3bf7129255c0",
+          "observed_at": "2026-12-12T00:40:50.742Z",
+          "post_url": "https://stream.syscoi.com/2026/11/21/sigmund-freud-project-for-a-scientific-psychology-selection-1/",
+          "original_urls": [
+            "https://www.academia.edu/community/LYk81K",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/11/21/sigmund-freud-project-for-a-scientific-psychology-selection-1/",
             "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
             "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
             "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
@@ -2388,6 +2566,819 @@
       ]
     },
     {
+      "post_id": 29596,
+      "post_url": "https://stream.syscoi.com/2026/11/24/sigmund-freud-project-for-a-scientific-psychology-selection-2-2/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 2.2",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-24T15:40:04Z",
+      "modified_local": "2026-11-24T10:44:20",
+      "content_sha256": "460bce349b0c2e8bc6017e887647753532ea0188c4ec6a6d06f8003b359951fc",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/11/24/sigmund-freud-project-for-a-scientific-psychology-selection-2-2/",
+      "original_urls": [
+        "https://www.academia.edu/community/V0dAmO",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/11/24/sigmund-freud-project-for-a-scientific-psychology-selection-2-2/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "In Freud’s 1895 model, activity in a neighbouring neurone can divert an excitation that would otherwise follow a familiar path. He uses this detour to explain inhibition.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/11/24/sigmund-freud-project-for-a-scientific-psychology-selection-2-2/",
+          "locator": "‘Introduction of the Concept of an “Ego”’, 1954 translation, p. 385",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-24T10:44:20",
+          "content_sha256": "460bce349b0c2e8bc6017e887647753532ea0188c4ec6a6d06f8003b359951fc",
+          "observed_at": "2026-12-12T00:40:50.741Z",
+          "post_url": "https://stream.syscoi.com/2026/11/24/sigmund-freud-project-for-a-scientific-psychology-selection-2-2/",
+          "original_urls": [
+            "https://www.academia.edu/community/V0dAmO",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/11/24/sigmund-freud-project-for-a-scientific-psychology-selection-2-2/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29607,
+      "post_url": "https://stream.syscoi.com/2026/11/25/in-control-theory-tiruvadi-2026/",
+      "title": "In Control (Theory) – Tiruvadi (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-25T08:54:49Z",
+      "modified_local": "2026-11-25T03:54:49",
+      "content_sha256": "142e2a53b1f2af53959b615e7896079ba3fda79a7ad987dd5f8c8cf87aa39de3",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://virati.github.io/blog/research-notes/in-control-theory/",
+      "original_urls": [
+        "https://virati.github.io/blog/research-notes/in-control-theory/"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Vineet Tiruvadi"
+      ],
+      "description": "A driver can choose among streets. A kayaker has to reckon with a current. Vineet Tiruvadi uses the two examples to introduce the difference between the state of a system, what can be measured, and what can be changed.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://virati.github.io/blog/research-notes/in-control-theory/",
+          "locator": "Part 1, ‘Intuitions and Equations’, especially ‘Two Intuitions’",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-25T03:54:49",
+          "content_sha256": "142e2a53b1f2af53959b615e7896079ba3fda79a7ad987dd5f8c8cf87aa39de3",
+          "observed_at": "2026-12-12T00:40:50.741Z",
+          "post_url": "https://stream.syscoi.com/2026/11/25/in-control-theory-tiruvadi-2026/",
+          "original_urls": [
+            "https://virati.github.io/blog/research-notes/in-control-theory/"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29608,
+      "post_url": "https://stream.syscoi.com/2026/11/25/systems-map-for-michelle-lowrie-and-the-el-amin-family-university-of-glasgow-2026/",
+      "title": "Systems map for Michelle, Lowrie, and the El-Amin family – University of Glasgow (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-25T08:55:00Z",
+      "modified_local": "2026-11-25T03:55:00",
+      "content_sha256": "b766cbe11a8e70da01e711c96bc9e5978f4b0dba7c77d0abbdeb8d5ea59ba258",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://www.gla.ac.uk/research/az/publicpolicy/research/state-of-poverty/headline_1301245_en.html",
+      "original_urls": [
+        "https://www.gla.ac.uk/research/az/publicpolicy/research/state-of-poverty/headline_1301245_en.html"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "University of Glasgow Centre for Public Policy"
+      ],
+      "description": "The Glasgow team uses three composite stories to trace connections across policy areas. The arrows distinguish changes that make a problem worse from those that ease it. The map deliberately omits links within a policy area.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://www.gla.ac.uk/research/az/publicpolicy/research/state-of-poverty/headline_1301245_en.html",
+          "locator": "Map introduction and key to the arrows",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-25T03:55:00",
+          "content_sha256": "b766cbe11a8e70da01e711c96bc9e5978f4b0dba7c77d0abbdeb8d5ea59ba258",
+          "observed_at": "2026-12-12T00:40:50.741Z",
+          "post_url": "https://stream.syscoi.com/2026/11/25/systems-map-for-michelle-lowrie-and-the-el-amin-family-university-of-glasgow-2026/",
+          "original_urls": [
+            "https://www.gla.ac.uk/research/az/publicpolicy/research/state-of-poverty/headline_1301245_en.html"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29609,
+      "post_url": "https://stream.syscoi.com/2026/11/25/unsolved-problems-in-cybernetics-and-subjects-for-exploration-ashby/",
+      "title": "Unsolved Problems in Cybernetics, and Subjects for Exploration – Ashby (reprinted 1981)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-25T08:55:15Z",
+      "modified_local": "2026-11-25T03:55:15",
+      "content_sha256": "d45f15591f02b2329003b3f6b064918d181b2df7eff614a7654b572348e93f3d",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://theratioclub.org/unsolved-problems-in-cybernetics",
+      "original_urls": [
+        "https://theratioclub.org/unsolved-problems-in-cybernetics",
+        "https://stream.syscoi.com/2026/11/24/the-ratio-club-history-and-proposed-renewal/"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "W. Ross Ashby"
+      ],
+      "description": "W. Ross Ashby set his students problems ranging from the properties of random networks to questions about knowledge. The Ratio Club edition gives each of the 56 problems and subjects its own link.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://theratioclub.org/unsolved-problems-in-cybernetics",
+          "locator": "Navigation and sections A–O. Reprinted in Mechanisms of Intelligence (1981), pp. 429–432",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-25T03:55:15",
+          "content_sha256": "d45f15591f02b2329003b3f6b064918d181b2df7eff614a7654b572348e93f3d",
+          "observed_at": "2026-12-12T00:40:50.741Z",
+          "post_url": "https://stream.syscoi.com/2026/11/25/unsolved-problems-in-cybernetics-and-subjects-for-exploration-ashby/",
+          "original_urls": [
+            "https://theratioclub.org/unsolved-problems-in-cybernetics",
+            "https://stream.syscoi.com/2026/11/24/the-ratio-club-history-and-proposed-renewal/"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29551,
+      "post_url": "https://stream.syscoi.com/2026/11/25/start-somewhere-a-learnbook-for-place-based-change-mcneill-and-lunn-2026/",
+      "title": "Start Somewhere: A learnbook for place-based change – McNeill and Lunn (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-25T22:54:00Z",
+      "modified_local": "2026-11-25T17:54:28",
+      "content_sha256": "7ade56e5da6e12eccf534899d5b0016ed200435d6bd76ae4a60daf3822b0e7ea",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://www.in-controlscotland.org/start-somewhere",
+      "original_urls": [
+        "https://www.linkedin.com/feed/update/urn:li:share:7531303294321897472",
+        "https://chosen-path.org/2026/11/25/start-somewhere-place-based-change-and-the-viable-system-model/",
+        "https://www.in-controlscotland.org/start-somewhere"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Karen McNeill",
+        "Pauline Lunn"
+      ],
+      "description": "Karen McNeill and Pauline Lunn draw on experience in Lochaber to help people start a local enquiry. Benjamin Taylor’s accompanying essay asks what happens when the people who learn something cannot authorise a change.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://www.in-controlscotland.org/start-somewhere",
+          "locator": "‘Start Somewhere’ learnbook and linked Chosen Path discussion",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://chosen-path.org/2026/11/25/start-somewhere-place-based-change-and-the-viable-system-model/",
+          "locator": "Discussion of learning, authority, and recursion in Lochaber",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-25T17:54:28",
+          "content_sha256": "7ade56e5da6e12eccf534899d5b0016ed200435d6bd76ae4a60daf3822b0e7ea",
+          "observed_at": "2026-12-12T00:40:50.740Z",
+          "post_url": "https://stream.syscoi.com/2026/11/25/start-somewhere-a-learnbook-for-place-based-change-mcneill-and-lunn-2026/",
+          "original_urls": [
+            "https://www.linkedin.com/feed/update/urn:li:share:7531303294321897472",
+            "https://chosen-path.org/2026/11/25/start-somewhere-place-based-change-and-the-viable-system-model/",
+            "https://www.in-controlscotland.org/start-somewhere"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29615,
+      "post_url": "https://stream.syscoi.com/2026/11/26/growing-nurturing-and-maturing-place-based-systems-change-del-carmen-2026/",
+      "title": "Growing, nurturing and maturing place-based systems change – del Carmen (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-26T08:45:50Z",
+      "modified_local": "2026-11-26T03:45:50",
+      "content_sha256": "858cf4055501a4e052824bf540648d5b58d96641f4d667c818dde6fac75fec7c",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://renaisi-innovation.com/maturity-model/",
+      "original_urls": [
+        "https://renaisi-innovation.com/maturity-model/"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Kezia del Carmen"
+      ],
+      "description": "Kezia del Carmen offers a model for partnerships trying to establish what has changed in a place. It asks how people would recognise changes that could outlast a programme or a political cycle.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://renaisi-innovation.com/maturity-model/",
+          "locator": "Opening questions and place-based systems change maturity model",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-26T03:45:50",
+          "content_sha256": "858cf4055501a4e052824bf540648d5b58d96641f4d667c818dde6fac75fec7c",
+          "observed_at": "2026-12-12T00:40:50.740Z",
+          "post_url": "https://stream.syscoi.com/2026/11/26/growing-nurturing-and-maturing-place-based-systems-change-del-carmen-2026/",
+          "original_urls": [
+            "https://renaisi-innovation.com/maturity-model/"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29616,
+      "post_url": "https://stream.syscoi.com/2026/11/26/places-that-make-crime-emplaced-crime-theory-and-what-it-means-for-policing-curtis-2026/",
+      "title": "Places that make crime: emplaced crime theory and what it means for policing – Curtis (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-26T08:45:59Z",
+      "modified_local": "2026-11-26T03:45:59",
+      "content_sha256": "97de0f609b7825a8838fe22ee83924a5735e339b1c9bc913161e8fe1735b6885",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://curtistim.weebly.com/places-that-make-crime.html",
+      "original_urls": [
+        "https://curtistim.weebly.com/places-that-make-crime.html",
+        "https://www.linkedin.com/pulse/places-make-crime-dr-tim-curtis-icule/"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Tim Curtis"
+      ],
+      "description": "A hot-spot map can show where offences recur. Tim Curtis asks what people and institutions do to sustain the conditions there, and what evidence would show that those conditions had changed. He offers a theory for discussion.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://curtistim.weebly.com/places-that-make-crime.html",
+          "locator": "Opening argument and hot-spot map example",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-26T03:45:59",
+          "content_sha256": "97de0f609b7825a8838fe22ee83924a5735e339b1c9bc913161e8fe1735b6885",
+          "observed_at": "2026-12-12T00:40:50.740Z",
+          "post_url": "https://stream.syscoi.com/2026/11/26/places-that-make-crime-emplaced-crime-theory-and-what-it-means-for-policing-curtis-2026/",
+          "original_urls": [
+            "https://curtistim.weebly.com/places-that-make-crime.html",
+            "https://www.linkedin.com/pulse/places-make-crime-dr-tim-curtis-icule/"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29617,
+      "post_url": "https://stream.syscoi.com/2026/11/26/sigmund-freud-project-for-a-scientific-psychology-selection-2-3/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 2.3",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-26T14:08:20Z",
+      "modified_local": "2026-11-26T09:10:03",
+      "content_sha256": "c037de5bd0e93f2ed689c915b4e36e499c9e12e9b968cf9023dbcfcf6d2d626e",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/11/26/sigmund-freud-project-for-a-scientific-psychology-selection-2-3/",
+      "original_urls": [
+        "https://inquiryintoinquiry.wordpress.com/wp-content/uploads/2026/11/freud-figure-14-e280a2-lateral-cathexis.png",
+        "https://www.academia.edu/community/LpAedx",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/11/26/sigmund-freud-project-for-a-scientific-psychology-selection-2-3/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "Freud’s Figure 14 sketches how a neighbouring neurone might divert excitation. He then asks whether the first hint of a painful memory could supply the means of limiting the distress that follows.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/11/26/sigmund-freud-project-for-a-scientific-psychology-selection-2-3/",
+          "locator": "‘Introduction of the Concept of an “Ego”’, Figure 14 and pp. 385–386",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-26T09:10:03",
+          "content_sha256": "c037de5bd0e93f2ed689c915b4e36e499c9e12e9b968cf9023dbcfcf6d2d626e",
+          "observed_at": "2026-12-12T00:40:50.740Z",
+          "post_url": "https://stream.syscoi.com/2026/11/26/sigmund-freud-project-for-a-scientific-psychology-selection-2-3/",
+          "original_urls": [
+            "https://inquiryintoinquiry.wordpress.com/wp-content/uploads/2026/11/freud-figure-14-e280a2-lateral-cathexis.png",
+            "https://www.academia.edu/community/LpAedx",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/11/26/sigmund-freud-project-for-a-scientific-psychology-selection-2-3/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29628,
+      "post_url": "https://stream.syscoi.com/2026/11/27/the-lost-boys-neets-a-societal-failure-42-the-systemic-review-2026/",
+      "title": "The Lost Boys – NEETs: A Societal Failure – 42 The Systemic Review (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-27T08:10:36Z",
+      "modified_local": "2026-11-27T03:10:36",
+      "content_sha256": "7ccd02c571f356d137d61eff000cd07ef6faf61d5afe1b80e7889962c0806132",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://42systemicreview.org/papers/the-lost-boys-neets/",
+      "original_urls": [
+        "https://42systemicreview.org/papers/the-lost-boys-neets/",
+        "https://42systemicreview.org/papers/"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Patrick Hoverstadt",
+        "Ed Straw",
+        "Simon MacCormac"
+      ],
+      "description": "A young person can lose contact with services even when each institution meets its own targets. The authors ask who takes responsibility for the interval between leaving one institution and finding a place in the next.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://42systemicreview.org/papers/the-lost-boys-neets/",
+          "locator": "Paper 42-2026-002 and the SysCoI account of transitions between institutions",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://stream.syscoi.com/2026/11/27/the-lost-boys-neets-a-societal-failure-42-the-systemic-review-2026/",
+          "locator": "Summary of the proposal on responsibility for transitions",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-27T03:10:36",
+          "content_sha256": "7ccd02c571f356d137d61eff000cd07ef6faf61d5afe1b80e7889962c0806132",
+          "observed_at": "2026-12-12T00:40:50.740Z",
+          "post_url": "https://stream.syscoi.com/2026/11/27/the-lost-boys-neets-a-societal-failure-42-the-systemic-review-2026/",
+          "original_urls": [
+            "https://42systemicreview.org/papers/the-lost-boys-neets/",
+            "https://42systemicreview.org/papers/"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29629,
+      "post_url": "https://stream.syscoi.com/2026/11/27/sigmund-freud-project-for-a-scientific-psychology-selection-3-1/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 3.1",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-28T04:40:40Z",
+      "modified_local": "2026-11-27T23:46:50",
+      "content_sha256": "be21699e0474d296e549f7d6bb5321a639fd20b160ae13d1fdf09b3bdb5c5bc1",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/11/27/sigmund-freud-project-for-a-scientific-psychology-selection-3-1/",
+      "original_urls": [
+        "https://www.academia.edu/community/VXxKWP",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/11/27/sigmund-freud-project-for-a-scientific-psychology-selection-3-1/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "How can a wish be distinguished from the presence of what is wished for? Freud pairs this problem with a question of timing. How early would a painful memory have to be recognised for a defensive response to help?",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/11/27/sigmund-freud-project-for-a-scientific-psychology-selection-3-1/",
+          "locator": "‘The Primary and Secondary Processes in Ψ’, pp. 386–387",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-27T23:46:50",
+          "content_sha256": "be21699e0474d296e549f7d6bb5321a639fd20b160ae13d1fdf09b3bdb5c5bc1",
+          "observed_at": "2026-12-12T00:40:50.740Z",
+          "post_url": "https://stream.syscoi.com/2026/11/27/sigmund-freud-project-for-a-scientific-psychology-selection-3-1/",
+          "original_urls": [
+            "https://www.academia.edu/community/VXxKWP",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/11/27/sigmund-freud-project-for-a-scientific-psychology-selection-3-1/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29635,
+      "post_url": "https://stream.syscoi.com/2026/11/28/angiotensin-and-systems-thinking-revisited-from-blood-pressure-regulation-to-systemic-health-smith-2026/",
+      "title": "Angiotensin and systems thinking revisited: from blood pressure regulation to systemic health – Smith (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-28T08:41:57Z",
+      "modified_local": "2026-11-28T03:41:57",
+      "content_sha256": "aa3a85cabf0dbae270f64f6e1878ea814b3e79a3a08b503ef34977b6d092d988",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2026.1966080/full",
+      "original_urls": [
+        "https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2026.1966080/full",
+        "https://doi.org/10.3389/fsysb.2026.1966080"
+      ],
+      "canonical_aliases": [
+        "https://doi.org/10.3389/fsysb.2026.1966080"
+      ],
+      "source_authors": [
+        "Gary Robert Smith"
+      ],
+      "description": "Gary Robert Smith revisits eleven propositions about the renin–angiotensin system. His tables separate proposed mechanisms, predictions that could be tested, and evidence of a change in outcomes for patients.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2026.1966080/full",
+          "locator": "Tables 1–3, especially the distinction between biological activity and patient outcomes",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-28T03:41:57",
+          "content_sha256": "aa3a85cabf0dbae270f64f6e1878ea814b3e79a3a08b503ef34977b6d092d988",
+          "observed_at": "2026-12-12T00:40:50.740Z",
+          "post_url": "https://stream.syscoi.com/2026/11/28/angiotensin-and-systems-thinking-revisited-from-blood-pressure-regulation-to-systemic-health-smith-2026/",
+          "original_urls": [
+            "https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2026.1966080/full",
+            "https://doi.org/10.3389/fsysb.2026.1966080"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29636,
+      "post_url": "https://stream.syscoi.com/2026/11/28/sigmund-freud-project-for-a-scientific-psychology-selection-3-2/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 3.2",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-28T15:00:06Z",
+      "modified_local": "2026-11-28T10:12:15",
+      "content_sha256": "bfd61f5235d1a43affbb09a39eabb204efd30f00e5205ee5ca844d215cc13b28",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/11/28/sigmund-freud-project-for-a-scientific-psychology-selection-3-2/",
+      "original_urls": [
+        "https://www.academia.edu/community/LpAepK",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/11/28/sigmund-freud-project-for-a-scientific-psychology-selection-3-2/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "In this passage Freud suggests that a report of activity in the perceptual neurones might distinguish an external perception from a remembered or imagined event.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/11/28/sigmund-freud-project-for-a-scientific-psychology-selection-3-2/",
+          "locator": "‘The Primary and Secondary Processes in Ψ’, p. 387",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-28T10:12:15",
+          "content_sha256": "bfd61f5235d1a43affbb09a39eabb204efd30f00e5205ee5ca844d215cc13b28",
+          "observed_at": "2026-12-12T00:40:50.740Z",
+          "post_url": "https://stream.syscoi.com/2026/11/28/sigmund-freud-project-for-a-scientific-psychology-selection-3-2/",
+          "original_urls": [
+            "https://www.academia.edu/community/LpAepK",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/11/28/sigmund-freud-project-for-a-scientific-psychology-selection-3-2/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29644,
+      "post_url": "https://stream.syscoi.com/2026/11/28/the-physiocrats-in-our-time-bbc-2013-the-prehistory-of-cybernetics/",
+      "title": "The Physiocrats – In Our Time (BBC, 2013) – the prehistory of cybernetics?",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-28T19:27:45Z",
+      "modified_local": "2026-11-28T14:27:45",
+      "content_sha256": "f4a22c8bf2460be2d9d33080b8849ed21ffb23482abaada9f2402d2d57e8f324",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://stream.syscoi.com/2026/11/28/the-physiocrats-in-our-time-bbc-2013-the-prehistory-of-cybernetics/",
+      "original_urls": [
+        "https://www.bbc.co.uk/programmes/b02x97k6",
+        "https://archive.org/details/tableauoeconomiq00quesuoft",
+        "https://www.marxists.org/reference/subject/economics/quesnay/1759/tableau.htm",
+        "https://www.marxists.org/archive/marx/works/1885-c2/",
+        "https://www.nobelprize.org/uploads/2018/06/leontief-lecture.pdf",
+        "https://doi.org/10.1080/10427710701514745",
+        "https://doi.org/10.3917/cep.071.0011",
+        "https://doi.org/10.1017/S1053837219000506",
+        "https://www.cambridge.org/core/books/abs/inputoutput-analysis/historical-notes-on-the-development-of-leontiefs-inputoutput-analysis/847995959A501C4A551795E9E83EAC09",
+        "https://www.imf.org/en/publications/fandd/issues/2024/03/march-of-the-models-niall-kishtainy"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Benjamin P Taylor"
+      ],
+      "description": "François Quesnay’s economic table shows how the output of one period helps make production possible in the next. Benjamin Taylor pairs a BBC discussion with historical sources and asks how far the comparison with cybernetics holds.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/11/28/the-physiocrats-in-our-time-bbc-2013-the-prehistory-of-cybernetics/",
+          "locator": "‘What makes this interesting in the history of systems thinking?’ and ‘Original sources’",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-28T14:27:45",
+          "content_sha256": "f4a22c8bf2460be2d9d33080b8849ed21ffb23482abaada9f2402d2d57e8f324",
+          "observed_at": "2026-12-12T00:40:50.740Z",
+          "post_url": "https://stream.syscoi.com/2026/11/28/the-physiocrats-in-our-time-bbc-2013-the-prehistory-of-cybernetics/",
+          "original_urls": [
+            "https://www.bbc.co.uk/programmes/b02x97k6",
+            "https://archive.org/details/tableauoeconomiq00quesuoft",
+            "https://www.marxists.org/reference/subject/economics/quesnay/1759/tableau.htm",
+            "https://www.marxists.org/archive/marx/works/1885-c2/",
+            "https://www.nobelprize.org/uploads/2018/06/leontief-lecture.pdf",
+            "https://doi.org/10.1080/10427710701514745",
+            "https://doi.org/10.3917/cep.071.0011",
+            "https://doi.org/10.1017/S1053837219000506",
+            "https://www.cambridge.org/core/books/abs/inputoutput-analysis/historical-notes-on-the-development-of-leontiefs-inputoutput-analysis/847995959A501C4A551795E9E83EAC09",
+            "https://www.imf.org/en/publications/fandd/issues/2024/03/march-of-the-models-niall-kishtainy"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29646,
+      "post_url": "https://stream.syscoi.com/2026/11/29/sigmund-freud-project-for-a-scientific-psychology-selection-3-3/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 3.3",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-29T11:54:07Z",
+      "modified_local": "2026-11-29T07:04:02",
+      "content_sha256": "cc5730063f2636732667785d184a54f129e4e7fc008dabe1f384ba759b495a61",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/11/29/sigmund-freud-project-for-a-scientific-psychology-selection-3-3/",
+      "original_urls": [
+        "https://www.academia.edu/community/lzadpx",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/11/29/sigmund-freud-project-for-a-scientific-psychology-selection-3-3/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "Freud spots a difficulty with his proposed test of reality. A vivid wish might produce the very signal meant to distinguish perception from memory. He asks what part inhibition might play.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/11/29/sigmund-freud-project-for-a-scientific-psychology-selection-3-3/",
+          "locator": "‘The Primary and Secondary Processes in Ψ’, pp. 387–388",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-29T07:04:02",
+          "content_sha256": "cc5730063f2636732667785d184a54f129e4e7fc008dabe1f384ba759b495a61",
+          "observed_at": "2026-12-12T00:40:50.740Z",
+          "post_url": "https://stream.syscoi.com/2026/11/29/sigmund-freud-project-for-a-scientific-psychology-selection-3-3/",
+          "original_urls": [
+            "https://www.academia.edu/community/lzadpx",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/11/29/sigmund-freud-project-for-a-scientific-psychology-selection-3-3/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29656,
+      "post_url": "https://stream.syscoi.com/2026/11/30/sigmund-freud-project-for-a-scientific-psychology-selection-3-4/",
+      "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 3.4",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-30T09:08:04Z",
+      "modified_local": "2026-11-30T04:12:03",
+      "content_sha256": "c68c181f7432ba19922c6657cfbf01857d85387ab277e918d292497276e833fb",
+      "author_id": 10781160,
+      "author_name": "Jon Awbrey",
+      "primary_url": "https://stream.syscoi.com/2026/11/30/sigmund-freud-project-for-a-scientific-psychology-selection-3-4/",
+      "original_urls": [
+        "https://www.academia.edu/community/lK8ZM8",
+        "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+        "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+        "https://stream.syscoi.com/2026/11/30/sigmund-freud-project-for-a-scientific-psychology-selection-3-4/",
+        "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+        "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+        "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Sigmund Freud"
+      ],
+      "description": "Freud speculates that a reflex movement of a sense organ could help direct attention. The proposed signal is a report of the movement back to the rest of the system.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/11/30/sigmund-freud-project-for-a-scientific-psychology-selection-3-4/",
+          "locator": "‘The Primary and Secondary Processes in Ψ’, p. 388",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-30T04:12:03",
+          "content_sha256": "c68c181f7432ba19922c6657cfbf01857d85387ab277e918d292497276e833fb",
+          "observed_at": "2026-12-12T00:40:50.740Z",
+          "post_url": "https://stream.syscoi.com/2026/11/30/sigmund-freud-project-for-a-scientific-psychology-selection-3-4/",
+          "original_urls": [
+            "https://www.academia.edu/community/lK8ZM8",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/11/30/sigmund-freud-project-for-a-scientific-psychology-selection-3-4/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29662,
+      "post_url": "https://stream.syscoi.com/2026/11/30/laws-of-form-two-animated-introductions-taylor-2026/",
+      "title": "Laws of Form: two animated introductions – Taylor (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-30T13:15:00Z",
+      "modified_local": "2026-11-30T08:15:00",
+      "content_sha256": "8c18fb1d299b5a6750a9d72c09e0243e39f3d9669a016afbab7faac8350ca42a",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://stream.syscoi.com/2026/11/30/laws-of-form-two-animated-introductions-taylor-2026/",
+      "original_urls": [
+        "https://youtu.be/1DSx4LpebnE",
+        "https://youtu.be/W8YAk0S49Qc",
+        "https://forma.katachi-jp.com/pdf/1904/19040315.pdf",
+        "https://www.leonconrad.com/lawsofform"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Benjamin P Taylor"
+      ],
+      "description": "Benjamin Taylor’s first film introduces the mark, calling, and crossing. The second follows a classification through a service and asks what re-entry, time, and memory have to do with the observer. Both films are available with English captions.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/11/30/laws-of-form-two-animated-introductions-taylor-2026/",
+          "locator": "Film notes for versions 0.01 and 0.02",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-30T08:15:00",
+          "content_sha256": "8c18fb1d299b5a6750a9d72c09e0243e39f3d9669a016afbab7faac8350ca42a",
+          "observed_at": "2026-12-12T00:40:50.739Z",
+          "post_url": "https://stream.syscoi.com/2026/11/30/laws-of-form-two-animated-introductions-taylor-2026/",
+          "original_urls": [
+            "https://youtu.be/1DSx4LpebnE",
+            "https://youtu.be/W8YAk0S49Qc",
+            "https://forma.katachi-jp.com/pdf/1904/19040315.pdf",
+            "https://www.leonconrad.com/lawsofform"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29664,
+      "post_url": "https://stream.syscoi.com/2026/11/30/stafford-beer-and-the-factory-managed-by-a-pond-five-sources/",
+      "title": "Stafford Beer and the factory managed by a pond – five sources",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-11-30T14:58:49Z",
+      "modified_local": "2026-11-30T09:58:49",
+      "content_sha256": "9fccafd8a6889ed2fd726a03cd75dd3b1756ca1aa60d0fdb27bd3433eeeedf90",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://stream.syscoi.com/2026/11/30/stafford-beer-and-the-factory-managed-by-a-pond-five-sources/",
+      "original_urls": [
+        "https://stream.syscoi.com/2019/01/08/filtered-for-water-in-history-22-jan-2018-at-interconnected-stafford-beers-t-u-and-v-machines-and-the-factory-managed-by-a-pond/",
+        "https://interconnected.org/home/2018/01/22/filtered",
+        "https://sts.au.dk/fileadmin/sts/publications/working_papers/Pickering_-_Science_of_the_Unknowable.pdf",
+        "https://lo2.org/pdf/people/heinz_von_foerster/principles_of_self-organization.pdf",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D45F7F73D6BF094F372BF7DC0CBF9292/S1479244324000076a.pdf/spontaneity_and_control_friedrich_hayek_stafford_beer_and_the_principles_of_selforganization.pdf"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Benjamin P Taylor"
+      ],
+      "description": "Stafford Beer experimented with using pond life to control a factory. These five sources distinguish his work with iron filings from the later tank experiment and explain how far he got. No pond ran a factory.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://stream.syscoi.com/2026/11/30/stafford-beer-and-the-factory-managed-by-a-pond-five-sources/",
+          "locator": "Five sources and the concluding distinction between the experiments",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-11-30T09:58:49",
+          "content_sha256": "9fccafd8a6889ed2fd726a03cd75dd3b1756ca1aa60d0fdb27bd3433eeeedf90",
+          "observed_at": "2026-12-12T00:40:50.739Z",
+          "post_url": "https://stream.syscoi.com/2026/11/30/stafford-beer-and-the-factory-managed-by-a-pond-five-sources/",
+          "original_urls": [
+            "https://stream.syscoi.com/2019/01/08/filtered-for-water-in-history-22-jan-2018-at-interconnected-stafford-beers-t-u-and-v-machines-and-the-factory-managed-by-a-pond/",
+            "https://interconnected.org/home/2018/01/22/filtered",
+            "https://sts.au.dk/fileadmin/sts/publications/working_papers/Pickering_-_Science_of_the_Unknowable.pdf",
+            "https://lo2.org/pdf/people/heinz_von_foerster/principles_of_self-organization.pdf",
+            "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D45F7F73D6BF094F372BF7DC0CBF9292/S1479244324000076a.pdf/spontaneity_and_control_friedrich_hayek_stafford_beer_and_the_principles_of_selforganization.pdf"
+          ]
+        }
+      ]
+    },
+    {
       "post_id": 29665,
       "post_url": "https://stream.syscoi.com/2026/12/01/mental-models-context-and-regulation-taylor-2026/",
       "title": "Mental models, context, and regulation – Taylor (2026)",
@@ -2395,7 +3386,7 @@
       "password_protected": false,
       "published_gmt": "2026-12-01T07:45:00Z",
       "modified_local": "2026-11-30T16:57:28",
-      "content_sha256": "ed6c18911229a0a93bc670301fa59ea3d8b8fd22ae904b64773eb92176d32acc",
+      "content_sha256": "53a46f2ec797cb73daa705c00b9aa3756c652a22f80e5f167c5cf47f7f18b2f5",
       "author_id": 1379014,
       "author_name": "Benjamin P Taylor",
       "primary_url": "https://stream.syscoi.com/2026/12/01/mental-models-context-and-regulation-taylor-2026/",
@@ -2425,6 +3416,16 @@
           "original_urls": [
             "https://syscoi.wordpress.com/wp-content/uploads/2026/11/2026-11-25-the-mental-model-for-mental-models-v0.02-bt.pdf",
             "https://syscoi.wordpress.com/wp-content/uploads/2026/11/2026-11-25-mental-models-context-and-regulation-v0.16-bt.pdf"
+          ]
+        },
+        {
+          "modified_local": "2026-11-30T16:57:28",
+          "content_sha256": "53a46f2ec797cb73daa705c00b9aa3756c652a22f80e5f167c5cf47f7f18b2f5",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/12/01/mental-models-context-and-regulation-taylor-2026/",
+          "original_urls": [
+            "https://stream.syscoi.com/wp-content/uploads/2026/11/2026-11-25-the-mental-model-for-mental-models-v0.02-bt.pdf",
+            "https://stream.syscoi.com/wp-content/uploads/2026/11/2026-11-25-mental-models-context-and-regulation-v0.16-bt.pdf"
           ]
         }
       ]
@@ -2581,7 +3582,7 @@
       "password_protected": false,
       "published_gmt": "2026-12-02T22:48:17Z",
       "modified_local": "2026-12-02T17:48:17",
-      "content_sha256": "35bb4c7723c8cc0ba2aaa012b96b345e963a03fa81a06e5dae44ff6b05765ccc",
+      "content_sha256": "d04c21521a4ef6bc5a440db3570a93d089551a51b79e7d15402f639a3d9bc57f",
       "author_id": 1379014,
       "author_name": "Benjamin P Taylor",
       "primary_url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
@@ -2613,6 +3614,17 @@
           "post_url": "https://stream.syscoi.com/2026/12/02/recognising-oshry-human-systems-practice-proposal-for-the-scio-competency-framework-taylor-2026/",
           "original_urls": [
             "https://syscoi.wordpress.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
+            "https://stream.syscoi.com/2025/05/21/what-lies-beneath-oshry-2025/",
+            "https://transduction.systems/entries/person_barry_oshry/"
+          ]
+        },
+        {
+          "modified_local": "2026-12-02T17:48:17",
+          "content_sha256": "d04c21521a4ef6bc5a440db3570a93d089551a51b79e7d15402f639a3d9bc57f",
+          "observed_at": "2026-12-12T00:45:11.361Z",
+          "post_url": "https://stream.syscoi.com/2026/12/02/recognising-oshry-human-systems-practice-proposal-for-the-scio-competency-framework-taylor-2026/",
+          "original_urls": [
+            "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
             "https://stream.syscoi.com/2025/05/21/what-lies-beneath-oshry-2025/",
             "https://transduction.systems/entries/person_barry_oshry/"
           ]
@@ -2731,7 +3743,7 @@
       "password_protected": false,
       "published_gmt": "2026-12-05T20:08:27Z",
       "modified_local": "2026-12-05T15:08:27",
-      "content_sha256": "be1a1894d62ce74afb1e6d8c74373bb137422f0e6d7f60836dee8d8c1491f2dc",
+      "content_sha256": "2bbefb5bb3fd4ae160a14ab9042838c555e22184e5c8a946954aad93cfe80f3c",
       "author_id": 1379014,
       "author_name": "Benjamin P Taylor",
       "primary_url": "https://www.youtube.com/watch?v=nqBBNjkAlXM",
@@ -2757,6 +3769,15 @@
           "modified_local": "2026-12-05T15:08:27",
           "content_sha256": "be1a1894d62ce74afb1e6d8c74373bb137422f0e6d7f60836dee8d8c1491f2dc",
           "observed_at": "2026-12-07T14:38:16.807Z",
+          "post_url": "https://stream.syscoi.com/2026/12/05/stafford-beer-song-official-video-everything-is-great-carsie-blanton-and-burning-hell-official-2026/",
+          "original_urls": [
+            "https://www.youtube.com/watch?v=nqBBNjkAlXM"
+          ]
+        },
+        {
+          "modified_local": "2026-12-05T15:08:27",
+          "content_sha256": "2bbefb5bb3fd4ae160a14ab9042838c555e22184e5c8a946954aad93cfe80f3c",
+          "observed_at": "2026-12-12T00:45:11.361Z",
           "post_url": "https://stream.syscoi.com/2026/12/05/stafford-beer-song-official-video-everything-is-great-carsie-blanton-and-burning-hell-official-2026/",
           "original_urls": [
             "https://www.youtube.com/watch?v=nqBBNjkAlXM"
