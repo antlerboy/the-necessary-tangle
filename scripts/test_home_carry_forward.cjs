@@ -88,6 +88,92 @@ async function main() {
     report.checks.push({ width, actualAnimatedFrames: true, animatedReloads: 3, click: true, keyboard: true, fullScreenAndEscape: true, countsImmediatelyBelowHeading: true, reducedMotion: true, overflow: false });
     await context.close();
   }
+  for (const width of [1440, 390, 320]) {
+    const context = await browser.newContext({viewport:{width,height:900}, hasTouch:width < 600, reducedMotion:'reduce'});
+    const page = await context.newPage();
+    const errors = [];
+    page.on('pageerror', e => errors.push(e.message));
+    page.setDefaultTimeout(10000);
+    const activate = link => width < 600 ? link.tap() : link.click();
+    const checkWidth = async () => assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth+2), 'Overflow at ' + width + ' on ' + page.url());
+    await page.goto(base + '/?motion=off');
+    await page.locator('#view-home.active #heroSearch').waitFor();
+    const count = await page.locator('a:visible').count();
+    console.log('Homepage links at ' + width + ': ' + count);
+    assert(count <= 20, 'Check for new homepage lists or appended panels');
+    assert.equal(await page.locator('#view-home a').count(), 6);
+    await checkWidth();
+    await activate(page.locator('.main-nav > [data-view=reading]'));
+    for (const topic of ['ideas','change','people','collections','starts','community']) {
+      await activate(page.locator('[data-topic="'+topic+'"]'));
+      await page.locator('[data-shelf="'+topic+'"] a').first().waitFor();
+      await checkWidth();
+    }
+    await activate(page.locator('.main-nav > [data-view=map]'));
+    const first = page.locator('#directMap .destination').first();
+    await first.waitFor();
+    await checkWidth();
+    await page.screenshot({path:path.join(output, 'connections-' + width + '.png')});
+    assert.equal(await page.locator('#mapDepth').inputValue(),'1');
+    // A native select can cut off its label without overflowing the page.
+    const scaleFits = await page.locator('#mapDepth').evaluate(select => {
+      const style = getComputedStyle(select);
+      const ctx = document.createElement('canvas').getContext('2d');
+      ctx.font = [style.fontWeight, style.fontSize, style.fontFamily].join(' ');
+      const space = select.clientWidth - parseFloat(style.paddingLeft) - Math.max(24, parseFloat(style.paddingRight));
+      return ctx.measureText(select.selectedOptions[0].textContent).width <= space;
+    });
+    assert(scaleFits, 'Direct connections label is cut off at ' + width);
+    assert((await page.locator('#directMap .destination').count()) <= 6);
+    const expected = new URLSearchParams((await first.getAttribute('href')).slice(1)).get('focus');
+    await activate(first);
+    await page.waitForURL(url => new URLSearchParams(url.hash.slice(1)).get('focus') === expected);
+    await page.waitForFunction(id => document.querySelector('#directMap h2 a')?.hash.includes('id='+id), expected);
+    await page.goBack();
+    await page.waitForFunction(() => document.querySelector('#directMap h2 a')?.hash.includes('person_w_ross_ashby'));
+    const line = page.locator('#directMap .thread').first();
+    const edge = new URLSearchParams((await line.getAttribute('href')).slice(1)).get('edge');
+    await activate(line.locator('.line'));
+    await page.locator('#returnToMap').waitFor();
+    assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('edge'), edge);
+    assert((await page.locator('#mapInspector').innerText()).includes('Claim-level locator'));
+    await checkWidth();
+    await page.reload();
+    await page.locator('#returnToMap').click();
+    await first.focus();
+    await page.keyboard.press('Enter');
+    await page.waitForURL(url => new URLSearchParams(url.hash.slice(1)).get('focus') === expected);
+    await page.goto(base + '/?motion=off#view=map&focus=concept_feedback&depth=1&display=graph');
+    await activate(page.getByRole('link', {name:'Next connections', exact:true}));
+    await page.getByRole('link', {name:'Previous connections', exact:true}).waitFor();
+    await checkWidth();
+    assert.deepEqual(errors, []);
+    report.checks.push({width, visibleLinks:count, directMap:true, scaleFits, readingTopics:6, evidenceReload:true, input:width < 600 ? 'touch' : 'mouse'});
+    await context.close();
+  }
+  // A second-ring point used to take the click in the middle of this name.
+  const rings = await browser.newContext({viewport:{width:1363,height:936},reducedMotion:'reduce'});
+  const graph = await rings.newPage();
+  await graph.goto(base + '/?motion=off#view=map&focus=concept_viability&layer=substantive&depth=all&display=graph');
+  await graph.locator('#graphNodes .graph-node-group.selected[data-id="concept_viability"]').waitFor();
+  await graph.locator('#mapDepth').selectOption('2');
+  const name = graph.locator('#graphSvg [data-id="person_ivo_velitchkov"] tspan').first();
+  await name.waitFor();
+  await graph.locator('#graphSvg').scrollIntoViewIfNeeded();
+  await graph.screenshot({path:path.join(output,'two-steps.png')});
+  const clear = await name.evaluate(el => {
+    const box = el.getBoundingClientRect();
+    return [...document.querySelectorAll('#graphNodes .graph-node')].every(dot => {
+      const b = dot.getBoundingClientRect();
+      return b.right <= box.left || b.left >= box.right || b.bottom <= box.top || b.top >= box.bottom;
+    });
+  });
+  assert(clear, 'Another node covers the Ivo Velitchkov label');
+  await name.click({timeout:5000});
+  await graph.waitForURL(url => new URLSearchParams(url.hash.slice(1)).get('focus') === 'person_ivo_velitchkov');
+  assert.equal(await graph.locator('#mapSearch').inputValue(),'Ivo Velitchkov');
+  report.checks.push({twoStepLabelClear:true, selectedByName:'Ivo Velitchkov'});
+  await rings.close();
   const plain = await browser.newContext({ javaScriptEnabled: false });
   const page = await plain.newPage();
   await page.goto(base + '/');

@@ -208,6 +208,7 @@ def release_outputs(data, packet):
     update = DOCS / packet['release_route'].strip('/')
     update.mkdir(parents=True, exist_ok=True)
     body = '<p>Release 0.48 · 12 December 2026</p><p>' + escape(summary) + '</p>'
+    body += '<p>' + link(packet['route'], 'Read the whole collection') + '</p>'
     body += '<h2>New and revised readings</h2>'
     for k in packet['delta_posts']:
         r = posts[k]
@@ -239,7 +240,7 @@ def release_outputs(data, packet):
     home.write_text(re.sub(pattern, '<div class="metrics" id="homeMetrics" aria-label="Atlas counts">' + cells + '</div>', text, count=1, flags=re.S), encoding='utf-8')
     changelog = ROOT / 'CHANGELOG.md'
     text = changelog.read_text(encoding='utf-8')
-    if not re.search(r'^## 0\.47 [–—] ', text, re.M):
+    if not re.search(r'^## 0\.48 [–—] ', text, re.M):
         text = text.replace('# Changelog\n', '# Changelog\n\n## 0.48 – 12 December 2026\n\n' + summary + '\n', 1)
     changelog.write_text(text, encoding='utf-8')
     citation = ROOT / 'CITATION.cff'
