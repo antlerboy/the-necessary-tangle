@@ -49,3 +49,7 @@ The original source stage follows the 0.41 checks. The relationship stage follow
 ## 0.48 continuation stage
 
 The 0.47 manifest and editorial packet are frozen in `sources/syscoi/releases/0.47/`. Their historical source and relationship validations run before the 0.48 stage. The current manifest is extended with the two observed post versions; the current packet adds the located recoveries of four earlier reading leads. A release candidate must pass both historical and current gates, including the current graph and reading links. The outstanding FedCSIS call is a discovery notice until a substantive session or paper can be read.
+
+### 0.49 source revision (13 December 2026)
+
+The 0.48 manifest and relationship packet are frozen in `sources/syscoi/releases/0.48/` for historical validation. The reversible 0.49 stage accepts only the re-observation of post 29797, preserving the earlier version, atlas identity, edge, locator and review state. The current source and evidence hashes must agree; no new graph connection or editorial acceptance is implied.

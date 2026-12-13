@@ -1,8 +1,8 @@
 {
-  "release": "0.48",
-  "title": "SysCoI readings: recovering the argument and the evidence",
+  "release": "0.49",
+  "title": "SysCoI source revision: Freud on secondary processes",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-12-syscoi-recovery/",
+  "release_route": "/updates/2026-12-13-syscoi-revision/",
   "cohort": [
     27809,
     29596,
@@ -435,7 +435,7 @@
     },
     {
       "post_id": 29797,
-      "content_sha256": "bf2f364db3dbc33fbb053e66e2593b2e3731a542df99032af55f21133135c108",
+      "content_sha256": "cba05f92fdff6466f6274de6434a423535a7213626b4ab920a429a46af87ffd9",
       "atlas_id": "publication_freud_project_1895"
     },
     {
@@ -3889,8 +3889,7 @@
     }
   ],
   "delta_posts": [
-    29797,
-    28337
+    29797
   ],
   "legacy_review": [
     {
