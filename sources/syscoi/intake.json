@@ -4290,8 +4290,8 @@
       "post_url": "https://stream.syscoi.com/2026/12/12/sigmund-freud-project-for-a-scientific-psychology-selection-6-4/",
       "title": "Sigmund Freud • Project for a Scientific Psychology • Selection 6.4",
       "published_gmt": "2026-12-12T13:38:50Z",
-      "modified_local": "2026-12-12T08:38:50",
-      "content_sha256": "bf2f364db3dbc33fbb053e66e2593b2e3731a542df99032af55f21133135c108",
+      "modified_local": "2026-12-13T06:30:43",
+      "content_sha256": "cba05f92fdff6466f6274de6434a423535a7213626b4ab920a429a46af87ffd9",
       "author_id": 10781160,
       "author_name": "Jon Awbrey",
       "source_authors": [
@@ -4302,7 +4302,7 @@
         "https://www.academia.edu/community/VDenDr",
         "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
         "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
-        "https://stream.syscoi.com/2026/12/11/sigmund-freud-project-for-a-scientific-psychology-selection-6-3/",
+        "https://stream.syscoi.com/2026/12/12/sigmund-freud-project-for-a-scientific-psychology-selection-6-4/",
         "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
         "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
         "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
@@ -4316,7 +4316,7 @@
         {
           "url": "https://stream.syscoi.com/2026/12/12/sigmund-freud-project-for-a-scientific-psychology-selection-6-4/",
           "locator": "‘Thought and Reality’ (continued), 1954 English translation, p. 396, paragraphs 2–4",
-          "checked_at": "2026-12-12"
+          "checked_at": "2026-12-13"
         }
       ],
       "versions": [
@@ -4330,6 +4330,21 @@
             "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
             "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
             "https://stream.syscoi.com/2026/12/11/sigmund-freud-project-for-a-scientific-psychology-selection-6-3/",
+            "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
+            "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
+            "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
+          ]
+        },
+        {
+          "modified_local": "2026-12-13T06:30:43",
+          "content_sha256": "cba05f92fdff6466f6274de6434a423535a7213626b4ab920a429a46af87ffd9",
+          "observed_at": "2026-12-13T12:53:00Z",
+          "post_url": "https://stream.syscoi.com/2026/12/12/sigmund-freud-project-for-a-scientific-psychology-selection-6-4/",
+          "original_urls": [
+            "https://www.academia.edu/community/VDenDr",
+            "https://groups.google.com/g/cybcom/c/QBQkJYRO80Q",
+            "https://groups.io/g/lawsofform/topic/sigmund_freud_project_for/122367984",
+            "https://stream.syscoi.com/2026/12/12/sigmund-freud-project-for-a-scientific-psychology-selection-6-4/",
             "https://www.researchgate.net/post/Sigmund_Freud_Project_for_a_Scientific_Psychology",
             "https://groups.google.com/g/structural-modeling/c/jG7D_YnkBVw",
             "https://groups.google.com/g/syssciwg/c/Ws8xyhMJX5Y"
