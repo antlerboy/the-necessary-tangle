@@ -1,8 +1,8 @@
 {
-  "release": "0.47",
-  "title": "What can you change from here?",
+  "release": "0.48",
+  "title": "SysCoI readings: recovering the argument and the evidence",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-12-syscoi/",
+  "release_route": "/updates/2026-12-12-syscoi-recovery/",
   "cohort": [
     27809,
     29596,
@@ -432,6 +432,16 @@
       "post_id": 29724,
       "content_sha256": "e681b82cf3f849a3ef957379fd9630e659c7a47180a18682bb14686f81fb56ac",
       "atlas_id": "publication_syscoi_post_29724"
+    },
+    {
+      "post_id": 29797,
+      "content_sha256": "bf2f364db3dbc33fbb053e66e2593b2e3731a542df99032af55f21133135c108",
+      "atlas_id": "publication_freud_project_1895"
+    },
+    {
+      "post_id": 28337,
+      "content_sha256": "fd376a1f2b1914c8f9bc7b6ab14968e289de5c452a836059781ee45c9717fb40",
+      "atlas_id": "publication_necessary_tangle_announcement"
     }
   ],
   "nodes": [
@@ -794,6 +804,12 @@
       "label": "What is a pattern language? Start at the entrance",
       "description": "A bend in the path can give you time to arrive home. What would it do to a market stall? Benjamin Taylor follows David Ing back to Christopher Alexander and his co-authors to see when a pattern applies and how using one changes the choices you have left.",
       "entity_type": "publication"
+    },
+    {
+      "id": "publication_necessary_tangle_announcement",
+      "label": "Announcing The Necessary Tangle (2026)",
+      "entity_type": "publication",
+      "description": "Benjamin P Taylor’s August 2026 announcement, updated in October and December, explains the atlas’s typed evidence relationships, its critique of undifferentiated intellectual family trees, and its reading routes through practical examples."
     }
   ],
   "edges": [
@@ -3726,6 +3742,196 @@
           "url": "https://loveandphilosophy.buzzsprout.com/2229994/episodes/18857873-focusing-on-care-field-notes-from-love-and-philosophy"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29797_inhibition_48",
+      "source": "publication_freud_project_1895",
+      "target": "concept_inhibition_freud",
+      "relation_type": "explains",
+      "plain_phrase": "describes a further quantitative consequence of inhibition in",
+      "scope_conditions": "Lateral cathexis alters previously operative facilitations, leaving only a fraction of the quantity to follow them; Freud proposes a secondary process with smaller quantities. This is internal to the 1895 speculative model, not empirical neural regulation.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29797,
+          "locator": "‘Thought and Reality’ (continued), 1954 English translation, p. 396, paragraphs 2–4",
+          "url": "https://stream.syscoi.com/2026/12/12/sigmund-freud-project-for-a-scientific-psychology-selection-6-4/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28337_tangle_purpose_48",
+      "source": "publication_necessary_tangle_announcement",
+      "target": "corpus_necessary_tangle",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "explains the design of",
+      "scope_conditions": "Taylor distinguishes logical antecedents, historical precursors, documented influence and other relation types; the December examples show how the same atlas lets readers move from a practical question to located evidence. This is the curator’s design account, not independent evaluation.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 28337,
+          "locator": "12 December 2026 opening two paragraphs; August launch paragraphs beginning ‘The key difference’ and ‘The eventual ambition’",
+          "url": "https://stream.syscoi.com/2026/08/10/announcing-the-necessary-tangle-a-living-evidence-atlas-of-systems-cybernetics-complexity/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28337_ing_48",
+      "source": "publication_necessary_tangle_announcement",
+      "target": "person_david_ing",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "credits a practitioner-constellation idea to",
+      "scope_conditions": "In the August launch paragraph Taylor explicitly credits Ing with the idea that constellations around practitioners matter; this is Taylor’s attribution, not independent evidence of the original wording or a general historical lineage.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 28337,
+          "locator": "August launch paragraph beginning ‘I’ve been wanting for years’",
+          "url": "https://stream.syscoi.com/2026/08/10/announcing-the-necessary-tangle-a-living-evidence-atlas-of-systems-cybernetics-complexity/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28846_cumulative_learning_48",
+      "source": "publication_syscoi_post_28846",
+      "target": "practice_organizational_learning",
+      "relation_type": "proposes_condition_for",
+      "plain_phrase": "questions the incentives for cumulative",
+      "scope_conditions": "Craven argues that rewarding novelty and branded frameworks rather than maintenance and cumulative testing obstructs shared learning. His incentive explanation is commentary on the Gates et al. scoping review, not a causal result of that study.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 28846,
+          "locator": "Luke Craven’s post, paragraphs discussing Emily Gates and colleagues’ review and the incentives for new frameworks",
+          "url": "https://www.linkedin.com/posts/lukecraven_it-turns-out-systems-change-people-love-a-share-7508018582304337920-5rLM/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_28850_assumptions_48",
+      "source": "publication_syscoi_post_28850",
+      "target": "concept_double_loop_learning",
+      "relation_type": "illustrates",
+      "plain_phrase": "offers a case to compare with",
+      "scope_conditions": "McAra’s steel mill training example involves discovering previously unnoticed assumptions, and he describes improvements eroding as prevailing assumptions return. The comparison concerns revisiting governing assumptions rather than merely improving actions; it does not assert that he adopted Argyris and Schön’s theory.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 28850,
+          "locator": "‘Acquiring it’, ‘Appreciation for systems’, ‘But … !’",
+          "url": "https://davidmcara.substack.com/p/systems-thinking"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29033_csh_48",
+      "source": "publication_syscoi_post_29033",
+      "target": "method_or_methodology_critical_systems_heuristics_csh",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "describes learning to question boundary judgements through",
+      "scope_conditions": "Bryan reports that CSH changed how he asked what counted as relevant and whose perspectives mattered. He treats this as a resource for judgement rather than an answer supplied by a method.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29033,
+          "locator": "‘From Understanding Situations to Practising Within Them’ opening paragraph",
+          "url": "https://gradientdissident.substack.com/p/article-9-beyond-frameworks-becoming"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29033_ison_48",
+      "source": "publication_syscoi_post_29033",
+      "target": "person_ray_ison",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "describes a practical use of the Juggler attributed to",
+      "scope_conditions": "Bryan attributes the Juggler isophor to Ray Ison and explains its relevance to continuously balancing enquiry, learning, reflection and action as a situation changes. This is his account of practice, not evidence of a universally effective method.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29033,
+          "locator": "‘Heuristics for Practice’, paragraphs on PFMS and the Juggler",
+          "url": "https://gradientdissident.substack.com/p/article-9-beyond-frameworks-becoming"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29283_wiener_48",
+      "source": "publication_syscoi_post_29283",
+      "target": "publication_early_wiener_human",
+      "relation_type": "cites",
+      "plain_phrase": "reports Manion’s reference to",
+      "scope_conditions": "Sean Manion, as quoted by Bizouati-Kennedy, refers to Wiener’s 1950 book when discussing surveillance. The citation is documented in the article; it does not establish that Wiener anticipated the particular capabilities or impacts of contemporary agents.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29283,
+          "locator": "‘You Can’t Contest What You Can’t See’, last two paragraphs",
+          "url": "https://theindex.site/ai-agents-gone-wild-and-the-dangers-of-inference/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29283_observer_48",
+      "source": "publication_syscoi_post_29283",
+      "target": "concept_observer",
+      "relation_type": "illustrates",
+      "plain_phrase": "poses a governance question about the",
+      "scope_conditions": "The article asks who can inspect the observer’s inferences and actions, including the grounds and authority for consequential decisions. This is an editorial comparison with the observer’s role, not a claim that the article derives from second-order cybernetics.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29283,
+          "locator": "‘You Can’t Contest What You Can’t See’, Hartstone’s proposed contestability rule and question about witnessing the witness",
+          "url": "https://theindex.site/ai-agents-gone-wild-and-the-dangers-of-inference/"
+        }
+      ]
+    }
+  ],
+  "delta_posts": [
+    29797,
+    28337
+  ],
+  "legacy_review": [
+    {
+      "post_id": 28846,
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "atlas_id": "publication_syscoi_post_28846",
+      "url": "https://www.linkedin.com/posts/lukecraven_it-turns-out-systems-change-people-love-a-share-7508018582304337920-5rLM/",
+      "locator": "Luke Craven’s post, paragraphs discussing Emily Gates and colleagues’ review and the incentives for new frameworks",
+      "note": "Recovered the commentary; the distinct paper is https://doi.org/10.1002/sres.70121, especially sections 4.2, 5.3 and 6.1. The incentive mechanism is Craven’s argument, not a causal finding from the review."
+    },
+    {
+      "post_id": 28850,
+      "content_sha256": "bfedf6adc2850347f4d857e59df08208199b296919636e5f46d492805bdbc3e3",
+      "atlas_id": "publication_syscoi_post_28850",
+      "url": "https://davidmcara.substack.com/p/systems-thinking",
+      "locator": "‘Acquiring it’, ‘Appreciation for systems’, ‘But … !’",
+      "note": "David McAra describes uncovering assumptions in a steel rolling mill exercise and subsequent erosion of changes when the prevailing culture reinstates those assumptions. His closing note attributes the Strategic Business Analysis course to Goldratt’s Theory of Constraints; the comparison below does not imply descent from another learning theory."
+    },
+    {
+      "post_id": 29033,
+      "content_sha256": "d3b613e32be0dc6c09ee813015fd2f2597e188761d0a84647d9975ffd6819550",
+      "atlas_id": "publication_syscoi_post_29033",
+      "url": "https://gradientdissident.substack.com/p/article-9-beyond-frameworks-becoming",
+      "locator": "‘From Understanding Situations to Practising Within Them’; ‘Heuristics for Practice’; ‘Taking Responsibility for Practice’",
+      "note": "Daniel Bryan explicitly relates CSH to boundary judgement and Ison’s Juggler to maintaining a changing balance of enquiry, reflection, learning and action."
+    },
+    {
+      "post_id": 29283,
+      "content_sha256": "a31cc3c62d62dc020ac51bcff08f7c7a43a8ae487d4d9f592d77e246e24e3911",
+      "atlas_id": "publication_syscoi_post_29283",
+      "url": "https://theindex.site/ai-agents-gone-wild-and-the-dangers-of-inference/",
+      "locator": "‘You Can’t Contest What You Can’t See’, concluding paragraphs",
+      "note": "Yaёl Bizouati-Kennedy reports Sean Manion’s explicit citation of Wiener and a separate argument for inspectable, contestable inference and authority. The source reports opinions and hypothetical examples, not measured harm."
+    },
+    {
+      "post_id": 29134,
+      "content_sha256": "6ee7979899d95ba9b4c235c0a1a1fe86abd0f22dafec203e6081ea6b99ab0c76",
+      "atlas_id": "publication_syscoi_post_29134",
+      "url": "https://2027.fedcsis.org/node/74",
+      "locator": "Official call for thematic sessions; proposal requirements and submission deadline",
+      "pending": "The proposal deadline has passed. The call establishes an invitation and required scope, not the substance of an accepted paper. Check https://2027.fedcsis.org/thematic and the programme when published for an actual session account or paper."
     }
   ]
 }

@@ -6,6 +6,10 @@ The homepage introduces the atlas and offers lookup and one example. Reading gro
 
 The final reader projection runs after the historical build stages. New topic selections belong in Reading. Check the final interface with scripts/test_home_carry_forward.cjs, including actual pointer and touch activation and the previous logo and count requirements. Keep the source register and atlas integration checks in place. No research edition change, new attribution, or new editorial acceptance is implied. The wider coverage and review requests in issue 2 remain open.
 
+## 0.48 candidate – source and evidence recovery, 12 December 2026
+
+Two current post versions and four earlier reading leads have source-located candidate connections. The previous 0.47 packet is frozen. The FedCSIS call remains pending substantive session evidence. The candidate preserves the 12 December reader navigation and two-step map corrections. Validation and actual publication are separate.
+
 ## SysCoI integration, release 0.47, 12 December 2026
 
 The 22 additions were registered by the source stage with no graph changes. This release attaches each to located evidence. The same check covers the continuous register and the 7, 18, and 24 October lists, with overlapping IDs reconciled. The generated audit distinguishes earlier links, repairs, other reading routes, and readings still needed. Editorial comparisons remain candidates. This addresses the request in issue 2 to use sources to make specific connections. Wider research, independent review, and source-owner decisions remain open. Publish and verify the live commit separately.

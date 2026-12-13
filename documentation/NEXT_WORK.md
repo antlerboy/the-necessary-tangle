@@ -1,5 +1,9 @@
 # Next work
 
+## SysCoI 0.48 reconciliation
+
+Complete the existing release candidate with the current reader navigation preserved, a direct link to the advertised collection, the frozen historical inputs, and exact-head validation and public verification. No broader corpus or navigation redesign is authorised by this packet.
+
 ## Finding a way through the atlas, 12 December 2026
 
 The reader should be able to tell what the atlas is, look up an entry, follow a connection, and check its evidence without first choosing from the accumulated release notices. Separate reading by question from searching the atlas. Start the map with direct connections. Keep full graphs, filters, paths, old destinations, and the original data. This interface change carries the current research edition forward. It makes no editorial decisions on open research or pending source batches.

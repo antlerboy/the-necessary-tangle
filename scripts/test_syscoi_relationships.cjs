@@ -77,6 +77,17 @@ module.exports = async function checkConnections(base, page, context, width, con
           v.locator === p.locator && v.url === p.url), e.id);
       }
     }
+    const observations = new Map(observed_posts.map(p => [p.post_id, p]));
+    for (const post of intake.posts) {
+      assert.equal(observations.get(post.post_id).content_sha256, post.content_sha256);
+      if (!post.atlas_id) continue;
+      await page.goto(base + '/#view=item&id=' + post.atlas_id);
+      await page.locator('#drawerBody a[href="/library/syscoi/#post-' + post.post_id + '"]').first().waitFor({state:'attached'});
+      for (const id of post.edge_ids) {
+        const e = edges.get(id);
+        assert.ok(JSON.parse(e.evidence_ids).some(v => evidence.get(v).source_id === 'src_syscoi_post_' + post.post_id && evidence.get(v).content_hash === post.content_sha256));
+      }
+    }
     console.log('Checked all SysCoI public links and evidence', audit.counts,
                 audit.cohort_edge_count, intake.graph_edges_added, intake.atlas_nodes_added);
   }

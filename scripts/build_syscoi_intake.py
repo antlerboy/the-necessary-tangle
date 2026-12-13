@@ -7,6 +7,7 @@ It adds no atlas nodes, profiles, claims, evidence, or conceptual relationships.
 from __future__ import annotations
 
 import copy
+import os
 import hashlib
 import html
 import json
@@ -16,7 +17,7 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / 'sources/syscoi/intake.json'
+MANIFEST = Path(os.environ.get('SYSCOI_INTAKE_MANIFEST', str(ROOT / 'sources/syscoi/intake.json')))
 OWNER = 'syscoi_continuous_intake'
 MARKER = 'syscoi-continuous-intake'
 PROTECTED = ('nodes', 'edges', 'profiles', 'claims', 'evidence', 'journeys', 'canonical_redirects')
