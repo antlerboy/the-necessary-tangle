@@ -34,12 +34,12 @@ test('sitemap addition preserves existing routes and rejects duplicate or malfor
 test('build and validation run the extension after existing generators', () => {
   const make = fs.readFileSync(path.join(root, 'Makefile'), 'utf8').replaceAll('\r\n', '\n');
   const build = make.match(/^build:([^\n]*)\n([^\n]*)/m);
-  assert.ok(build && build[1].trimEnd().endsWith('apply-modelling-depth-46 apply-syscoi-relationships apply-syscoi-recovery-48 apply-syscoi-revision-49'));
+  assert.ok(build && build[1].trimEnd().endsWith('apply-modelling-depth-46 apply-syscoi-relationships apply-syscoi-recovery-48 apply-syscoi-revision-49 apply-syscoi-intake-50'));
   assert.equal(build[2], '\t$(MAKE) apply-method-choice');
   assert.ok(make.includes('\t$(MAKE) apply-method-choice\n\t$(MAKE) reader-navigation'));
   assert.ok(make.includes('python3 scripts/validate_modelling_depth_46.py'), 'Preserve the upstream 0.46 gate');
   const validate = make.slice(make.indexOf('\nvalidate: build-base'), make.indexOf('\napply-missing-entry-reports:'));
-  const order = ['python3 scripts/validate_modelling_depth_46.py', '$(MAKE) apply-syscoi-relationships', 'python3 scripts/validate_syscoi_relationships.py', '$(MAKE) apply-syscoi-recovery-48', 'python3 scripts/validate_syscoi_recovery_48.py', '$(MAKE) apply-syscoi-revision-49', 'python3 scripts/validate_syscoi_revision_49.py', '$(MAKE) reader-navigation', '$(MAKE) validate-method-choice'];
+  const order = ['python3 scripts/validate_modelling_depth_46.py', '$(MAKE) apply-syscoi-relationships', 'python3 scripts/validate_syscoi_relationships.py', '$(MAKE) apply-syscoi-recovery-48', 'python3 scripts/validate_syscoi_recovery_48.py', '$(MAKE) apply-syscoi-revision-49', 'python3 scripts/validate_syscoi_revision_49.py', '$(MAKE) apply-syscoi-intake-50', 'python3 scripts/validate_syscoi_intake_50.py', '$(MAKE) reader-navigation', '$(MAKE) validate-method-choice'];
   assert.ok(order.every((step, i) => validate.includes(step) && (!i || validate.indexOf(order[i - 1]) < validate.indexOf(step))));
   assert.ok(validate.trimEnd().endsWith('$(MAKE) validate-method-choice'));
   assert.ok(make.includes('apply-method-choice:\n\tnode scripts/build_method_choice.mjs'));
