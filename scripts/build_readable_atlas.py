@@ -329,14 +329,14 @@ def main():
         assert app.count(anchor) == 1
         app = app.replace(anchor, anchor + '''
     const reading = DATA.syscoi_intake?.posts?.find(p => p.source_id === evidence.source_id);
-    const passage = ['syscoi_relationships_47', 'syscoi_recovery_48'].includes(evidence.connection_pass) && evidence.url
+    const passage = evidence.evidence_type === 'located_public_reading' && String(evidence.source_id || '').startsWith('src_syscoi_post_') && evidence.url
       ? `<p class="syscoi-passage-link"><a href="${esc(evidence.url)}">Open the source</a>${reading ? ` · <a href="/library/syscoi/#post-${esc(reading.post_id)}">Read the passage notes</a>` : ''}</p>`
       : '';''', 1)
         locator = "<p><strong>${esc(evidence.locator || 'Evidence record')}</strong></p>"
         assert locator in app
         app = app.replace(locator, locator + '${passage}', 1)
     # Carry the passage-link projection forward when an earlier build installed it.
-    app = app.replace("evidence.connection_pass === 'syscoi_relationships_47' && evidence.url", "['syscoi_relationships_47', 'syscoi_recovery_48'].includes(evidence.connection_pass) && evidence.url")
+    app = app.replace("evidence.connection_pass === 'syscoi_relationships_47' && evidence.url", "evidence.evidence_type === 'located_public_reading' && String(evidence.source_id || '').startsWith('src_syscoi_post_') && evidence.url")
     app_path.write_text(app, encoding='utf-8')
 
     sitemap_path = DOCS / 'sitemap.xml'
