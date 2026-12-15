@@ -56,9 +56,21 @@ async function main() {
       assert.equal(post.atlas_id,decision.atlas_id);
       assert(nodes.has(post.atlas_id));
       assert(post.edge_ids.length);
+      // A reading can also evidence a claim between two other atlas entries.
+      // Require a substantive incident edge AND exact source evidence for every displayed claim.
+      assert(post.edge_ids.some(id => {
+        const edge=edgeMap.get(id);
+        return edge && [edge.source,edge.target].includes(post.atlas_id);
+      }), 'No incident relationship for post '+post.post_id);
       for(const id of post.edge_ids) {
         const e=edgeMap.get(id);
-        assert(e && [e.source,e.target].includes(post.atlas_id));
+        assert(e && nodes.has(e.source) && nodes.has(e.target), 'Missing endpoints: '+id);
+        const claim=packet.edges.find(c=>c.id===id);
+        const proofs=JSON.parse(e.evidence_ids).map(key=>evidence.get(key));
+        assert(claim && claim.passages.some(p=>p.post_id===post.post_id &&
+          proofs.some(v=>v && v.source_id==='src_syscoi_post_'+post.post_id &&
+            v.content_hash===post.content_sha256 && v.url===p.url && v.locator===p.locator)),
+          'Missing located evidence for '+post.post_id+' / '+id);
         assert.equal(await page.locator('#connections-'+post.post_id+' [data-edge="'+id+'"]').count(),1);
       }
     }
@@ -68,7 +80,7 @@ async function main() {
       const proofs=JSON.parse(e.evidence_ids).map(id=>evidence.get(id));
       for(const p of claim.passages) {
         const current=postMap.get(p.post_id) || packet.legacy_review.find(x=>x.post_id===p.post_id);
-        const located=proofs.find(v=>v.url===p.url && v.locator===p.locator);
+        const located=proofs.find(v=>v && v.source_id==='src_syscoi_post_'+p.post_id && v.url===p.url && v.locator===p.locator);
         assert(located);
         if(current) assert.equal(located.content_hash,current.content_sha256);
       }
