@@ -1,8 +1,8 @@
 {
-  "release": "0.49",
-  "title": "SysCoI source revision: Freud on secondary processes",
+  "release": "0.50",
+  "title": "SysCoI readings: learning from practice and reflexive systems practice",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-13-syscoi-revision/",
+  "release_route": "/updates/2026-12-15-syscoi-readings/",
   "cohort": [
     27809,
     29596,
@@ -442,6 +442,16 @@
       "post_id": 28337,
       "content_sha256": "fd376a1f2b1914c8f9bc7b6ab14968e289de5c452a836059781ee45c9717fb40",
       "atlas_id": "publication_necessary_tangle_announcement"
+    },
+    {
+      "post_id": 29807,
+      "content_sha256": "caf8f03f1603a0aa82f66b30b10c1e2303ec27c98a8b88b310705fb3e428ed69",
+      "atlas_id": "publication_syscoi_post_29807"
+    },
+    {
+      "post_id": 29808,
+      "content_sha256": "62feb84c1963c3ab636615ecab252a2d4121a50076832a2bf3f60c680f82b611",
+      "atlas_id": "publication_syscoi_post_29808"
     }
   ],
   "nodes": [
@@ -810,6 +820,18 @@
       "label": "Announcing The Necessary Tangle (2026)",
       "entity_type": "publication",
       "description": "Benjamin P Taylor’s August 2026 announcement, updated in October and December, explains the atlas’s typed evidence relationships, its critique of undifferentiated intellectual family trees, and its reading routes through practical examples."
+    },
+    {
+      "id": "publication_syscoi_post_29807",
+      "label": "Learning from Practice: 2027 – Human Learning Systems (research call)",
+      "description": "Human Learning Systems invites written or audio accounts of practice from December 2026 to March 2027, including work not using the HLS label. With research consent, contributors may participate in peer reflection in March or April; shared patterns may inform changes to HLS principles and future publications. This is an invitation to research and collective learning, not evidence of effectiveness.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29808",
+      "label": "Restricted versus general complexity: epistemological foundations for reflexive systems practice – Leal Ascencio (2026)",
+      "description": "Leal Ascencio places Morin’s distinction between restricted and general complexity alongside second-order cybernetics. The paper asks whether participatory systems methods can retain an external-observer assumption and predetermined purposes; it proposes responsibility for boundary choices. This is a conceptual argument, not an evaluation. Kybernetes 55(13), 127–145, first published 8 July 2026, issue dated 14 December 2026. The publisher and DOI blocked the current reread; the SysCoI account and earlier located reading support the scoped summary.",
+      "entity_type": "publication"
     }
   ],
   "edges": [
@@ -3886,10 +3908,75 @@
           "url": "https://theindex.site/ai-agents-gone-wild-and-the-dangers-of-inference/"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29807_learning_50",
+      "source": "publication_syscoi_post_29807",
+      "target": "practice_human_learning_systems",
+      "relation_type": "proposes_condition_for",
+      "plain_phrase": "invites collective learning within",
+      "scope_conditions": "The call asks practitioners to share concrete accounts, compare patterns and use optional peer reflection to develop future thinking. It describes intended inquiry, not demonstrated outcomes.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29807,
+          "locator": "Call text, participation and consent information, and subsequent peer reflection",
+          "url": "https://www.humanlearning.systems/learning-from-practice-2027/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29807_principles_50",
+      "source": "publication_syscoi_post_29807",
+      "target": "concept_double_loop_learning",
+      "relation_type": "illustrates",
+      "plain_phrase": "offers a prospective practice to compare with",
+      "scope_conditions": "Shared accounts and peer reflection may feed back into revisions of HLS principles rather than merely reporting performance. This is an editorial comparison, not a claim of intellectual descent or achieved double-loop learning.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29807,
+          "locator": "Call text, optional peer reflection and development of new thinking",
+          "url": "https://www.humanlearning.systems/learning-from-practice-2027/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29808_observer_50",
+      "source": "publication_syscoi_post_29808",
+      "target": "concept_observer",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "questions the assumption of an external",
+      "scope_conditions": "The SysCoI summary reports that participatory methods may retain an external observer and predetermined system purposes. The paper draws on second-order cybernetics; no empirical effectiveness claim is made.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29808,
+          "locator": "SysCoI summary, paragraphs 1–2",
+          "url": "https://stream.syscoi.com/2026/12/14/restricted-versus-general-complexity-leal-ascencio-2026/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29808_boundary_50",
+      "source": "publication_syscoi_post_29808",
+      "target": "concept_boundary",
+      "relation_type": "questions_default_boundary",
+      "plain_phrase": "makes the practitioner responsible for choices about",
+      "scope_conditions": "The reported argument treats the system boundary as a choice for which practitioners are responsible, rather than a given specification. This is a scoped conceptual connection, not a claim of influence from a particular boundary critique theorist.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29808,
+          "locator": "SysCoI summary, paragraph 2",
+          "url": "https://stream.syscoi.com/2026/12/14/restricted-versus-general-complexity-leal-ascencio-2026/"
+        }
+      ]
     }
   ],
   "delta_posts": [
-    29797
+    29807,
+    29808
   ],
   "legacy_review": [
     {

@@ -53,3 +53,7 @@ The 0.47 manifest and editorial packet are frozen in `sources/syscoi/releases/0.
 ### 0.49 source revision (13 December 2026)
 
 The 0.48 manifest and relationship packet are frozen in `sources/syscoi/releases/0.48/` for historical validation. The reversible 0.49 stage accepts only the re-observation of post 29797, preserving the earlier version, atlas identity, edge, locator and review state. The current source and evidence hashes must agree; no new graph connection or editorial acceptance is implied.
+
+### 0.50 intake (15 December 2026)
+
+Freeze the 0.49 manifest and packet at `sources/syscoi/releases/0.49/` before applying the two new posts 29807 and 29808. Preserve the former graph, review state and source versions. The HLS research invitation and Leal Ascencio’s conceptual paper have four located candidate connections; neither is presented as an evaluated intervention. The existing FedCSIS call remains pending substantive session evidence. The full historical and current gates run in release order before publication.
