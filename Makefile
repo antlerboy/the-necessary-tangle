@@ -1,6 +1,6 @@
 .PHONY: build build-base apply-current apply-practice apply-missing-entry-reports validate serve clean
 
-build: build-base apply-current apply-practice apply-september apply-intake apply-maps apply-library apply-missing-entry-reports apply-submission-review apply-claim-lab apply-weaver apply-update-30 apply-update-31 apply-update-32 apply-update-33 apply-update-34 apply-saidtosomeone apply-update-35 apply-cybernetic-readings apply-isss-wiki apply-update-36 apply-update-37 apply-update-38 apply-update-39 apply-update-40 apply-update-41 apply-readable-atlas apply-syscoi-intake apply-complexity-eight-days apply-sysprac26 apply-making-things-change apply-adventure-42 apply-reader-opening apply-first-pass-depth-44 apply-biographies-45 apply-feedback-observations apply-change-readings apply-modelling-depth-46 apply-syscoi-relationships apply-syscoi-recovery-48 apply-syscoi-revision-49 apply-syscoi-intake-50
+build: build-base apply-current apply-practice apply-september apply-intake apply-maps apply-library apply-missing-entry-reports apply-submission-review apply-claim-lab apply-weaver apply-update-30 apply-update-31 apply-update-32 apply-update-33 apply-update-34 apply-saidtosomeone apply-update-35 apply-cybernetic-readings apply-isss-wiki apply-update-36 apply-update-37 apply-update-38 apply-update-39 apply-update-40 apply-update-41 apply-readable-atlas apply-syscoi-intake apply-complexity-eight-days apply-sysprac26 apply-making-things-change apply-adventure-42 apply-reader-opening apply-first-pass-depth-44 apply-biographies-45 apply-feedback-observations apply-change-readings apply-modelling-depth-46 apply-syscoi-relationships apply-syscoi-recovery-48 apply-syscoi-revision-49 apply-syscoi-intake-50 apply-syscoi-intake-51
 	$(MAKE) apply-method-choice
 	$(MAKE) reader-navigation
 
@@ -8,6 +8,7 @@ build: build-base apply-current apply-practice apply-september apply-intake appl
 # baseline, run its gates, then apply and validate the current release.
 build-base:
 	python3 scripts/build_reader_navigation.py --reverse
+	python3 scripts/apply_syscoi_intake_51.py --reverse
 	python3 scripts/apply_syscoi_intake_50.py --reverse
 	python3 scripts/apply_syscoi_revision_49.py --reverse
 	python3 scripts/apply_syscoi_recovery_48.py --reverse
@@ -296,6 +297,12 @@ validate: build-base
 	python3 scripts/validate_readable_atlas.py
 	python3 scripts/validate_dependency_reader.py
 	python3 scripts/reconcile_feedback_observations.py --check
+	$(MAKE) apply-syscoi-intake-51
+	python3 scripts/validate_syscoi_intake_51.py
+	python3 scripts/validate_public.py
+	python3 scripts/validate_readable_atlas.py
+	python3 scripts/validate_dependency_reader.py
+	python3 scripts/reconcile_feedback_observations.py --check
 	$(MAKE) reader-navigation
 	$(MAKE) validate-method-choice
 
@@ -492,3 +499,7 @@ apply-syscoi-revision-49:
 .PHONY: apply-syscoi-intake-50
 apply-syscoi-intake-50:
 	python3 scripts/apply_syscoi_intake_50.py
+
+.PHONY: apply-syscoi-intake-51
+apply-syscoi-intake-51:
+	python3 scripts/apply_syscoi_intake_51.py

@@ -1,8 +1,8 @@
 {
-  "release": "0.50",
-  "title": "SysCoI readings: learning from practice and reflexive systems practice",
+  "release": "0.51",
+  "title": "SysCoI reading: who decides what counts as evidence?",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-15-syscoi-readings/",
+  "release_route": "/updates/2026-12-15-syscoi-evaluation/",
   "cohort": [
     27809,
     29596,
@@ -452,6 +452,11 @@
       "post_id": 29808,
       "content_sha256": "62feb84c1963c3ab636615ecab252a2d4121a50076832a2bf3f60c680f82b611",
       "atlas_id": "publication_syscoi_post_29808"
+    },
+    {
+      "post_id": 29810,
+      "content_sha256": "d2aa07a7934351a00be66b35078641df068fa2fbac5919d5389ffa5d6dffcf57",
+      "atlas_id": "publication_syscoi_post_29810"
     }
   ],
   "nodes": [
@@ -831,6 +836,12 @@
       "id": "publication_syscoi_post_29808",
       "label": "Restricted versus general complexity: epistemological foundations for reflexive systems practice – Leal Ascencio (2026)",
       "description": "Leal Ascencio places Morin’s distinction between restricted and general complexity alongside second-order cybernetics. The paper asks whether participatory systems methods can retain an external-observer assumption and predetermined purposes; it proposes responsibility for boundary choices. This is a conceptual argument, not an evaluation. Kybernetes 55(13), 127–145, first published 8 July 2026, issue dated 14 December 2026. The publisher and DOI blocked the current reread; the SysCoI account and earlier located reading support the scoped summary.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29810",
+      "label": "What Counts: Evaluating for systemic change – Dartington Service Design Lab",
+      "description": "Dartington convenes a two-year co-design initiative to develop a freely available approach to evaluating systemic change with children, young people, and families. Its rationale challenges retrospective accountability and existing power over what counts as evidence. Three groups shape the outputs and a steering group represents them; Dartington retains delivery accountability. Young people are to participate in governance and be paid. An open-space session on 21 January 2027 seeks wider participation. The guidance is proposed, not an evaluated intervention.",
       "entity_type": "publication"
     }
   ],
@@ -3972,11 +3983,63 @@
           "url": "https://stream.syscoi.com/2026/12/14/restricted-versus-general-complexity-leal-ascencio-2026/"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29810_boundary_51",
+      "source": "publication_syscoi_post_29810",
+      "target": "concept_boundary_critique",
+      "relation_type": "questions_default_boundary",
+      "plain_phrase": "challenges who decides what counts as evidence, a question for",
+      "scope_conditions": "Dartington says retrospective accountability can privilege easily measured outcomes and incumbent control of evidence. Its proposed steering group includes paid young participants, while Dartington retains accountability for delivery. Read this as a specific practical question about the knowledge and legitimation boundaries of evaluation, not as an attribution to Ulrich or evidence that the arrangement works.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29810,
+          "url": "https://www.dartington.org.uk/what-counts",
+          "locator": "Opening rationale, paragraphs 1–3; Working collectively; FAQs: How are children and young people involved, and when?"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29810_evaluation_51",
+      "source": "publication_syscoi_post_29810",
+      "target": "practice_lab_evaluation_and_reflexivity",
+      "relation_type": "complements",
+      "plain_phrase": "asks how evaluation itself might be reshaped, complementing",
+      "scope_conditions": "The initiative aims to change how evaluation is understood, resourced, and conducted, not just apply an existing measure. Its proposed funding and commissioning guidance and practical evaluator guide address the framing of evidence. Compare the atlas practice rehearsal on revising an intervention and its framing; neither the announcement nor the rehearsal establishes intervention effectiveness.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29810,
+          "url": "https://www.dartington.org.uk/what-counts",
+          "locator": "Opening rationale and FAQs: What will What Counts produce?"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29810_hls_51",
+      "source": "publication_syscoi_post_29810",
+      "target": "publication_syscoi_post_29807",
+      "relation_type": "complements",
+      "plain_phrase": "offers a different collective inquiry into public-service practice from",
+      "scope_conditions": "What Counts proposes cross-role co-design of evaluation guidance, with paid young people and a representative steering group. The HLS call invites written or audio practice accounts and optional peer reflection to inform evolving principles. Both treat learning as ongoing, but they distribute inquiry and decision-making differently. Neither source reports achieved outcomes or an intellectual lineage between them.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29810,
+          "url": "https://www.dartington.org.uk/what-counts",
+          "locator": "Working collectively and FAQs on governance and outputs"
+        },
+        {
+          "post_id": 29807,
+          "url": "https://www.humanlearning.systems/learning-from-practice-2027/",
+          "locator": "Call text, participation and consent information, and subsequent peer reflection"
+        }
+      ]
     }
   ],
   "delta_posts": [
-    29807,
-    29808
+    29810
   ],
   "legacy_review": [
     {

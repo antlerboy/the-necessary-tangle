@@ -57,3 +57,7 @@ The 0.48 manifest and relationship packet are frozen in `sources/syscoi/releases
 ### 0.50 intake (15 December 2026)
 
 Freeze the 0.49 manifest and packet at `sources/syscoi/releases/0.49/` before applying the two new posts 29807 and 29808. Preserve the former graph, review state and source versions. The HLS research invitation and Leal Ascencio’s conceptual paper have four located candidate connections; neither is presented as an evaluated intervention. The existing FedCSIS call remains pending substantive session evidence. The full historical and current gates run in release order before publication.
+
+### 0.51 intake (15 December 2026)
+
+Freeze 0.50 inputs. Add verified public post 29810 and three source-located candidate relationships on evaluation and boundary critique, reflexivity, and collective learning. The HLS cross-reading is visible on both reading records. Preserve previous evidence and the FedCSIS pending item. Test full history, current graph and actual deployed public register and evidence; do not infer intellectual acceptance or evaluated results.

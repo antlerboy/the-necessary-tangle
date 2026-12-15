@@ -4431,6 +4431,46 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29810,
+      "post_url": "https://stream.syscoi.com/2026/12/15/what-counts-evaluating-for-systemic-change-dartington-service-design-lab/",
+      "title": "What Counts: Evaluating for systemic change – Dartington Service Design Lab",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-15T08:10:47Z",
+      "modified_local": "2026-12-15T03:10:47",
+      "content_sha256": "d2aa07a7934351a00be66b35078641df068fa2fbac5919d5389ffa5d6dffcf57",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://www.dartington.org.uk/what-counts",
+      "original_urls": [
+        "https://www.dartington.org.uk/what-counts"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Dartington Service Design Lab"
+      ],
+      "description": "Dartington convenes a two-year co-design initiative to develop a freely available approach to evaluating systemic change with children, young people, and families. Its rationale challenges retrospective accountability and existing power over what counts as evidence. Three groups shape the outputs and a steering group represents them; Dartington retains delivery accountability. Young people are to participate in governance and be paid. An open-space session on 21 January 2027 seeks wider participation. The guidance is proposed, not an evaluated intervention.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://www.dartington.org.uk/what-counts",
+          "locator": "Opening rationale; Working collectively; FAQs: How are children and young people involved, and when?; What will What Counts produce?",
+          "checked_at": "2026-12-15"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-15T03:10:47",
+          "content_sha256": "d2aa07a7934351a00be66b35078641df068fa2fbac5919d5389ffa5d6dffcf57",
+          "observed_at": "2026-12-15T11:49:25Z",
+          "post_url": "https://stream.syscoi.com/2026/12/15/what-counts-evaluating-for-systemic-change-dartington-service-design-lab/",
+          "original_urls": [
+            "https://www.dartington.org.uk/what-counts"
+          ]
+        }
+      ]
     }
   ]
 }

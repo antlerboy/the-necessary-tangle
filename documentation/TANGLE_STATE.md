@@ -1,5 +1,9 @@
 # Current Tangle state
 
+## 0.51 candidate – evaluation and collective inquiry, 15 December 2026
+
+One additional public SysCoI post and three located candidate connections. Preserve the earlier 0.50 manifest and relationship packet, including prior decisions and the FedCSIS pending source. The initiative is prospective, not an effectiveness claim. Validate and verify live publication separately.
+
 ## Reader navigation, 12 December 2026
 
 The homepage introduces the atlas and offers lookup and one example. Reading groups the former homepage material by subject. The source register, guided routes, and map answer different needs. The map opens on Ashby with six direct statements at a time. Other graph scales, the card view, and path finder remain available. Only a drag captures the pointer. Names and statements have separate links.
