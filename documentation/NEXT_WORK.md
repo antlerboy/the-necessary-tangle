@@ -1,5 +1,9 @@
 # Next work
 
+## SysCoI 0.51 intake – 15 December 2026
+
+Integrate the public Dartington What Counts source (29810), preserving the frozen 0.50 history and the three candidate evidence relationships. Complete exact-head full validation and live public graph verification; no wider corpus work or editorial acceptance.
+
 ## SysCoI 0.48 reconciliation
 
 Complete the existing release candidate with the current reader navigation preserved, a direct link to the advertised collection, the frozen historical inputs, and exact-head validation and public verification. No broader corpus or navigation redesign is authorised by this packet.

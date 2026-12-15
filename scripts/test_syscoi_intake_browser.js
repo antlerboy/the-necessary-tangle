@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const http = require('node:http');
+const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '../docs');
 const output = path.resolve(__dirname, '../validation/syscoi-intake-browser');
 let server, browser;
@@ -36,6 +37,54 @@ async function main() {
     const data = await (await context.request.get(base + '/library/syscoi/intake.json')).json();
     assert.equal(await page.locator('.syscoi-resource').count(), data.resource_count);
     for (const post of data.posts) assert.equal(await page.locator('#post-' + post.post_id).count(), 1);
+    const expected = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../sources/syscoi/intake.json'), 'utf8'));
+    const packet = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../sources/syscoi/relationships.json'), 'utf8'));
+    assert.deepEqual(data.observed_posts, expected.posts);
+    assert.equal(data.manifest_sha256, crypto.createHash('sha256').update(JSON.stringify(expected)).digest('hex'));
+    const graph = await (await context.request.get(base + '/assets/public-data.json')).json();
+    const {observed_posts, ...projection} = data;
+    assert.deepEqual(graph.syscoi_intake, projection);
+    assert.equal(graph.meta.release, packet.release);
+    const nodes = new Map(graph.nodes.map(n=>[n.id,n]));
+    const edgeMap = new Map(graph.edges.map(e=>[e.id,e]));
+    const evidence = new Map(graph.evidence.map(e=>[e.id,e]));
+    const postMap = new Map(data.posts.map(p=>[p.post_id,p]));
+    for(const decision of packet.posts){
+      const post=postMap.get(decision.post_id);
+      assert.equal(post.content_sha256,decision.content_sha256);
+      if(!decision.atlas_id) continue;
+      assert.equal(post.atlas_id,decision.atlas_id);
+      assert(nodes.has(post.atlas_id));
+      assert(post.edge_ids.length);
+      // A reading can also evidence a claim between two other atlas entries.
+      // Require a substantive incident edge AND exact source evidence for every displayed claim.
+      assert(post.edge_ids.some(id => {
+        const edge=edgeMap.get(id);
+        return edge && [edge.source,edge.target].includes(post.atlas_id);
+      }), 'No incident relationship for post '+post.post_id);
+      for(const id of post.edge_ids) {
+        const e=edgeMap.get(id);
+        assert(e && nodes.has(e.source) && nodes.has(e.target), 'Missing endpoints: '+id);
+        const claim=packet.edges.find(c=>c.id===id);
+        const proofs=JSON.parse(e.evidence_ids).map(key=>evidence.get(key));
+        assert(claim && claim.passages.some(p=>p.post_id===post.post_id &&
+          proofs.some(v=>v && v.source_id==='src_syscoi_post_'+post.post_id &&
+            v.content_hash===post.content_sha256 && v.url===p.url && v.locator===p.locator)),
+          'Missing located evidence for '+post.post_id+' / '+id);
+        assert.equal(await page.locator('#connections-'+post.post_id+' [data-edge="'+id+'"]').count(),1);
+      }
+    }
+    for(const claim of packet.edges) {
+      const e=edgeMap.get(claim.id);
+      for(const key of ['source','target','relation_type','plain_phrase','scope_conditions','assertion_mode']) assert.equal(e[key],claim[key]);
+      const proofs=JSON.parse(e.evidence_ids).map(id=>evidence.get(id));
+      for(const p of claim.passages) {
+        const current=postMap.get(p.post_id) || packet.legacy_review.find(x=>x.post_id===p.post_id);
+        const located=proofs.find(v=>v && v.source_id==='src_syscoi_post_'+p.post_id && v.url===p.url && v.locator===p.locator);
+        assert(located);
+        if(current) assert.equal(located.content_hash,current.content_sha256);
+      }
+    }
     assert(await page.getByRole('link', {name:'Open updates',exact:true}).isVisible());
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
     await page.screenshot({path:path.join(output, 'collection-' + width + '.png')});
