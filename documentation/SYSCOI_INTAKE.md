@@ -1,15 +1,23 @@
-# Automatic public SysCoI resource intake
+# Editorial selection for the SysCoI collection
 
-## 0.52 candidate — 16 December 2026
+## 0.52 corrected edition – 16 December 2026
 
-Two public SysCoI readings (29812, 29814) add four located editorial candidate connections on contextual evaluation, youth participation, cross-sector conditions, and clinical service boundaries. The 0.51 observations and decision packet are frozen for historical validation; no earlier human review decisions are changed. The funding call and Welsh statement are prospective, not evidence of effectiveness. Full historical and current validation, the Pages gate, and live per-ID evidence and link checks are required before declaring integration complete. Existing FedCSIS legacy reading remains pending substantive source evidence.
+The clinical services assessment (29833) replaces two out-of-scope notices. Verify all four connections and the absence of both withdrawn notices in the public register, evidence, and graph. Preserve the frozen 0.51 observations and all earlier decisions.
+
+## Editorial scope from 16 December 2026
+
+Review the public feed for changes. Only add a reading to either the public register or the atlas if the work itself makes a clear systems, cybernetics, or complexity contribution. Identify the passage, argument, practice, or finding and what it teaches or challenges. A public service subject, joint working, a funding call, a keyword, or a question supplied by an editor is insufficient. If evidence is unclear, leave the item out of both. Record the decision privately against the source and its aliases. Never treat an exclusion as a missed import.
+
+A new analysis is a distinct work. For example, the Welsh Government notice and the UKRI call are outside scope. Taylor’s assessment of clinical services in Wales applies the Viable System Model, distinguishes coordination from recursion on page 7, and tests an alarm against a subsequent check on page 11. Include the analysis. A cited source remains a citation unless it qualifies independently.
+
+Add a systems_contribution object to each new or revised observation. Supply a precise locator, the substantive claim, and content_sha256 matching the observed text. Recheck the decision on changes. Validate a specific, evidenced relationship to an existing entry before integration. A public URL alone qualifies for neither stage. These instructions supersede automatic inclusion elsewhere in this guide.
 
 
 ## Scope and visible result
 
 The existing hourly publication worker owns this intake. There is no separate collector or new schedule. It observes public posts on WordPress site `130780538`, `https://stream.syscoi.com/`, and maintains `sources/syscoi/intake.json` in `antlerboy/the-necessary-tangle` on `main`.
 
-The deterministic final build overlay publishes the resources at `https://transduction.systems/library/syscoi/`, with a stable `#post-<WordPress ID>` anchor for every observation. Its JSON download is `/library/syscoi/intake.json`. New resources also appear in the searchable source register at `/library/`, under the `SysCoI reading` collection. An existing catalogue record is reused when the same primary URL is already present; the new public post is attached as provenance. A source-register link points to the dedicated collection.
+The deterministic final build overlay publishes the resources at `https://transduction.systems/library/syscoi/`, with a stable `#post-<WordPress ID>` anchor for every eligible observation. Its JSON download is `/library/syscoi/intake.json`. New resources also appear in the searchable source register at `/library/`, under the `SysCoI reading` collection. An existing catalogue record is reused when the same primary URL is already present; the new public post is attached as provenance. A source-register link points to the dedicated collection.
 
 Source registration is the first stage. The second uses `sources/syscoi/relationships.json` to connect each reading to the public atlas. Both stages belong to the same update. A catalogue entry, an author credit, an event notice, and a list of URLs cannot by themselves pass the test for a substantive connection.
 

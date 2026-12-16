@@ -71,9 +71,18 @@ def validate_manifest(manifest):
     assert manifest['schema_version'] == 1
     assert manifest['site_id'] == 130780538
     assert canonical_url(manifest['site_url']) == 'https://stream.syscoi.com/'
+    # Historical observations are frozen. New readings need a located contribution,
+    # also when an old post is first discovered or its public text changes.
+    prior = json.loads((ROOT / 'sources/syscoi/releases/0.51/intake.json').read_text(encoding='utf-8'))
+    reviewed = {(p['post_id'], p['content_sha256']) for p in prior['posts']}
     seen = set()
     for post in manifest['posts']:
         ident = post['post_id']
+        assert ident not in (29812, 29814), f'Withdrawn notice {ident}'
+        if (ident, post['content_sha256']) not in reviewed and ident > 29810:
+            contribution = post.get('systems_contribution', {})
+            assert contribution.get('content_sha256') == post['content_sha256'], f'Needs current eligibility decision: {ident}'
+            assert all(contribution.get(key, '').strip() for key in ('locator', 'claim')), f'Locate the systems contribution: {ident}'
         assert isinstance(ident, int) and ident > 0 and ident not in seen, f'Duplicate/invalid post ID {ident}'
         seen.add(ident)
         assert post['status'] == 'publish' and post['password_protected'] is False, ident

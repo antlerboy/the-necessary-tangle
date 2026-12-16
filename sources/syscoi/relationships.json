@@ -1,6 +1,6 @@
 {
   "release": "0.52",
-  "title": "Place, evidence and clinical service boundaries",
+  "title": "Who can change the clinical plan?",
   "route": "/library/syscoi/",
   "release_route": "/updates/2026-12-16-syscoi-place-and-care/",
   "cohort": [
@@ -459,14 +459,9 @@
       "atlas_id": "publication_syscoi_post_29810"
     },
     {
-      "post_id": 29812,
-      "content_sha256": "632663e4895758d6c1b4eeeeca48ffa4d1ce52f7f961e623726cd937734ba226",
-      "atlas_id": "publication_syscoi_post_29812"
-    },
-    {
-      "post_id": 29814,
-      "content_sha256": "a63323da00be24f0d2f27a163e8cb2bd33da00bde0154c1fa41bdc33029f5af8",
-      "atlas_id": "publication_syscoi_post_29814"
+      "post_id": 29833,
+      "content_sha256": "ec8e79cb589f34c5751178356cf9d2a026048af87fea5ec861947c7d2f9abd1e",
+      "atlas_id": "publication_syscoi_post_29833"
     }
   ],
   "nodes": [
@@ -855,15 +850,9 @@
       "entity_type": "publication"
     },
     {
-      "id": "publication_syscoi_post_29812",
-      "label": "Local Opportunity Lab for NEET Young People – UKRI and ESRC (2026)",
-      "description": "This funding call seeks place-based labs to develop, test, and evaluate approaches to helping young people not in education, employment, or training. It envisages co-design with young people, local data and labour-market intelligence, work across barriers such as housing, transport, health and caring, rigorous evaluation of what works for whom in which contexts, and learning between labs. Applications close on 3 March 2027. The call specifies intended work; it does not demonstrate effectiveness.",
-      "entity_type": "publication"
-    },
-    {
-      "id": "publication_syscoi_post_29814",
-      "label": "National Clinical Services Plan – Statement of Intent – Welsh Government (2026)",
-      "description": "The statement of intent outlines a ten-year national clinical services plan for Wales, with a full plan expected in spring 2027. It recognises wider determinants of health and describes local provision where appropriate and safe, rehabilitation closer to home, and concentration of more specialist services where workforce skills and equipment require it. It is a prospective policy statement, not evidence of implementation or achieved outcomes.",
+      "id": "publication_syscoi_post_29833",
+      "label": "Is the plan a viable system? Wales’s National Clinical Services Plan – Benjamin P Taylor (2026)",
+      "description": "Benjamin P Taylor applies Stafford Beer’s Viable System Model to the proposed Welsh clinical plan. Transferring work can reduce the opportunity to train staff locally, strengthening the subsequent case for making the transfer permanent. Home dialysis and a hypothetical missed visit illustrate how decision rights, resources, and independent checks affect the autonomy of patients and clinical teams.",
       "entity_type": "publication"
     }
   ],
@@ -4060,83 +4049,72 @@
       ]
     },
     {
-      "id": "e_syscoi_29812_what_counts_52",
-      "source": "publication_syscoi_post_29812",
-      "target": "publication_syscoi_post_29810",
-      "relation_type": "complements",
-      "plain_phrase": "sets a different prospective evaluation task alongside",
-      "scope_conditions": "The UKRI call asks local labs to co-design interventions and evaluate what works for young people in particular contexts, including cost. Dartington proposes co-design of the approach to evaluation itself, with paid young people and representative governance. This is an editorial comparison of distinct prospective work, not a claim of intellectual descent or effectiveness.",
-      "assertion_mode": "interpreted",
+      "id": "e_syscoi_29833_vsm_52",
+      "source": "publication_syscoi_post_29833",
+      "target": "method_or_methodology_viable_system_model_vsm",
+      "relation_type": "applies",
+      "plain_phrase": "tests clinical service design using",
+      "scope_conditions": "Taylor asks which decisions the team can take, which resources partner organisations can commit, and who can act when a discharge record and the patient’s experience diverge. The scenario illustrates the distinction between an exceptional warning and a subsequent independent check.",
+      "assertion_mode": "asserted",
       "passages": [
         {
-          "post_id": 29812,
-          "url": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/",
-          "locator": "Scope; Objectives, co-design and robust evaluation"
-        },
-        {
-          "post_id": 29810,
-          "url": "https://www.dartington.org.uk/what-counts",
-          "locator": "Working collectively and FAQs on governance and outputs"
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-12-16-Is-the-plan-a-viable-system-%E2%80%93-NHS-Wales-and-the-Viable-System-Model-v0.02-BT.pdf",
+          "locator": "Taylor, Is the plan a viable system?, v0.02, pp. 2, 8 and 11 – the system in focus, authority for a home visit, and the missed visit"
         }
       ]
     },
     {
-      "id": "e_syscoi_29812_evaluation_52",
-      "source": "publication_syscoi_post_29812",
-      "target": "practice_lab_evaluation_and_reflexivity",
-      "relation_type": "complements",
-      "plain_phrase": "sets contextual evaluation questions alongside",
-      "scope_conditions": "The funding call asks for robust evidence of what works for whom in different local contexts and learning across labs. This provides a concrete prospective evaluation problem alongside the atlas practice rehearsal; the funding specification does not adopt or validate the rehearsal.",
-      "assertion_mode": "interpreted",
+      "id": "e_syscoi_29833_recursion_52",
+      "source": "publication_syscoi_post_29833",
+      "target": "concept_organisational_recursion",
+      "relation_type": "illustrates",
+      "plain_phrase": "distinguishes regional coordination from",
+      "scope_conditions": "A regional service with patients of its own needs the capacity to adapt to future needs. Settling clashes in a shared specialist’s diary, by itself, gives no evidence of a viable regional operation.",
+      "assertion_mode": "asserted",
       "passages": [
         {
-          "post_id": 29812,
-          "url": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/",
-          "locator": "Scope; Objectives, local data, evaluation and learning across places"
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-12-16-Is-the-plan-a-viable-system-%E2%80%93-NHS-Wales-and-the-Viable-System-Model-v0.02-BT.pdf",
+          "locator": "Taylor, Is the plan a viable system?, v0.02, p. 7 – Is a region a viable system?"
         }
       ]
     },
     {
-      "id": "e_syscoi_29814_boundary_52",
-      "source": "publication_syscoi_post_29814",
+      "id": "e_syscoi_29833_feedback_52",
+      "source": "publication_syscoi_post_29833",
+      "target": "concept_positive_feedback",
+      "relation_type": "illustrates",
+      "plain_phrase": "shows how a transfer of work can generate",
+      "scope_conditions": "Moving work away after a recruitment difficulty can reduce local training and the recorded workload. Both effects can make restoring local capacity less likely. This is a hypothetical reinforcing process whose occurrence would need investigation in each service.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-12-16-Is-the-plan-a-viable-system-%E2%80%93-NHS-Wales-and-the-Viable-System-Model-v0.02-BT.pdf",
+          "locator": "Taylor, Is the plan a viable system?, v0.02, p. 3 – What will ‘can’ mean in ten years?"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29833_boundary_52",
+      "source": "publication_syscoi_post_29833",
       "target": "concept_boundary",
       "relation_type": "questions_default_boundary",
-      "plain_phrase": "makes clinical service location a practical question of",
-      "scope_conditions": "The statement proposes care closer to home where safe and appropriate, while concentrating specialist capacity where expertise and equipment require it. This poses a substantive question about where service boundaries should lie, not a claim that the policy applies a named systems method or that the arrangements have succeeded.",
+      "plain_phrase": "asks who sets the limits of the choice in",
+      "scope_conditions": "Asking people to choose between hospitals presupposes a hospital visit. Home dialysis brings electricity, water pressure, and the option of respite into the design of a clinical service.",
       "assertion_mode": "interpreted",
       "passages": [
         {
-          "post_id": 29814,
-          "url": "https://www.gov.wales/written-statement-national-clinical-services-plan-statement-intent",
-          "locator": "Emerging Themes, models of care and specialist service provision"
-        }
-      ]
-    },
-    {
-      "id": "e_syscoi_29814_ukri_52",
-      "source": "publication_syscoi_post_29814",
-      "target": "publication_syscoi_post_29812",
-      "relation_type": "complements",
-      "plain_phrase": "identifies cross-sector conditions alongside",
-      "scope_conditions": "The Welsh statement recognises determinants such as housing, education and employment; the UKRI call asks labs to address locally specific barriers including health, housing, transport and caring. The outcomes and governing arrangements differ. The comparison concerns prospective action across sectors, not shared authorship, influence or evidence of impact.",
-      "assertion_mode": "interpreted",
-      "passages": [
-        {
-          "post_id": 29814,
-          "url": "https://www.gov.wales/written-statement-national-clinical-services-plan-statement-intent",
-          "locator": "Opening paragraphs on wider determinants and whole-government approach"
-        },
-        {
-          "post_id": 29812,
-          "url": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/",
-          "locator": "Scope, barriers and local context"
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-12-16-Is-the-plan-a-viable-system-%E2%80%93-NHS-Wales-and-the-Viable-System-Model-v0.02-BT.pdf",
+          "locator": "Taylor, Is the plan a viable system?, v0.02, pp. 4–5 – Who gets to invent the options? and Who pays the electricity bill?"
         }
       ]
     }
   ],
   "delta_posts": [
-    29812,
-    29814
+    29833
   ],
   "legacy_review": [
     {

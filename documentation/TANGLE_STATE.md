@@ -1,8 +1,8 @@
 # Current Tangle state
 
-## 0.52 candidate — 16 December 2026
+## 0.52 corrected edition – 16 December 2026
 
-Two public SysCoI readings (29812, 29814) add four located editorial candidate connections on contextual evaluation, youth participation, cross-sector conditions, and clinical service boundaries. The 0.51 observations and decision packet are frozen for historical validation; no earlier human review decisions are changed. The funding call and Welsh statement are prospective, not evidence of effectiveness. Full historical and current validation, the Pages gate, and live per-ID evidence and link checks are required before declaring integration complete. Existing FedCSIS legacy reading remains pending substantive source evidence.
+The clinical services assessment (29833) replaces two out-of-scope notices. Verify all four connections and the absence of both withdrawn notices in the public register, evidence, and graph. Preserve the frozen 0.51 observations and all earlier decisions.
 
 
 ## 0.51 candidate – evaluation and collective inquiry, 15 December 2026

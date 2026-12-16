@@ -21,6 +21,12 @@ def merge(original, incoming):
         assert ident not in seen, f'Duplicate incoming post ID {ident}'
         seen.add(ident)
         previous = by_id.get(ident)
+        # Discovery time and publication order can differ. Require evidence for
+        # backdated additions and revisions too, including old numerical IDs.
+        if (not previous or previous['content_sha256'] != candidate.get('content_sha256', previous['content_sha256'])) and any(p['post_id'] >= 29810 for p in original['posts']):
+            contribution = candidate.get('systems_contribution', {})
+            assert contribution.get('content_sha256') == candidate.get('content_sha256'), f'Check source version for {ident}'
+            assert all(contribution.get(key, '').strip() for key in ('locator', 'claim')), f'Locate the systems contribution: {ident}'
         current = dict(previous or {}, **copy.deepcopy(candidate))
         versions = list((previous or {}).get('versions', []))
         for version in candidate.get('versions', []):

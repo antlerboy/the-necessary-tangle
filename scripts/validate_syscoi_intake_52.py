@@ -59,11 +59,12 @@ for field in ('nodes','edges','evidence','profiles','sources'):
 assert data['meta']['surprise_me_eligible_count']==data['meta']['public_entry_count']
 print('0.52 full register, historical repair, evidence and reversal checks passed')
 
-assert set(packet['delta_posts']) == {29812, 29814}
-assert len(data['nodes']) == len(baseline['nodes']) + 2
+assert set(packet['delta_posts']) == {29833}
+assert len(data['nodes']) == len(baseline['nodes']) + 1
 assert len(data['edges']) == len(baseline['edges']) + 4
-
-assert 'e_syscoi_29812_what_counts_52' in posts[29810]['edge_ids']
-assert 'e_syscoi_29812_what_counts_52' in posts[29812]['edge_ids']
-assert 'e_syscoi_29814_ukri_52' in posts[29812]['edge_ids']
-assert 'e_syscoi_29814_ukri_52' in posts[29814]['edge_ids']
+assert {29812,29814}.isdisjoint(posts)
+assert {29812,29814}.isdisjoint(observed)
+assert not any('publication_syscoi_post_'+str(k) in nodes or f'post-{k}' in reader for k in (29812,29814))
+assert not any(eid.startswith(('e_syscoi_29812_', 'e_syscoi_29814_')) for eid in edges)
+assert set(posts[29833]['edge_ids']) == {f'e_syscoi_29833_{kind}_52' for kind in ('vsm','recursion','feedback','boundary')}
+assert {edges[eid]['target'] for eid in posts[29833]['edge_ids']} == {'method_or_methodology_viable_system_model_vsm','concept_organisational_recursion','concept_positive_feedback','concept_boundary'}

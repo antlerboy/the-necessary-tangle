@@ -208,7 +208,7 @@ def release_outputs(data, packet):
             row['atlas_id'] = work_ids[0]
         row['syscoi_edge_ids'] = sorted({i for r in matches for i in r['edge_ids']})
     path.write_text(json.dumps(catalogue, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-    summary = ("Two prospective public-service initiatives pose distinct questions about place, evidence and service boundaries. The local opportunity lab calls for contextual evaluation with young people; the Welsh statement considers where clinical services should be provided. Four candidate connections preserve those distinctions. Neither source establishes outcomes.")
+    summary = ("Benjamin P Taylor applies Stafford Beer’s Viable System Model to clinical services in Wales. A staffing decision can alter the evidence for the next review. Regional coordination can be mistaken for an autonomous service. A missed visit tests who can act and who checks that help arrived.")
     edition = dict(reader_release=RELEASE, graph_release=RELEASE, date=DATE, title=packet['title'],
                    reading_url=packet['route'], release_url=packet['release_route'], summary=summary)
     write_json(DOCS / 'reader-edition.json', edition)
@@ -235,7 +235,7 @@ def release_outputs(data, packet):
     replace_marked(home, card, '<!-- readable-atlas-20261105 -->', before=True, marker=OLD_MARK)
     text = home.read_text(encoding='utf-8')
     text = re.sub(r'<a id="releaseBadge"[^>]*>Release [^<]+</a>', '<a id="releaseBadge" data-reader-release="0.52" href="/versions/" aria-label="Version history, current release 0.52">Release 0.52</a>', text, count=1)
-    text = re.sub(r'assets/public-data.js\?v=[^"\s]+', 'assets/public-data.js?v=0.52-syscoi-20261216', text)
+    text = re.sub(r'assets/public-data.js\?v=[^"\s]+', 'assets/public-data.js?v=0.52-syscoi-20261216b', text)
     text = re.sub(r'assets/app.js\?v=[^"\s]+', 'assets/app.js?v=0.52-syscoi', text)
     text = re.sub(r'assets/reader-punctuation.js\?v=[^"\s]+', 'assets/reader-punctuation.js?v=0.52-titles', text)
     aggregate = data['relational_depth']['aggregate']
