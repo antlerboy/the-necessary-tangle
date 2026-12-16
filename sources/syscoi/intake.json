@@ -4471,6 +4471,88 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29812,
+      "post_url": "https://stream.syscoi.com/2026/12/16/local-opportunity-lab-for-neet-young-people-ukri-esrc-2026/",
+      "title": "Local Opportunity Lab for NEET Young People – UKRI and ESRC (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-16T08:16:15Z",
+      "modified_local": "2026-12-16T03:16:15",
+      "content_sha256": "632663e4895758d6c1b4eeeeca48ffa4d1ce52f7f961e623726cd937734ba226",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/",
+      "original_urls": [
+        "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "UK Research and Innovation",
+        "Economic and Social Research Council"
+      ],
+      "description": "This funding call seeks place-based labs to develop, test, and evaluate approaches to helping young people not in education, employment, or training. It envisages co-design with young people, local data and labour-market intelligence, work across barriers such as housing, transport, health and caring, rigorous evaluation of what works for whom in which contexts, and learning between labs. Applications close on 3 March 2027. The call specifies intended work; it does not demonstrate effectiveness.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/",
+          "locator": "Scope; Objectives; application closing date",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-16T03:16:15",
+          "content_sha256": "632663e4895758d6c1b4eeeeca48ffa4d1ce52f7f961e623726cd937734ba226",
+          "observed_at": "2026-12-16T13:53:00Z",
+          "post_url": "https://stream.syscoi.com/2026/12/16/local-opportunity-lab-for-neet-young-people-ukri-esrc-2026/",
+          "original_urls": [
+            "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29814,
+      "post_url": "https://stream.syscoi.com/2026/12/16/national-clinical-services-plan-statement-of-intent-welsh-government-2026/",
+      "title": "National Clinical Services Plan – Statement of Intent – Welsh Government (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-16T08:19:35Z",
+      "modified_local": "2026-12-16T03:19:36",
+      "content_sha256": "a63323da00be24f0d2f27a163e8cb2bd33da00bde0154c1fa41bdc33029f5af8",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://www.gov.wales/written-statement-national-clinical-services-plan-statement-intent",
+      "original_urls": [
+        "https://www.gov.wales/written-statement-national-clinical-services-plan-statement-intent"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Mabon ap Gwynfor MS",
+        "Welsh Government"
+      ],
+      "description": "The statement of intent outlines a ten-year national clinical services plan for Wales, with a full plan expected in spring 2027. It recognises wider determinants of health and describes local provision where appropriate and safe, rehabilitation closer to home, and concentration of more specialist services where workforce skills and equipment require it. It is a prospective policy statement, not evidence of implementation or achieved outcomes.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://www.gov.wales/written-statement-national-clinical-services-plan-statement-intent",
+          "locator": "Opening paragraphs on wider determinants; Emerging Themes, models of care; next steps",
+          "checked_at": "2026-12-16"
+        }
+      ],
+      "versions": [
+        {
+          "modified_local": "2026-12-16T03:19:36",
+          "content_sha256": "a63323da00be24f0d2f27a163e8cb2bd33da00bde0154c1fa41bdc33029f5af8",
+          "observed_at": "2026-12-16T13:53:00Z",
+          "post_url": "https://stream.syscoi.com/2026/12/16/national-clinical-services-plan-statement-of-intent-welsh-government-2026/",
+          "original_urls": [
+            "https://www.gov.wales/written-statement-national-clinical-services-plan-statement-intent"
+          ]
+        }
+      ]
     }
   ]
 }
