@@ -31,6 +31,23 @@ for post in manifest['posts']:
 sample = copy.deepcopy(next(p for p in manifest['posts'] if p['post_id'] == 29411))
 sample['post_id'] = max(p['post_id'] for p in manifest['posts']) + 1000000
 sample['primary_url'] += '?utm_source=duplicate-test'
+# A duplicate URL still needs evidence for the new observation. Neither an
+# editorial question nor a recycled review of a different text is sufficient.
+for decision in [None, dict(locator='', claim='What is the system?', content_sha256=sample['content_sha256']),
+                 dict(locator='Controlling Time', claim='Testing a model', content_sha256='0' * 64)]:
+    unreviewed = copy.deepcopy(sample)
+    if decision is not None:
+        unreviewed['systems_contribution'] = decision
+    try:
+        merge(manifest, [unreviewed])
+    except AssertionError as exc:
+        assert 'contribution' in str(exc) or 'eligibility' in str(exc) or 'source version' in str(exc)
+    else:
+        raise AssertionError('Observation admitted without a current located contribution')
+sample['systems_contribution'] = dict(
+    locator='Controlling Time and Abstracting Over Time',
+    claim='The car-control simulation connects a single trajectory with the range of behaviours of the model.',
+    content_sha256=sample['content_sha256'])
 extra = merge(manifest, [sample])
 expanded, expanded_cat, extra_intake = projection(extra, data, catalogue)
 assert extra_intake['resource_count'] == intake['resource_count']
