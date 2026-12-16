@@ -1,8 +1,8 @@
 {
-  "release": "0.51",
-  "title": "SysCoI reading: who decides what counts as evidence?",
+  "release": "0.52",
+  "title": "Place, evidence and clinical service boundaries",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-15-syscoi-evaluation/",
+  "release_route": "/updates/2026-12-16-syscoi-place-and-care/",
   "cohort": [
     27809,
     29596,
@@ -457,6 +457,16 @@
       "post_id": 29810,
       "content_sha256": "d2aa07a7934351a00be66b35078641df068fa2fbac5919d5389ffa5d6dffcf57",
       "atlas_id": "publication_syscoi_post_29810"
+    },
+    {
+      "post_id": 29812,
+      "content_sha256": "632663e4895758d6c1b4eeeeca48ffa4d1ce52f7f961e623726cd937734ba226",
+      "atlas_id": "publication_syscoi_post_29812"
+    },
+    {
+      "post_id": 29814,
+      "content_sha256": "a63323da00be24f0d2f27a163e8cb2bd33da00bde0154c1fa41bdc33029f5af8",
+      "atlas_id": "publication_syscoi_post_29814"
     }
   ],
   "nodes": [
@@ -842,6 +852,18 @@
       "id": "publication_syscoi_post_29810",
       "label": "What Counts: Evaluating for systemic change – Dartington Service Design Lab",
       "description": "Dartington convenes a two-year co-design initiative to develop a freely available approach to evaluating systemic change with children, young people, and families. Its rationale challenges retrospective accountability and existing power over what counts as evidence. Three groups shape the outputs and a steering group represents them; Dartington retains delivery accountability. Young people are to participate in governance and be paid. An open-space session on 21 January 2027 seeks wider participation. The guidance is proposed, not an evaluated intervention.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29812",
+      "label": "Local Opportunity Lab for NEET Young People – UKRI and ESRC (2026)",
+      "description": "This funding call seeks place-based labs to develop, test, and evaluate approaches to helping young people not in education, employment, or training. It envisages co-design with young people, local data and labour-market intelligence, work across barriers such as housing, transport, health and caring, rigorous evaluation of what works for whom in which contexts, and learning between labs. Applications close on 3 March 2027. The call specifies intended work; it does not demonstrate effectiveness.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29814",
+      "label": "National Clinical Services Plan – Statement of Intent – Welsh Government (2026)",
+      "description": "The statement of intent outlines a ten-year national clinical services plan for Wales, with a full plan expected in spring 2027. It recognises wider determinants of health and describes local provision where appropriate and safe, rehabilitation closer to home, and concentration of more specialist services where workforce skills and equipment require it. It is a prospective policy statement, not evidence of implementation or achieved outcomes.",
       "entity_type": "publication"
     }
   ],
@@ -4036,10 +4058,85 @@
           "locator": "Call text, participation and consent information, and subsequent peer reflection"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29812_what_counts_52",
+      "source": "publication_syscoi_post_29812",
+      "target": "publication_syscoi_post_29810",
+      "relation_type": "complements",
+      "plain_phrase": "sets a different prospective evaluation task alongside",
+      "scope_conditions": "The UKRI call asks local labs to co-design interventions and evaluate what works for young people in particular contexts, including cost. Dartington proposes co-design of the approach to evaluation itself, with paid young people and representative governance. This is an editorial comparison of distinct prospective work, not a claim of intellectual descent or effectiveness.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29812,
+          "url": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/",
+          "locator": "Scope; Objectives, co-design and robust evaluation"
+        },
+        {
+          "post_id": 29810,
+          "url": "https://www.dartington.org.uk/what-counts",
+          "locator": "Working collectively and FAQs on governance and outputs"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29812_evaluation_52",
+      "source": "publication_syscoi_post_29812",
+      "target": "practice_lab_evaluation_and_reflexivity",
+      "relation_type": "complements",
+      "plain_phrase": "sets contextual evaluation questions alongside",
+      "scope_conditions": "The funding call asks for robust evidence of what works for whom in different local contexts and learning across labs. This provides a concrete prospective evaluation problem alongside the atlas practice rehearsal; the funding specification does not adopt or validate the rehearsal.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29812,
+          "url": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/",
+          "locator": "Scope; Objectives, local data, evaluation and learning across places"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29814_boundary_52",
+      "source": "publication_syscoi_post_29814",
+      "target": "concept_boundary",
+      "relation_type": "questions_default_boundary",
+      "plain_phrase": "makes clinical service location a practical question of",
+      "scope_conditions": "The statement proposes care closer to home where safe and appropriate, while concentrating specialist capacity where expertise and equipment require it. This poses a substantive question about where service boundaries should lie, not a claim that the policy applies a named systems method or that the arrangements have succeeded.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29814,
+          "url": "https://www.gov.wales/written-statement-national-clinical-services-plan-statement-intent",
+          "locator": "Emerging Themes, models of care and specialist service provision"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29814_ukri_52",
+      "source": "publication_syscoi_post_29814",
+      "target": "publication_syscoi_post_29812",
+      "relation_type": "complements",
+      "plain_phrase": "identifies cross-sector conditions alongside",
+      "scope_conditions": "The Welsh statement recognises determinants such as housing, education and employment; the UKRI call asks labs to address locally specific barriers including health, housing, transport and caring. The outcomes and governing arrangements differ. The comparison concerns prospective action across sectors, not shared authorship, influence or evidence of impact.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29814,
+          "url": "https://www.gov.wales/written-statement-national-clinical-services-plan-statement-intent",
+          "locator": "Opening paragraphs on wider determinants and whole-government approach"
+        },
+        {
+          "post_id": 29812,
+          "url": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/",
+          "locator": "Scope, barriers and local context"
+        }
+      ]
     }
   ],
   "delta_posts": [
-    29810
+    29812,
+    29814
   ],
   "legacy_review": [
     {

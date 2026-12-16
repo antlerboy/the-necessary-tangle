@@ -1,5 +1,10 @@
 # Next work
 
+## 0.52 candidate — 16 December 2026
+
+Two public SysCoI readings (29812, 29814) add four located editorial candidate connections on contextual evaluation, youth participation, cross-sector conditions, and clinical service boundaries. The 0.51 observations and decision packet are frozen for historical validation; no earlier human review decisions are changed. The funding call and Welsh statement are prospective, not evidence of effectiveness. Full historical and current validation, the Pages gate, and live per-ID evidence and link checks are required before declaring integration complete. Existing FedCSIS legacy reading remains pending substantive source evidence.
+
+
 ## SysCoI 0.51 intake – 15 December 2026
 
 Integrate the public Dartington What Counts source (29810), preserving the frozen 0.50 history and the three candidate evidence relationships. Complete exact-head full validation and live public graph verification; no wider corpus work or editorial acceptance.

@@ -1,5 +1,10 @@
 # Automatic public SysCoI resource intake
 
+## 0.52 candidate — 16 December 2026
+
+Two public SysCoI readings (29812, 29814) add four located editorial candidate connections on contextual evaluation, youth participation, cross-sector conditions, and clinical service boundaries. The 0.51 observations and decision packet are frozen for historical validation; no earlier human review decisions are changed. The funding call and Welsh statement are prospective, not evidence of effectiveness. Full historical and current validation, the Pages gate, and live per-ID evidence and link checks are required before declaring integration complete. Existing FedCSIS legacy reading remains pending substantive source evidence.
+
+
 ## Scope and visible result
 
 The existing hourly publication worker owns this intake. There is no separate collector or new schedule. It observes public posts on WordPress site `130780538`, `https://stream.syscoi.com/`, and maintains `sources/syscoi/intake.json` in `antlerboy/the-necessary-tangle` on `main`.
