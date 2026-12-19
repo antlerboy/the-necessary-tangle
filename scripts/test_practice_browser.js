@@ -1,5 +1,6 @@
 /* Browser regression tests for the built or deployed practice pages. */
 const {chromium}=require('playwright');
+const {readWith503Retry,verifyRetryPolicy}=require('./live-http-retry.cjs');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
@@ -12,6 +13,7 @@ let server,browser;
 const errors=[];
 const report={status:'running',pages:0,questions:0,checks:[],base:process.env.PRACTICE_BASE_URL||'local build'};
 async function main(){
+ await verifyRetryPolicy();
  let base=process.env.PRACTICE_BASE_URL;
  if(!base){
   server=http.createServer((req,res)=>{let pathname=decodeURIComponent(new URL(req.url,'http://test').pathname);let target=path.resolve(root,'.'+pathname);if(!target.startsWith(root+path.sep)&&target!==root){res.writeHead(403);return res.end();}try{if(fs.statSync(target).isDirectory())target=path.join(target,'index.html');const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.zip':'application/zip'};res.writeHead(200,{'Content-Type':mime[path.extname(target)]||'application/octet-stream','Cache-Control':'no-store'});res.end(fs.readFileSync(target));}catch(_){res.writeHead(404);res.end('Not found');}});
@@ -28,7 +30,7 @@ async function main(){
  await page.locator('[data-filter]').fill('');assert.equal(await page.locator('[data-lab-card]:visible').count(),26);
  await page.screenshot({path:path.join(output,'home-desktop.png'),fullPage:true});report.checks.push('method search');
  for(const lab of pack.labs){
-  const response=await page.goto(start+lab.id+'/',{waitUntil:'load'});assert.equal(response.status(),200,lab.id);
+  const response=await readWith503Retry(()=>page.goto(start+lab.id+'/',{waitUntil:'load'}),{live:Boolean(process.env.PRACTICE_BASE_URL),label:lab.id});assert.equal(response.status(),200,lab.id);
   assert.equal(await page.locator('h1').count(),1);assert(await page.locator('h1').innerText());
   assert.equal(await page.locator('[data-check]').count(),lab.checks.length);
   const unlabelled=await page.locator('input,textarea,select').evaluateAll(els=>els.filter(el=>!el.closest('label')&&!el.getAttribute('aria-label')&&!document.querySelector('label[for="'+el.id+'"]')).length);

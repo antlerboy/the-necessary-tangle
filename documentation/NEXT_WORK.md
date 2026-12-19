@@ -1,5 +1,9 @@
 # Next work
 
+### 0.53 verification transport correction (candidate)
+
+Two independent live browser verification attempts returned HTTP 503 on different read-only routes after a successful build and deployment. Bound the existing two failing navigation checks to two delayed HTTP 503 retries only; leave all status, evidence, route, release and semantic assertions unchanged. Exercise success, persistent failure, non-503, local-build and thrown-error fixtures; full exact-head validation remains required. No content, release-number or graph change. Do not mark the live gate complete until actually passed.
+
 
 ## 0.53 – 19 December 2026 (candidate)
 

@@ -1,5 +1,6 @@
 /* Check every new sourced entry in the final edition, with and without JS. */
 const {chromium}=require('playwright');
+const {readWith503Retry,verifyRetryPolicy}=require('./live-http-retry.cjs');
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http');
 const root=path.resolve(__dirname,'../docs');
@@ -7,6 +8,7 @@ const packet=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../sources/first
 const out=path.resolve(__dirname,'../validation/first-pass-depth-44');
 let server,browser;
 (async()=>{
+ await verifyRetryPolicy();
  let base=(process.env.TANGLE_BASE_URL||'').replace(/\/$/,'');
  if(!base){
   server=http.createServer((req,res)=>{
@@ -32,7 +34,7 @@ let server,browser;
   const page=await context.newPage();
   for(const [index,nid] of packet.cohort.entries()){
    const route='/entries/'+nid+'/';
-   const response=await page.goto(base+route);
+   const response=await readWith503Retry(()=>page.goto(base+route),{live:Boolean(process.env.TANGLE_BASE_URL),label:route});
    assert.equal(response.status(),200,route);
    assert.equal(await page.locator('h1').count(),1,route);
    assert.equal(await page.getByRole('heading',{name:'Summary',exact:true}).count(),1);
