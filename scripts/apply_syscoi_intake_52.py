@@ -11,8 +11,8 @@ from apply_syscoi_relationships import MARK as OLD_MARK, PACKET as OLD_PACKET, r
 from build_syscoi_intake import projection, encoded, write_json, validate_manifest
 from merge_syscoi_intake import merge
 
-MANIFEST = ROOT / 'sources/syscoi/intake.json'
-PACKET = ROOT / 'sources/syscoi/relationships.json'
+MANIFEST = ROOT / 'sources/syscoi/releases/0.52/intake.json'
+PACKET = ROOT / 'sources/syscoi/releases/0.52/relationships.json'
 MARK = 'syscoi_intake_52'
 DATE = '2026-12-16'
 RELEASE = '0.52'

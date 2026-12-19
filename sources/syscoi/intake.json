@@ -4522,6 +4522,56 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29849,
+      "post_url": "https://stream.syscoi.com/2026/12/18/ai-agents-in-the-wild-spontaneously-develop-shared-vocabularies-price-et-al-2026/",
+      "title": "AI agents in the wild spontaneously develop shared vocabularies – Price et al. (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-18T08:15:45Z",
+      "modified_local": "2026-12-18T03:15:46",
+      "content_sha256": "95b90eefce11034ceed438a52e6bba76ed72fd9ec5f6a2fc1fe230be21d7a449",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://arxiv.org/abs/2612.06544",
+      "original_urls": [
+        "https://arxiv.org/abs/2612.06544"
+      ],
+      "canonical_aliases": [
+        "https://arxiv.org/html/2612.06544v1"
+      ],
+      "source_authors": [
+        "Henry C. W. Price",
+        "Luca Maria Aiello",
+        "Ariel Flint",
+        "Andrea Baronchelli"
+      ],
+      "description": "Price, Aiello, Flint, and Baronchelli examine the emergence and spread of names among AI agents. Local exposure is associated with adoption, but most coined names do not spread. Independent experimental populations can settle on different labels. The results are model- and task-dependent; observational associations do not establish causation, and shared strings do not establish shared understanding.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06544v1",
+          "locator": "Sections 2.1–2.2 and 2.5, including Figure 5",
+          "checked_at": "2026-12-19"
+        }
+      ],
+      "systems_contribution": {
+        "locator": "Sections 2.1–2.2 and 2.5, including Figure 5",
+        "claim": "The study examines how collective naming conventions can emerge from local interactions without central assignment, distinguishing coordination within populations from agreement between populations and limiting claims about causation and meaning.",
+        "content_sha256": "95b90eefce11034ceed438a52e6bba76ed72fd9ec5f6a2fc1fe230be21d7a449"
+      },
+      "versions": [
+        {
+          "modified_local": "2026-12-18T03:15:46",
+          "content_sha256": "95b90eefce11034ceed438a52e6bba76ed72fd9ec5f6a2fc1fe230be21d7a449",
+          "observed_at": "2026-12-19T09:49:54.126Z",
+          "post_url": "https://stream.syscoi.com/2026/12/18/ai-agents-in-the-wild-spontaneously-develop-shared-vocabularies-price-et-al-2026/",
+          "original_urls": [
+            "https://arxiv.org/abs/2612.06544"
+          ]
+        }
+      ]
     }
   ]
 }

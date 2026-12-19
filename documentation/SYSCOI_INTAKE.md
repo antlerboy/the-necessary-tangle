@@ -1,5 +1,10 @@
 # Editorial selection for the SysCoI collection
 
+
+## 0.53 – 19 December 2026 (candidate)
+
+Add SysCoI post 29849 (Price et al., preprint) with two located, interpreted relationships: self-organisation and a bounded comparison with the existing vibrating-material reading 29398. Freeze 0.52 inputs, preserve prior review decisions and exclusions, and require the full validation/browser gates and live readback before declaring release. The observational association is not causal evidence and shared strings do not establish shared understanding.
+
 ## 0.52 corrected edition – 16 December 2026
 
 The clinical services assessment (29833) replaces two out-of-scope notices. Verify all four connections and the absence of both withdrawn notices in the public register, evidence, and graph. Preserve the frozen 0.51 observations and all earlier decisions.
