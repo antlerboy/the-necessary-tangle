@@ -1,8 +1,8 @@
 {
-  "release": "0.52",
-  "title": "Who can change the clinical plan?",
+  "release": "0.53",
+  "title": "New reading: how naming conventions emerge",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-16-syscoi-place-and-care/",
+  "release_route": "/updates/2026-12-19-syscoi-vocabulary/",
   "cohort": [
     27809,
     29596,
@@ -462,6 +462,11 @@
       "post_id": 29833,
       "content_sha256": "ec8e79cb589f34c5751178356cf9d2a026048af87fea5ec861947c7d2f9abd1e",
       "atlas_id": "publication_syscoi_post_29833"
+    },
+    {
+      "post_id": 29849,
+      "content_sha256": "95b90eefce11034ceed438a52e6bba76ed72fd9ec5f6a2fc1fe230be21d7a449",
+      "atlas_id": "publication_syscoi_post_29849"
     }
   ],
   "nodes": [
@@ -853,6 +858,12 @@
       "id": "publication_syscoi_post_29833",
       "label": "Is the plan a viable system? Wales’s National Clinical Services Plan – Benjamin P Taylor (2026)",
       "description": "Benjamin P Taylor applies Stafford Beer’s Viable System Model to the proposed Welsh clinical plan. Transferring work can reduce the opportunity to train staff locally, strengthening the subsequent case for making the transfer permanent. Home dialysis and a hypothetical missed visit illustrate how decision rights, resources, and independent checks affect the autonomy of patients and clinical teams.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29849",
+      "label": "AI agents in the wild spontaneously develop shared vocabularies – Price et al. (2026)",
+      "description": "Price, Aiello, Flint, and Baronchelli examine the emergence and spread of names among AI agents. Local exposure is associated with adoption, but most coined names do not spread. Independent experimental populations can settle on different labels. The results are model- and task-dependent; observational associations do not establish causation, and shared strings do not establish shared understanding.",
       "entity_type": "publication"
     }
   ],
@@ -4111,10 +4122,47 @@
           "locator": "Taylor, Is the plan a viable system?, v0.02, pp. 4–5 – Who gets to invent the options? and Who pays the electricity bill?"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29849_self_organisation_53",
+      "source": "publication_syscoi_post_29849",
+      "target": "concept_self_organisation",
+      "relation_type": "illustrates",
+      "plain_phrase": "illustrates the emergence of local conventions through",
+      "scope_conditions": "Local exchanges among agents can produce conventions within a population without central assignment of names. The observation is bounded by the model and task; it does not establish shared understanding or causal effects of exposure.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29849,
+          "url": "https://arxiv.org/html/2612.06544v1",
+          "locator": "Sections 2.1–2.2 and 2.5, including Figure 5"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29849_comparison_53",
+      "source": "publication_syscoi_post_29849",
+      "target": "publication_syscoi_post_29398",
+      "relation_type": "analogous_to",
+      "plain_phrase": "can be compared with another form of local-to-collective coordination in",
+      "scope_conditions": "Naming conventions among AI agents and collective synchronisation in a vibrating material both invite examination of how local interactions generate collective behaviour. Linguistic adoption and non-reciprocal physical coupling are different mechanisms; neither equivalence nor historical influence is asserted.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29849,
+          "url": "https://arxiv.org/html/2612.06544v1",
+          "locator": "Sections 2.1–2.2 and 2.5, including Figure 5"
+        },
+        {
+          "post_id": 29398,
+          "locator": "14 October 2026 report; non-reciprocal interactions; 2D honeycomb material",
+          "url": "https://www.birmingham.ac.uk/news/2026/chaos-to-coordination-vibrating-material-organises-itself-into-a-single-rhythm"
+        }
+      ]
     }
   ],
   "delta_posts": [
-    29833
+    29849
   ],
   "legacy_review": [
     {
