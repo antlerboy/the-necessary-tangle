@@ -4572,6 +4572,55 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29882,
+      "post_url": "https://stream.syscoi.com/2026/12/26/estimating-the-economic-complexity-of-services-through-the-organization-of-work-stojkoski-et-al-2026/",
+      "title": "Estimating the Economic Complexity of Services through the Organization of Work – Stojkoski et al. (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-26T08:13:29Z",
+      "modified_local": "2026-12-26T03:13:29",
+      "content_sha256": "002d44ff754ad9ee4d9d42e1b05ffe7b0f6d15cd78f641ca41884ed833fb98b8",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://arxiv.org/abs/2612.34847",
+      "original_urls": [
+        "https://arxiv.org/abs/2612.34847"
+      ],
+      "canonical_aliases": [
+        "https://arxiv.org/pdf/2612.34847"
+      ],
+      "source_authors": [
+        "Viktor Stojkoski",
+        "Petar Jolakoski",
+        "César A. Hidalgo"
+      ],
+      "description": "Stojkoski, Jolakoski and Hidalgo extend economic complexity measurement to services by treating occupation–industry pairs as activities in employment data. Their co-specialisation network relates existing job specialisations to subsequent entry and exit, with industrial relatedness more strongly associated with transitions than occupational relatedness. These are associations, not causal estimates; the underlying sample omits several major economies.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.34847",
+          "locator": "Data and Methods, pp. 6–10; Table 4, PDF p. 21; Figure 2 and accompanying discussion, PDF p. 22",
+          "checked_at": "2026-12-26"
+        }
+      ],
+      "systems_contribution": {
+        "locator": "Data and Methods, pp. 6–10; Table 4, PDF p. 21; Figure 2 and accompanying discussion, PDF p. 22",
+        "claim": "The country–job specialisation network extends economic complexity metrics to services. Relatedness based on co-specialisation relates existing employment structure to subsequent diversification, with industry associations stronger than occupation associations; the analysis does not establish causal effects.",
+        "content_sha256": "002d44ff754ad9ee4d9d42e1b05ffe7b0f6d15cd78f641ca41884ed833fb98b8"
+      },
+      "versions": [
+        {
+          "modified_local": "2026-12-26T03:13:29",
+          "content_sha256": "002d44ff754ad9ee4d9d42e1b05ffe7b0f6d15cd78f641ca41884ed833fb98b8",
+          "observed_at": "2026-12-26T08:51:01.249Z",
+          "post_url": "https://stream.syscoi.com/2026/12/26/estimating-the-economic-complexity-of-services-through-the-organization-of-work-stojkoski-et-al-2026/",
+          "original_urls": [
+            "https://arxiv.org/abs/2612.34847"
+          ]
+        }
+      ]
     }
   ]
 }
