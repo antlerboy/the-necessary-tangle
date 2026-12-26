@@ -1,5 +1,10 @@
 # Current Tangle state
 
+## 0.54 – 26 December 2026 (candidate)
+
+Add SysCoI post 29882 with a located, interpreted application of network analysis to occupation–industry specialisations and economic complexity. Preserve the frozen 0.53 inputs and all prior decisions. Data and Methods and Table 4/Figure 2 support association, not causation. Validate historical stages, the full current build, browser checks, and live public hashes and graph evidence before declaring publication.
+
+
 
 ## 0.53 – 19 December 2026 (candidate)
 

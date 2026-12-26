@@ -1,8 +1,8 @@
 {
-  "release": "0.53",
-  "title": "New reading: how naming conventions emerge",
+  "release": "0.54",
+  "title": "New reading: economic complexity and the organisation of work",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-19-syscoi-vocabulary/",
+  "release_route": "/updates/2026-12-26-syscoi-economic-complexity/",
   "cohort": [
     27809,
     29596,
@@ -467,6 +467,11 @@
       "post_id": 29849,
       "content_sha256": "95b90eefce11034ceed438a52e6bba76ed72fd9ec5f6a2fc1fe230be21d7a449",
       "atlas_id": "publication_syscoi_post_29849"
+    },
+    {
+      "post_id": 29882,
+      "content_sha256": "002d44ff754ad9ee4d9d42e1b05ffe7b0f6d15cd78f641ca41884ed833fb98b8",
+      "atlas_id": "publication_syscoi_post_29882"
     }
   ],
   "nodes": [
@@ -864,6 +869,12 @@
       "id": "publication_syscoi_post_29849",
       "label": "AI agents in the wild spontaneously develop shared vocabularies – Price et al. (2026)",
       "description": "Price, Aiello, Flint, and Baronchelli examine the emergence and spread of names among AI agents. Local exposure is associated with adoption, but most coined names do not spread. Independent experimental populations can settle on different labels. The results are model- and task-dependent; observational associations do not establish causation, and shared strings do not establish shared understanding.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29882",
+      "label": "Estimating the Economic Complexity of Services through the Organization of Work – Stojkoski et al. (2026)",
+      "description": "Stojkoski, Jolakoski and Hidalgo extend economic complexity measurement to services by treating occupation–industry pairs as activities in employment data. Their co-specialisation network relates existing job specialisations to subsequent entry and exit, with industrial relatedness more strongly associated with transitions than occupational relatedness. These are associations, not causal estimates; the underlying sample omits several major economies.",
       "entity_type": "publication"
     }
   ],
@@ -4159,10 +4170,26 @@
           "url": "https://www.birmingham.ac.uk/news/2026/chaos-to-coordination-vibrating-material-organises-itself-into-a-single-rhythm"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29882_networks_54",
+      "source": "publication_syscoi_post_29882",
+      "target": "concept_networks",
+      "relation_type": "applies",
+      "plain_phrase": "applies co-specialisation network analysis to the organisation of work",
+      "scope_conditions": "The country–job specialisation network extends economic complexity metrics to services. Relatedness based on co-specialisation relates existing employment structure to subsequent diversification, with industry associations stronger than occupation associations; the analysis does not establish causal effects.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29882,
+          "url": "https://arxiv.org/pdf/2612.34847",
+          "locator": "Data and Methods, pp. 6–10; Table 4, PDF p. 21; Figure 2 and accompanying discussion, PDF p. 22"
+        }
+      ]
     }
   ],
   "delta_posts": [
-    29849
+    29882
   ],
   "legacy_review": [
     {

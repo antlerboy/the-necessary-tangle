@@ -1,5 +1,10 @@
 # Next work
 
+## 0.54 – 26 December 2026 (candidate)
+
+Add SysCoI post 29882 with a located, interpreted application of network analysis to occupation–industry specialisations and economic complexity. Preserve the frozen 0.53 inputs and all prior decisions. Data and Methods and Table 4/Figure 2 support association, not causation. Validate historical stages, the full current build, browser checks, and live public hashes and graph evidence before declaring publication.
+
+
 ### 0.53 verification transport correction (candidate)
 
 Two independent live browser verification attempts returned HTTP 503 on different read-only routes after a successful build and deployment. Bound the existing two failing navigation checks to two delayed HTTP 503 retries only; leave all status, evidence, route, release and semantic assertions unchanged. Exercise success, persistent failure, non-503, local-build and thrown-error fixtures; full exact-head validation remains required. No content, release-number or graph change. Do not mark the live gate complete until actually passed.
