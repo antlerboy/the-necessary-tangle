@@ -1,5 +1,9 @@
 # Editorial selection for the SysCoI collection
 
+## 0.55 – 27 December 2026 (candidate)
+
+Add the grouped SCiO January programme reading (29885), with two located candidate connections: Carroll’s adaptation of leverage points and the Belgian session’s planned application of critical systems heuristics. Preserve all 0.54 observations and decisions, distinguish proposed practice from demonstrated results, and verify the full validation, public graph and live deployment gates before declaring publication.
+
 ## 0.54 – 26 December 2026 (candidate)
 
 Add SysCoI post 29882 with a located, interpreted application of network analysis to occupation–industry specialisations and economic complexity. Preserve the frozen 0.53 inputs and all prior decisions. Data and Methods and Table 4/Figure 2 support association, not causation. Validate historical stages, the full current build, browser checks, and live public hashes and graph evidence before declaring publication.

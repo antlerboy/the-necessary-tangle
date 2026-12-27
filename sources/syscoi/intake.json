@@ -4621,6 +4621,69 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29885,
+      "post_url": "https://stream.syscoi.com/2026/12/27/scio-january-2027-uk-virtual-open-meeting-and-belgium-critical-systems-heuristics/",
+      "title": "SCiO UK Virtual Open Meeting, 18 January 2027 18:30 GMT (free online); SCiO Belgium Deep Dive Intervisie: Critical Systems Heuristics, 21 January 2027 18:00 CET (€30)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-27T08:19:32Z",
+      "modified_local": "2026-12-27T03:19:32",
+      "content_sha256": "dd5610941a94ffc48cde04ccc96e1a7c0a166e87f94caf0363b5b347a10afc4e",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://stream.syscoi.com/2026/12/27/scio-january-2027-uk-virtual-open-meeting-and-belgium-critical-systems-heuristics/",
+      "original_urls": [
+        "https://www.systemspractice.org/events/scio-uk-virtual-open-meeting-january-2027",
+        "https://www.systemspractice.org/resources/transform-any-system-transform-its-problems",
+        "https://www.systemspractice.org/resources/42-addressing-societal-level-policy-problems-systems-principles",
+        "https://www.systemspractice.org/events/deep-dive-intervisie-critical-systems-heuristics-1"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Ken Carroll",
+        "Patrick Hoverstadt",
+        "Systems and Complexity in Organisation (SCiO)"
+      ],
+      "description": "Ken Carroll proposes working on the problems to which structures and rules were responses, using BUMPSPARRING and a reinterpretation of Meadows’ leverage points. Patrick Hoverstadt introduces the prospective 42 systems-principles initiative. SCiO Belgium proposes using critical systems heuristics with participants’ own cases to question boundaries, relevant knowledge, affected parties and influence. The abstracts describe proposed practice, not evaluated outcomes.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://www.systemspractice.org/resources/transform-any-system-transform-its-problems",
+          "locator": "Opening explanation and proposal paragraphs on problems, structures and leverage points",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "url": "https://www.systemspractice.org/resources/42-addressing-societal-level-policy-problems-systems-principles",
+          "locator": "Abstract introducing 42 and societal-level policy problems",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "url": "https://www.systemspractice.org/events/deep-dive-intervisie-critical-systems-heuristics-1",
+          "locator": "Event description and real-case peer inquiry",
+          "checked_at": "2026-12-27"
+        }
+      ],
+      "systems_contribution": {
+        "locator": "Ken Carroll, Transform any system – transform its problems, opening explanation and proposal paragraphs; SCiO Belgium, Deep Dive Intervisie, event description and real-case practice paragraphs",
+        "claim": "Carroll’s abstract proposes changing the problems to which structures and rules were responses, explicitly relating this to Meadows’ leverage points. The Belgian event description proposes applying critical systems heuristics to real cases to question boundary judgements and roles. These are prospective practices.",
+        "content_sha256": "dd5610941a94ffc48cde04ccc96e1a7c0a166e87f94caf0363b5b347a10afc4e"
+      },
+      "versions": [
+        {
+          "modified_local": "2026-12-27T03:19:32",
+          "content_sha256": "dd5610941a94ffc48cde04ccc96e1a7c0a166e87f94caf0363b5b347a10afc4e",
+          "observed_at": "2026-12-27T08:45:00Z",
+          "post_url": "https://stream.syscoi.com/2026/12/27/scio-january-2027-uk-virtual-open-meeting-and-belgium-critical-systems-heuristics/",
+          "original_urls": [
+            "https://www.systemspractice.org/events/scio-uk-virtual-open-meeting-january-2027",
+            "https://www.systemspractice.org/resources/transform-any-system-transform-its-problems",
+            "https://www.systemspractice.org/resources/42-addressing-societal-level-policy-problems-systems-principles",
+            "https://www.systemspractice.org/events/deep-dive-intervisie-critical-systems-heuristics-1"
+          ]
+        }
+      ]
     }
   ]
 }

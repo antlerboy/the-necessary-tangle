@@ -1,8 +1,8 @@
 {
-  "release": "0.54",
-  "title": "New reading: economic complexity and the organisation of work",
+  "release": "0.55",
+  "title": "New reading: SCiO’s problem transformation and critical systems heuristics practice",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-26-syscoi-economic-complexity/",
+  "release_route": "/updates/2026-12-27-syscoi-scio-practice/",
   "cohort": [
     27809,
     29596,
@@ -472,6 +472,11 @@
       "post_id": 29882,
       "content_sha256": "002d44ff754ad9ee4d9d42e1b05ffe7b0f6d15cd78f641ca41884ed833fb98b8",
       "atlas_id": "publication_syscoi_post_29882"
+    },
+    {
+      "post_id": 29885,
+      "content_sha256": "dd5610941a94ffc48cde04ccc96e1a7c0a166e87f94caf0363b5b347a10afc4e",
+      "atlas_id": "publication_syscoi_post_29885"
     }
   ],
   "nodes": [
@@ -875,6 +880,12 @@
       "id": "publication_syscoi_post_29882",
       "label": "Estimating the Economic Complexity of Services through the Organization of Work – Stojkoski et al. (2026)",
       "description": "Stojkoski, Jolakoski and Hidalgo extend economic complexity measurement to services by treating occupation–industry pairs as activities in employment data. Their co-specialisation network relates existing job specialisations to subsequent entry and exit, with industrial relatedness more strongly associated with transitions than occupational relatedness. These are associations, not causal estimates; the underlying sample omits several major economies.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29885",
+      "label": "SCiO January 2027 – problem transformation and critical systems heuristics",
+      "description": "Ken Carroll proposes working on the problems to which structures and rules were responses, using BUMPSPARRING and a reinterpretation of Meadows’ leverage points. Patrick Hoverstadt introduces the prospective 42 systems-principles initiative. SCiO Belgium proposes using critical systems heuristics with participants’ own cases to question boundaries, relevant knowledge, affected parties and influence. The abstracts describe proposed practice, not evaluated outcomes.",
       "entity_type": "publication"
     }
   ],
@@ -4186,10 +4197,42 @@
           "locator": "Data and Methods, pp. 6–10; Table 4, PDF p. 21; Figure 2 and accompanying discussion, PDF p. 22"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29885_leverage_55",
+      "source": "publication_syscoi_post_29885",
+      "target": "concept_leverage_points",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "uses a reconsideration of leverage points to argue for changing the problems to which structures respond",
+      "scope_conditions": "Carroll’s abstract treats persistent rules and structures as responses to earlier problems, proposing work on those problems and explicitly reconsidering Meadows’ leverage points. This is the speaker’s proposed approach, not evidence that the intervention succeeds.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29885,
+          "url": "https://www.systemspractice.org/resources/transform-any-system-transform-its-problems",
+          "locator": "Opening explanation and proposal paragraphs on structures, BUMPSPARRING and Meadows’ leverage points"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29885_csh_55",
+      "source": "publication_syscoi_post_29885",
+      "target": "method_or_methodology_critical_systems_heuristics_csh",
+      "relation_type": "applies",
+      "plain_phrase": "proposes applying critical systems heuristics to participants’ real cases",
+      "scope_conditions": "SCiO Belgium describes a peer-practice session using CSH to examine which people, expertise and interests count, and what boundaries could be changed. The description is a prospective use of the method, not evidence of its effectiveness.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29885,
+          "url": "https://www.systemspractice.org/events/deep-dive-intervisie-critical-systems-heuristics-1",
+          "locator": "Event description, paragraphs on critical systems heuristics and real-case peer inquiry"
+        }
+      ]
     }
   ],
   "delta_posts": [
-    29882
+    29885
   ],
   "legacy_review": [
     {
