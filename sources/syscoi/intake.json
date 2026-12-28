@@ -4684,6 +4684,58 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29888,
+      "post_url": "https://stream.syscoi.com/2026/12/28/memory-from-coupled-instabilities-in-unfolded-crumpled-sheets-shohat-et-al-2022/",
+      "title": "Memory from coupled instabilities in unfolded crumpled sheets – Shohat et al. (2022)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-28T09:01:52Z",
+      "modified_local": "2026-12-28T04:01:53",
+      "content_sha256": "691930903492351fa964776214bfa782dcb25375df360ea1197acc6ef753a9dd",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://doi.org/10.1073/pnas.2200028119",
+      "original_urls": [
+        "https://doi.org/10.1073/pnas.2200028119",
+        "https://arxiv.org/abs/2109.05212"
+      ],
+      "canonical_aliases": [
+        "https://arxiv.org/abs/2109.05212",
+        "https://arxiv.org/html/2109.05212v2"
+      ],
+      "source_authors": [
+        "Dor Shohat",
+        "Daniel Hexner",
+        "Yoav Lahini"
+      ],
+      "description": "Shohat, Hexner, and Lahini show that cyclic compression of unfolded crumpled Mylar can preserve a memory of the largest applied displacement and, after training, nested return-point memories. Imaging and local probing identify interacting bistable regions; a model reproduces the collective response. Approximate repeatability and slow creep limit the analogy with digital memory.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://arxiv.org/html/2109.05212v2",
+          "locator": "Results and Discussion, Global Response, Return Point Memory, Mesoscopic Excitations, and Interactions Between Hysterons; Figs 1–5",
+          "checked_at": "2026-12-28"
+        }
+      ],
+      "systems_contribution": {
+        "locator": "Results and Discussion, Global Response, Return Point Memory, Mesoscopic Excitations, and Interactions Between Hysterons; Figs 1–5",
+        "claim": "The collective configurations and transitions of interacting local geometric instabilities account for a macroscopic, history-dependent mechanical response. This is an experimentally supported example of emergence across scales in a particular material and loading regime, not a general claim about memory in other systems.",
+        "content_sha256": "691930903492351fa964776214bfa782dcb25375df360ea1197acc6ef753a9dd"
+      },
+      "versions": [
+        {
+          "modified_local": "2026-12-28T04:01:53",
+          "content_sha256": "691930903492351fa964776214bfa782dcb25375df360ea1197acc6ef753a9dd",
+          "observed_at": "2026-12-28T10:48:45.430Z",
+          "post_url": "https://stream.syscoi.com/2026/12/28/memory-from-coupled-instabilities-in-unfolded-crumpled-sheets-shohat-et-al-2022/",
+          "original_urls": [
+            "https://doi.org/10.1073/pnas.2200028119",
+            "https://arxiv.org/abs/2109.05212"
+          ]
+        }
+      ]
     }
   ]
 }

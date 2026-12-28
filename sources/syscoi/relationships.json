@@ -1,8 +1,8 @@
 {
-  "release": "0.55",
-  "title": "New reading: SCiO’s problem transformation and critical systems heuristics practice",
+  "release": "0.56",
+  "title": "New reading: mechanical memory and interacting instabilities",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-27-syscoi-scio-practice/",
+  "release_route": "/updates/2026-12-28-syscoi-mechanical-memory/",
   "cohort": [
     27809,
     29596,
@@ -477,6 +477,11 @@
       "post_id": 29885,
       "content_sha256": "dd5610941a94ffc48cde04ccc96e1a7c0a166e87f94caf0363b5b347a10afc4e",
       "atlas_id": "publication_syscoi_post_29885"
+    },
+    {
+      "post_id": 29888,
+      "content_sha256": "691930903492351fa964776214bfa782dcb25375df360ea1197acc6ef753a9dd",
+      "atlas_id": "publication_syscoi_post_29888"
     }
   ],
   "nodes": [
@@ -886,6 +891,12 @@
       "id": "publication_syscoi_post_29885",
       "label": "SCiO January 2027 – problem transformation and critical systems heuristics",
       "description": "Ken Carroll proposes working on the problems to which structures and rules were responses, using BUMPSPARRING and a reinterpretation of Meadows’ leverage points. Patrick Hoverstadt introduces the prospective 42 systems-principles initiative. SCiO Belgium proposes using critical systems heuristics with participants’ own cases to question boundaries, relevant knowledge, affected parties and influence. The abstracts describe proposed practice, not evaluated outcomes.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29888",
+      "label": "Memory from coupled instabilities in unfolded crumpled sheets – Shohat et al. (2022)",
+      "description": "Shohat, Hexner, and Lahini show that cyclic compression of unfolded crumpled Mylar can preserve a memory of the largest applied displacement and, after training, nested return-point memories. Imaging and local probing identify interacting bistable regions; a model reproduces the collective response. Approximate repeatability and slow creep limit the analogy with digital memory.",
       "entity_type": "publication"
     }
   ],
@@ -4229,10 +4240,26 @@
           "locator": "Event description, paragraphs on critical systems heuristics and real-case peer inquiry"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29888_emergence_56",
+      "source": "publication_syscoi_post_29888",
+      "target": "concept_emergence",
+      "relation_type": "illustrates",
+      "plain_phrase": "illustrates mechanical memory arising through interactions among local instabilities",
+      "scope_conditions": "The collective configurations and transitions of interacting local geometric instabilities account for a macroscopic, history-dependent mechanical response. This is an experimentally supported example of emergence across scales in a particular material and loading regime, not a general claim about memory in other systems.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29888,
+          "url": "https://arxiv.org/html/2109.05212v2",
+          "locator": "Results and Discussion, Global Response, Return Point Memory, Mesoscopic Excitations, and Interactions Between Hysterons; Figs 1–5"
+        }
+      ]
     }
   ],
   "delta_posts": [
-    29885
+    29888
   ],
   "legacy_review": [
     {
