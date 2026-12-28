@@ -1,5 +1,9 @@
 # Current Tangle state
 
+## 0.56 – 28 December 2026 (candidate)
+
+Add SysCoI post 29888, a study of mechanical memory in unfolded crumpled Mylar. Connect the located experimental and modelling evidence to emergence across scales, distinguishing approximate return-point memory from ideal digital memory. Freeze the 0.55 observations and decisions. Run full exact-head validation, reader checks, and independent public graph/deployment verification before declaring publication.
+
 ## 0.55 – 27 December 2026 (candidate)
 
 Add the grouped SCiO January programme reading (29885), with two located candidate connections: Carroll’s adaptation of leverage points and the Belgian session’s planned application of critical systems heuristics. Preserve all 0.54 observations and decisions, distinguish proposed practice from demonstrated results, and verify the full validation, public graph and live deployment gates before declaring publication.
