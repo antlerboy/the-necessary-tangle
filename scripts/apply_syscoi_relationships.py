@@ -262,6 +262,8 @@ def render_connections(data, intake, manifest=None):
                 continue
             i = p['atlas_id']
             out += '<h3>In the atlas</h3><p>' + atlas(i) + ' · ' + link('/#view=map&focus=' + i, 'Explore the map') + '</p>'
+            if data.get('neighbourhoods_58'):
+                out += '<p>' + link('/neighbourhoods/?entry=' + i, 'Explore this reading’s neighbourhood') + '</p>'
             for eid in p['edge_ids']:
                 e = edges[eid]
                 out += f'<div data-edge="{eid}"><p>' + atlas(e['source']) + ' ' + escape(e['plain_phrase']) + ' ' + atlas(e['target']) + '</p>'

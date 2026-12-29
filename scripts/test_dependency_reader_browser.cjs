@@ -85,7 +85,17 @@ async function checkViewport(base, width) {
   await gotoEntry(page, base, 'concept_boundary');
   const counts = await checkLanes(page, 'concept_boundary');
   assert.equal(counts.predecessors.length, 1, 'Boundary fixture changed; review its documented predecessor');
-  assert.equal(counts.dependents.length, 5, 'Boundary fixture changed; review its five documented dependents');
+  const boundaryDependents = ['concept_transduction', 'concept_bounded_applicability',
+    'law_or_principle_darkness_principle', 'law_or_principle_first_black_box_principle',
+    'law_or_principle_system_resonance_principle'];
+  if (await page.evaluate(() => !!window.TANGLE_DATA.neighbourhoods_58)) {
+    boundaryDependents.push('concept_autopoiesis');
+    const claim = await page.evaluate(() => window.TANGLE_DATA.edges.find(e => e.id === 'e58_boundary_auto'));
+    assert.equal(claim.relation_type, 'explanatory_prerequisite');
+    assert.equal(claim.assertion_mode, 'interpreted');
+    assert.equal(claim.claim_status, 'candidate');
+  }
+  assert.deepEqual(counts.dependents, boundaryDependents.sort(), 'Review each documented use of the boundary concept');
   assert.equal(await page.locator('#dependency-mode').inputValue(), 'necessary');
   assert.equal(await page.locator('#dependency-depth').inputValue(), '1');
   assert.equal(await page.locator('#dependency-related').isVisible(), false);
@@ -206,7 +216,7 @@ async function checkViewport(base, width) {
   const entryLinks = page.locator('#drawerBody .dependency-entry-links a');
   assert.equal(await entryLinks.count(), 2);
   assert.equal(await entryLinks.nth(0).textContent(), 'Necessary predecessors (1)');
-  assert.equal(await entryLinks.nth(1).textContent(), 'Dependent entries (5)');
+  assert.equal(await entryLinks.nth(1).textContent(), 'Dependent entries (' + counts.dependents.length + ')');
   assert.equal(new URL(await entryLinks.nth(0).getAttribute('href'), base).searchParams.get('side'), 'predecessors');
   await entryLinks.nth(0).click(); await ready(page, 'concept_boundary');
   assert.equal(new URL(page.url()).searchParams.get('side'), 'predecessors');
@@ -220,7 +230,7 @@ async function checkViewport(base, width) {
   const browseLinks = card.locator('.dependency-card-links a');
   assert.equal(await browseLinks.count(), 2);
   assert.equal(await browseLinks.nth(0).textContent(), 'Predecessors (1)');
-  assert.equal(await browseLinks.nth(1).textContent(), 'Dependents (5)');
+  assert.equal(await browseLinks.nth(1).textContent(), 'Dependents (' + counts.dependents.length + ')');
   for (const link of await browseLinks.all()) {
     const target = await link.boundingBox();
     assert.ok(target && target.width >= 44 && target.height >= 44, 'New browse dependency links need 44px pointer targets');
@@ -248,7 +258,7 @@ async function checkViewport(base, width) {
     await page.goto(base + '/entries/concept_boundary/', { waitUntil: 'load' });
     assert.equal(await page.locator('.dependency-summary').count(), 1);
     assert.equal(await page.locator('#predecessors h2').textContent(), 'Necessary predecessors (1)');
-    assert.equal(await page.locator('#dependents h2').textContent(), 'Dependent entries (5)');
+    assert.equal(await page.locator('#dependents h2').textContent(), 'Dependent entries (' + counts.dependents.length + ')');
     await noOverflow(page, 'Static prerequisite lists at ' + width);
     const redirects = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../sources/biographies-107-45/packet.json'), 'utf8')).identity_redirects;
     assert.equal(Object.keys(redirects).length, 5, 'Review the verified identity-redirect cohort');

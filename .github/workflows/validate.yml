@@ -85,6 +85,10 @@ jobs:
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
         run: node scripts/test_modelling_depth_46_browser.cjs
+      - name: Check neighbourhoods, connected pairs, and source links
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+        run: node scripts/test_neighbourhoods_browser.cjs
       - name: Preserve practice test results
         if: always()
         uses: actions/upload-artifact@v4
@@ -118,6 +122,7 @@ jobs:
             validation/method-choice/
             sources/practice-pack/method-choice-20261201/test-results/
             validation/modelling-depth-46/
+            validation/neighbourhoods/
             validation/home-carry-forward/
             validation/syscoi-intake-browser/
           if-no-files-found: ignore

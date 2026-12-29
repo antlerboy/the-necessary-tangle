@@ -147,6 +147,7 @@
       <div class="origin">
         <h2><a href="${internalHref('item', {id:mapFocus, from:'map'})}">${esc(focus.label)}</a></h2>
         <p>${summary}</p>${all}
+        <a class="broaden" href="/neighbourhoods/?entry=${encodeURIComponent(mapFocus)}">Explore this neighbourhood</a>
       </div>
       ${rows.length ? `<ul>${links}</ul>` : '<p class="map-empty">No connections here with these settings. Open the entry to check its description and sources.</p>'}
     </div>

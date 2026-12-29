@@ -1,8 +1,8 @@
 {
-  "release": "0.57",
-  "title": "New reading: requisite variety and Colorado River governance",
+  "release": "0.58",
+  "title": "What connects these entries?",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-29-syscoi-colorado-river/",
+  "release_route": "/updates/2026-12-29-neighbourhoods/",
   "cohort": [
     27809,
     29596,
@@ -4283,11 +4283,105 @@
           "locator": "Finding 1; section 2, Conventional Model and Systemic View Compared; section 4.3, Variety and survival are different failure modes"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29902_survival_58",
+      "source": "publication_syscoi_post_29902",
+      "target": "law_or_principle_system_survival_theorem",
+      "relation_type": "applies",
+      "plain_phrase": "tests the speed of institutional adaptation against the",
+      "scope_conditions": "A narrow range of responses and a slow rate of change call for different remedies. The review compares the speed of storage loss with the pace of institutional reform. This is its diagnosis.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "§4.3, Variety and survival are different failure modes, final two paragraphs"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_boundary_58",
+      "source": "publication_syscoi_post_29902",
+      "target": "concept_boundary",
+      "relation_type": "applies",
+      "plain_phrase": "asks what is excluded by the conventional river-management",
+      "scope_conditions": "A river account confined to storage, entitlements, and releases can miss shifts into groundwater and losses in power generation. The review proposes including these effects in the unit of inquiry.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "§4.1, paragraphs on the conventional boundary and on groundwater and hydropower"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_model_58",
+      "source": "publication_syscoi_post_29902",
+      "target": "law_or_principle_conant_ashby_theorem",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "questions the adequacy of separate sector models using the",
+      "scope_conditions": "The authors ask whether anyone can model the joint consequences of water, electricity, and development decisions. This use of a theorem as a diagnostic question does not test its formal conditions in the basin.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "§4.2, The model-adequacy problem, opening paragraphs"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_homeostasis_58",
+      "source": "publication_syscoi_post_29902",
+      "target": "law_or_principle_homeostasis_principle",
+      "relation_type": "applies",
+      "plain_phrase": "examines conflicts between the variables to be protected through the",
+      "scope_conditions": "Water retained to maintain upstream generating capacity cannot simultaneously meet a downstream release. The review asks who can address several thresholds together. It reports no trial of a common regulator.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "§4.4, Homeostasis without a homeostat, Lake Powell example"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_loop_58",
+      "source": "publication_syscoi_post_29902",
+      "target": "concept_positive_feedback",
+      "relation_type": "illustrates",
+      "plain_phrase": "describes a delay in cutting demand that can create",
+      "scope_conditions": "Drawing down a reserve can disguise the urgency of cutting demand. Continued withdrawals deplete the reserve further. This reading identifies a reinforcing mechanism. It establishes neither a measured loop gain nor a critical threshold.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "§4.5, A system driving itself to the edge, storage and delayed cuts"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_leverage_58",
+      "source": "publication_syscoi_post_29902",
+      "target": "concept_leverage_points",
+      "relation_type": "applies",
+      "plain_phrase": "compares changes to storage, information, and rules using",
+      "scope_conditions": "The review puts a shared observatory and a change in the rules for decisions at different levels in Meadows’s scheme. The proposed order of intervention is an argument, with effects still to be tested.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Table of principles preceding §4.1, row on Donella Meadows and twelve places to intervene"
+        }
+      ]
     }
   ],
-  "delta_posts": [
-    29902
-  ],
+  "delta_posts": [],
   "legacy_review": [
     {
       "post_id": 28846,
