@@ -515,6 +515,7 @@ reader-navigation:
 	python3 scripts/build_neighbourhoods.py
 	node --check docs/neighbourhoods/reader.js
 	node scripts/test_neighbourhoods.cjs
+	python3 scripts/verify_public_neighbourhoods.py
 
 .PHONY: apply-syscoi-recovery-48
 apply-syscoi-recovery-48:

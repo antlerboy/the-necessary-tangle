@@ -55,6 +55,10 @@ async function main() {
       if(!decision.atlas_id) continue;
       assert.equal(post.atlas_id,decision.atlas_id);
       assert(nodes.has(post.atlas_id));
+      const entryLink = page.locator('#connections-' + post.post_id + ' a[href^="/neighbourhoods/?entry="]');
+      assert.equal(await entryLink.count(),1);
+      assert.equal(await entryLink.getAttribute('href'),'/neighbourhoods/?entry=' + post.atlas_id);
+      assert.ok(await entryLink.isVisible());
       assert(post.edge_ids.length);
       // A reading can also evidence a claim between two other atlas entries.
       // Require a substantive incident edge AND exact source evidence for every displayed claim.
