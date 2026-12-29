@@ -1,5 +1,9 @@
 # Next work
 
+## 0.57 candidate – 29 December 2026
+
+Add public SysCoI 29902 as a candidate reading with a located, directed relationship to requisite variety. The source distinguishes variety of response from rate of adaptation, and proposes interventions rather than evaluating results. Preserve the frozen 0.56 history. Require full historical, current, reader, browser and live deployment validation before claiming release.
+
 ## 0.56 – 28 December 2026 (candidate)
 
 Add SysCoI post 29888, a study of mechanical memory in unfolded crumpled Mylar. Connect the located experimental and modelling evidence to emergence across scales, distinguishing approximate return-point memory from ideal digital memory. Freeze the 0.55 observations and decisions. Run full exact-head validation, reader checks, and independent public graph/deployment verification before declaring publication.

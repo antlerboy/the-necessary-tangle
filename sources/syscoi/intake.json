@@ -4736,6 +4736,51 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29902,
+      "post_url": "https://stream.syscoi.com/2026/12/29/the-colorado-river-basin-a-system-without-a-regulator-42-the-systemic-review-2026/",
+      "title": "The Colorado River Basin: A System Without a Regulator – 42 The Systemic Review (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-29T08:53:39Z",
+      "modified_local": "2026-12-29T03:53:40",
+      "content_sha256": "d94b865e068226f9b4a39caf6340820ed75d6ef5185972ae53c80cdd7c74505b",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://42systemicreview.org/papers/colorado-river-basin/",
+      "original_urls": [
+        "https://42systemicreview.org/papers/colorado-river-basin/"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "42 The Systemic Review"
+      ],
+      "description": "The review applies systems principles to the basin's coupled water, energy, ecological and governance arrangements. It distinguishes a limited repertoire of regulatory responses from slow institutional adaptation, and argues that better forecasts require authority and resources to act. It proposes interventions rather than reporting an evaluation of them.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Finding 1; section 2, Conventional Model and Systemic View Compared; section 4.3, Variety and survival are different failure modes",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "systems_contribution": {
+        "locator": "Finding 1; section 2, Conventional Model and Systemic View Compared; section 4.3, Variety and survival are different failure modes",
+        "claim": "The paper explicitly applies requisite variety to the mismatch between diverse disturbances and limited regulatory responses, distinguishing that mismatch from the speed of adaptation. It argues that information is insufficient without decision rights and resources. This is a framework-based diagnosis, not evidence of intervention effectiveness.",
+        "content_sha256": "d94b865e068226f9b4a39caf6340820ed75d6ef5185972ae53c80cdd7c74505b"
+      },
+      "versions": [
+        {
+          "modified_local": "2026-12-29T03:53:40",
+          "content_sha256": "d94b865e068226f9b4a39caf6340820ed75d6ef5185972ae53c80cdd7c74505b",
+          "observed_at": "2026-12-29T09:53:17.825Z",
+          "post_url": "https://stream.syscoi.com/2026/12/29/the-colorado-river-basin-a-system-without-a-regulator-42-the-systemic-review-2026/",
+          "original_urls": [
+            "https://42systemicreview.org/papers/colorado-river-basin/"
+          ]
+        }
+      ]
     }
   ]
 }

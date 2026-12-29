@@ -1,8 +1,8 @@
 {
-  "release": "0.56",
-  "title": "New reading: mechanical memory and interacting instabilities",
+  "release": "0.57",
+  "title": "New reading: requisite variety and Colorado River governance",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-28-syscoi-mechanical-memory/",
+  "release_route": "/updates/2026-12-29-syscoi-colorado-river/",
   "cohort": [
     27809,
     29596,
@@ -482,6 +482,11 @@
       "post_id": 29888,
       "content_sha256": "691930903492351fa964776214bfa782dcb25375df360ea1197acc6ef753a9dd",
       "atlas_id": "publication_syscoi_post_29888"
+    },
+    {
+      "post_id": 29902,
+      "content_sha256": "d94b865e068226f9b4a39caf6340820ed75d6ef5185972ae53c80cdd7c74505b",
+      "atlas_id": "publication_syscoi_post_29902"
     }
   ],
   "nodes": [
@@ -897,6 +902,12 @@
       "id": "publication_syscoi_post_29888",
       "label": "Memory from coupled instabilities in unfolded crumpled sheets – Shohat et al. (2022)",
       "description": "Shohat, Hexner, and Lahini show that cyclic compression of unfolded crumpled Mylar can preserve a memory of the largest applied displacement and, after training, nested return-point memories. Imaging and local probing identify interacting bistable regions; a model reproduces the collective response. Approximate repeatability and slow creep limit the analogy with digital memory.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29902",
+      "label": "The Colorado River Basin: A System Without a Regulator – 42 The Systemic Review (2026)",
+      "description": "The review applies systems principles to the basin's coupled water, energy, ecological and governance arrangements. It distinguishes a limited repertoire of regulatory responses from slow institutional adaptation, and argues that better forecasts require authority and resources to act. It proposes interventions rather than reporting an evaluation of them.",
       "entity_type": "publication"
     }
   ],
@@ -4256,10 +4267,26 @@
           "locator": "Results and Discussion, Global Response, Return Point Memory, Mesoscopic Excitations, and Interactions Between Hysterons; Figs 1–5"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29902_requisite_variety_57",
+      "source": "publication_syscoi_post_29902",
+      "target": "concept_requisite_variety",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "uses requisite variety to diagnose a limited repertoire of regulatory responses",
+      "scope_conditions": "The paper explicitly applies requisite variety to the mismatch between diverse disturbances and limited regulatory responses, distinguishing that mismatch from the speed of adaptation. It argues that information is insufficient without decision rights and resources. This is a framework-based diagnosis, not evidence of intervention effectiveness.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Finding 1; section 2, Conventional Model and Systemic View Compared; section 4.3, Variety and survival are different failure modes"
+        }
+      ]
     }
   ],
   "delta_posts": [
-    29888
+    29902
   ],
   "legacy_review": [
     {
