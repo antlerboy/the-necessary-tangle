@@ -111,6 +111,7 @@ def validate():
         assert '/neighbourhoods/?entry=' + key in text
     reading = (DOCS / research['release_route'].strip('/') / 'index.html').read_text(encoding='utf-8')
     assert 'lens=challenge' in reading and f'All {len(isolated)} entries' in reading
+    assert reading.count('href="' + research['route'] + '"') == 1
     print('0.58: restored and replayed graph, located statements, preserved review states, and full SysCoI register checked.')
 
 
