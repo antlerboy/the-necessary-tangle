@@ -235,8 +235,14 @@ def release_outputs(data, research, manifest):
     folder.mkdir(parents=True, exist_ok=True)
     body = '<p>Release 0.58 · 29 December 2026</p><p>' + escape(SUMMARY) + '</p>'
     body += (ROOT / 'sources/neighbourhoods/reading.html').read_text(encoding='utf-8')
+    previous = data[MARK]['original_values']['relational_depth']['by_node']
+    depth = data['relational_depth']['by_node']
+    newly_linked = sum(not old['visible_connections'] and depth[k]['visible_connections'] > 0
+                       for k, old in previous.items())
+    added = data[MARK]['added_ids']
     body += ('<h2>What changed in the atlas?</h2>'
-             '<p>This edition adds 202 candidate statements and 52 developed accounts. Thirty public entries that had no current link to a public neighbour now have one or more sourced connections. The entry for System also gains its first links beyond a catalogue listing. Two earlier catalogue records now open as entries, and the earlier reading on Gaia keeps its original identity. '
+             f'<p>This edition adds {len(added["edges"])} candidate statements and {len(added["profiles"])} developed accounts. '
+             f'All {newly_linked} entries that lacked a public neighbour now have a sourced connection. The entry for System also gains its first links beyond a catalogue listing. Two earlier catalogue records now open as entries, and the earlier reading on Gaia keeps its original identity. '
              'Six of the statements develop the existing Colorado River reading. The observation, author credit, and original link are unchanged. These readings await editorial review.</p>'
              '<p>' + link('/library/syscoi/#post-29902', 'Colorado River reading') + ' · ' +
              link('/updates/2026-12-29-syscoi-colorado-river/', 'Previous edition 0.57') + '</p>')

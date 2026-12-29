@@ -21,14 +21,23 @@ def validate():
     assert data['relation_types'] == previous['relation_types']
     assert data['meta']['surprise_me_eligible_count'] == data['meta']['public_entry_count']
     assert data['meta']['public_entry_count'] == previous['meta']['public_entry_count'] + 21
-    assert [len(marker['added_ids'][k]) for k in ('nodes','profiles','edges','sources')] == [19,52,202,42]
+    assert [len(marker['added_ids'][k]) for k in ('nodes','profiles','edges','sources')] == [19,52,204,42]
     changed = {r['id'] for r in marker['originals']['nodes']}
     assert len(changed) == 33 and changed >= {
         'resource_sp26_70ea58555bf5f8be','comparator_corpus_scio_sysbok',
         'comparator_corpus_cybernetics_society_education_package'}
-    assert len(previous['edges']) + 202 == len(data['edges'])
+    assert len(previous['edges']) + 204 == len(data['edges'])
+    assert len(marker['added_ids']['evidence']) == 233
+    before, after = previous['relational_depth']['by_node'], data['relational_depth']['by_node']
+    isolated = {k for k, v in before.items() if not v['visible_connections']}
+    assert len(isolated) == 33
+    assert all(after[k]['semantic_connections'] for k in after.keys() - before.keys())
+    assert all(after[k]['semantic_connections'] >= v['semantic_connections'] for k, v in before.items())
     formerly_empty = {k for k, v in previous['relational_depth']['by_node'].items() if v['connection_band']=='unconnected'}
-    assert formerly_empty and all(data['relational_depth']['by_node'][k]['reader_connections'] for k in formerly_empty)
+    assert formerly_empty == isolated | {'concept_unfix_system'}
+    assert all(after[k]['semantic_connections'] for k in formerly_empty)
+    assert after['person_john_mingers']['semantic_connections'] >= 2
+    assert len(after) == 1381 and sum(bool(n['semantic_connections']) for n in after.values()) == 882
     assert data['meta']['reader_connected_entry_count'] == data['meta']['public_entry_count']
     replay = apply_packet(data, research, packet, manifest)
     for k in ('nodes','profiles','sources','evidence','edges','syscoi_intake'):
@@ -100,7 +109,8 @@ def validate():
     for key in marker['added_ids']['profiles']:
         text = (DOCS / 'entries' / key / 'index.html').read_text(encoding='utf-8')
         assert '/neighbourhoods/?entry=' + key in text
-    assert 'lens=challenge' in (DOCS / research['release_route'].strip('/') / 'index.html').read_text(encoding='utf-8')
+    reading = (DOCS / research['release_route'].strip('/') / 'index.html').read_text(encoding='utf-8')
+    assert 'lens=challenge' in reading and f'All {len(isolated)} entries' in reading
     print('0.58: restored and replayed graph, located statements, preserved review states, and full SysCoI register checked.')
 
 

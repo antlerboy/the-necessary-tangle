@@ -2,9 +2,9 @@
 
 ## 0.58 – neighbourhoods, 29 December 2026
 
-The 0.58 build has 1,381 canonical public entries, 491 developed accounts, 1,201 source records, and 3,998 recorded statements. The change adds 19 identities, opens two existing catalogue records to readers, develops 52 accounts, and adds 202 statements with 231 passage records. The additions await editorial review. The prior catalogue decisions and the identities of earlier works are preserved.
+The 0.58 build has 1,381 canonical public entries, 491 developed accounts, 1,201 source records, and 4,000 recorded statements. The change adds 19 identities, opens two existing catalogue records to readers, develops 52 accounts, and adds 204 statements with 233 passage records. The additions await editorial review. The prior catalogue decisions and the identities of earlier works are preserved.
 
-All entries have a reader connection under the existing definition. Of these, 881 have a connection beyond documentary authorship and presentation. The remainder still need investigation. The counts describe coverage. They cannot establish the quality or independence of the evidence.
+All entries have a reader connection under the existing definition. Of these, 882 have a connection beyond documentary authorship and presentation. The remaining 499 still need investigation. The previous edition had 33 entries without a public neighbour and one further entry, System, with only a catalogue listing. All 34 now have a substantive connection. The counts describe coverage. They cannot establish the quality or independence of the evidence.
 
 Use `/neighbourhoods/` for direct claims, comparisons, and pairs of neighbours with evidence on all three sides. The reader groups by the existing vocabulary and shares the dependency reader’s canonical identifiers and four prerequisite types. Overlaps are calculated from distinct neighbours. They never write edges. The complete map and citable accounts remain available. The renderer runs from the final graph in the existing publication chain.
 

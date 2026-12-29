@@ -2693,6 +2693,38 @@
       ]
     },
     {
+      "id": "e58_mingers_limits",
+      "source": "person_john_mingers",
+      "target": "method_or_methodology_soft_systems_methodology_ssm",
+      "relation_type": "challenges",
+      "plain_phrase": "questions whether learning within an inquiry is enough to establish the limits of",
+      "scope_conditions": "In 1984 Mingers asks what other inquiries could tell us about the method itself. We can investigate constraints in advance and compare them with what people actually managed to change. His argument concerns a particular defence of the method in the early debate.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "source_id": "src_neighbours_mingers",
+          "locator": "A critique of soft systems methodology, reply to Checkland on other learning systems, and the concluding proposal for theoretical and empirical tests",
+          "url": "https://kar.kent.ac.uk/3878/1/Subjectivism%20and%20SSM.pdf"
+        }
+      ]
+    },
+    {
+      "id": "e58_mingers_observer",
+      "source": "person_john_mingers",
+      "target": "concept_observer",
+      "relation_type": "illustrates",
+      "plain_phrase": "uses the presence of an analyst to illustrate the participation of the",
+      "scope_conditions": "Mingers points out that bringing an analyst into a situation can change it. How would we distinguish that effect from the effect of using a particular method? The question about evaluation is an interpretation of the passage.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "source_id": "src_neighbours_mingers",
+          "locator": "A critique of soft systems methodology, paragraph on the presence of the analyst after the discussion of changing worldviews",
+          "url": "https://kar.kent.ac.uk/3878/1/Subjectivism%20and%20SSM.pdf"
+        }
+      ]
+    },
+    {
       "id": "e58_mingers_across",
       "source": "publication_mingers_social_autopoiesis_2002",
       "target": "publication_mingers_subjectivism_1984",

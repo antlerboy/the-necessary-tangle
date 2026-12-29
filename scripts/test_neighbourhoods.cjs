@@ -98,6 +98,8 @@ assert.equal(net.search('SSM')[0],ssm);
 assert.equal(net.search('CybSoc')[0],cyb);
 assert.equal(net.search('VSM')[0],'method_or_methodology_viable_system_model_vsm');
 assert.ok(ids(net.list(ssm,{lens:'challenge',basis:'reported'})).includes('e58_jackson_objection'));
+assert.ok(ids(net.list(ssm,{lens:'challenge',kind:'people',direction:'in'})).includes('e58_mingers_limits'));
+assert.ok(ids(net.list('person_john_mingers',{basis:'interpretation'})).includes('e58_mingers_observer'));
 assert.ok(net.triangles(ssm,{lens:'challenge'}).some(g => g.middle.some(e => e.id==='e58_mingers_jackson')));
 assert.ok(ids(net.list('concept_autopoiesis',{kind:'works',q:'triggering'})).includes('e58_social_challenge'));
 assert.ok(ids(net.list('concept_emergence',{lens:'needs',direction:'out',basis:'interpretation'})).includes('e58_weak_emergence'));
