@@ -34,7 +34,7 @@ test('sitemap addition preserves existing routes and rejects duplicate or malfor
 test('build and validation run the extension after existing generators', () => {
   const make = fs.readFileSync(path.join(root, 'Makefile'), 'utf8').replaceAll('\r\n', '\n');
   const build = make.match(/^build:([^\n]*)\n([^\n]*)/m);
-  assert.ok(build && build[1].trimEnd().endsWith('apply-modelling-depth-46 apply-syscoi-relationships apply-syscoi-recovery-48 apply-syscoi-revision-49 apply-syscoi-intake-50 apply-syscoi-intake-51 apply-syscoi-intake-52 apply-syscoi-intake-53 apply-syscoi-intake-54 apply-syscoi-intake-55 apply-syscoi-intake-56'));
+  assert.ok(build && build[1].trimEnd().endsWith('apply-modelling-depth-46 apply-syscoi-relationships apply-syscoi-recovery-48 apply-syscoi-revision-49 apply-syscoi-intake-50 apply-syscoi-intake-51 apply-syscoi-intake-52 apply-syscoi-intake-53 apply-syscoi-intake-54 apply-syscoi-intake-55 apply-syscoi-intake-56 apply-syscoi-intake-57'));
   assert.equal(build[2], '\t$(MAKE) apply-method-choice');
   assert.ok(make.includes('\t$(MAKE) apply-method-choice\n\t$(MAKE) reader-navigation'));
   assert.ok(make.includes('python3 scripts/validate_modelling_depth_46.py'), 'Preserve the upstream 0.46 gate');
