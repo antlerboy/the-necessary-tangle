@@ -1,5 +1,17 @@
 # Current Tangle state
 
+## 0.58 – neighbourhoods, 29 December 2026
+
+The 0.58 build has 1,381 canonical public entries, 491 developed accounts, 1,201 source records, and 3,998 recorded statements. The change adds 19 identities, opens two existing catalogue records to readers, develops 52 accounts, and adds 202 statements with 231 passage records. The additions await editorial review. The prior catalogue decisions and the identities of earlier works are preserved.
+
+All entries have a reader connection under the existing definition. Of these, 881 have a connection beyond documentary authorship and presentation. The remainder still need investigation. The counts describe coverage. They cannot establish the quality or independence of the evidence.
+
+Use `/neighbourhoods/` for direct claims, comparisons, and pairs of neighbours with evidence on all three sides. The reader groups by the existing vocabulary and shares the dependency reader’s canonical identifiers and four prerequisite types. Overlaps are calculated from distinct neighbours. They never write edges. The complete map and citable accounts remain available. The renderer runs from the final graph in the existing publication chain.
+
+The latest requests in issue 2 have working examples for works on autopoiesis, challenges to soft systems methodology, and what depends on emergence. The Cybernetics Society’s teaching package, Leonard’s glossary, Walker’s guide, and SCiO’s SysBoK now have connected accounts. The previous review of the issue through 2 December still applies. Coverage of all federation members, wider archives, unsettled attributions, and decisions on republication remains partial. A link to another organisation’s map records a route to it. No third-party graph has been imported.
+
+Apply the standing instructions in `documentation/SYSCOI_INTAKE.md` to scheduled and requested updates. This change deepens the existing Colorado River reading and preserves the outstanding earlier conference notice. There is one intake and one deployment sequence. Verify the live edition and commit before describing a candidate as published.
+
 ## 0.57 candidate – 29 December 2026
 
 Add public SysCoI 29902 as a candidate reading with a located, directed relationship to requisite variety. The source distinguishes variety of response from rate of adaptation, and proposes interventions rather than evaluating results. Preserve the frozen 0.56 history. Require full historical, current, reader, browser and live deployment validation before claiming release.

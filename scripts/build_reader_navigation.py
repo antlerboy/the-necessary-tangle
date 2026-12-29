@@ -104,7 +104,7 @@ def navigation(nav):
             + main['browse'].replace('Explore', 'Browse')
             + re.sub(r'href="[^"]+"', 'href="' + MAP + '"', main['map'])
             + '<a href="#view=reading" data-view="reading">Reading</a>'
-            + '<details id="otherRoutes"><summary>More</summary><div>' + ''.join(secondary)
+            + '<details id="otherRoutes"><summary>More</summary><div><a href="/neighbourhoods/">Neighbourhoods</a>' + ''.join(secondary)
             + '<a href="/prior-maps/">Earlier maps</a><a href="https://github.com/antlerboy/the-necessary-tangle">Project on GitHub</a>'
             + '</div></details></nav>')
 
@@ -225,6 +225,9 @@ def reader_app(js):
         current = [];""")
     js = replace(js, "        const node = nodeById.get(input.dataset.selectedId) || bestNode(input.value);", """        if (!input.value.trim()) { showView('browse'); return; }
         const node = nodeById.get(input.dataset.selectedId) || bestNode(input.value);""")
+    js = replace(js, '<div class="entry-actions">\n', """<div class="entry-actions">
+        <a class="button" href="/neighbourhoods/?entry=${encodeURIComponent(node.id)}">Explore this neighbourhood</a>
+""")
     # Provide a stable starting point for a bare #view=map bookmark.
     js = replace(js, "      const layer = sp.get('layer');", """      const layer = sp.get('layer') || 'substantive';""")
     js = replace(js, "      if (sp.get('focus')) {", """      if (!sp.get('focus') && !sp.has('depth')) {

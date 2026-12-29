@@ -1,0 +1,155 @@
+/* The reader keeps the type and paper colour of the citable atlas. */
+.neighbourhoods {
+  --rule:#d8d0c0; --ink:#29251f; --quiet:#5d554a; --red:#8e1d25; --paper:#fbf8f0; --tint:#f1ebdf; --white:#fffdf8;
+  --small: .9rem/1.45 system-ui,sans-serif;
+}
+.neighbourhoods [hidden] {display:none!important}
+.neighbourhoods :where(section,article,div,form,aside,details,nav,label,h1,h2,h3){min-width:0;overflow-wrap:anywhere}
+.neighbourhoods header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.45rem 2rem}
+.neighbourhoods header nav,.neighbourhoods .intro nav{font:var(--small);margin:0}
+.neighbourhoods :where(button,select,input,summary):focus-visible {outline:3px solid #ab5614;outline-offset:3px}
+.neighbourhoods [tabindex="-1"]:focus {outline:none}
+.neighbourhoods :where(#results,#overlaps,#groups,#filters,#starts,#approach){scroll-margin-top:1rem}
+.neighbourhoods h1{margin:.2em 0;font-size:clamp(2.1rem,4.3vw,3.5rem);max-width:34ch;letter-spacing:-.03em}
+.neighbourhoods h2,.neighbourhoods h3{line-height:1.18}
+.neighbourhoods p{margin:.55rem 0}
+.neighbourhoods .lead{font-size:1.22rem;max-width:60ch}
+.neighbourhoods .eyebrow{margin:0;color:var(--quiet);font-weight:600;font-size:.75rem}
+.neighbourhoods .intro{padding:.25rem 0 1.15rem}
+.neighbourhoods .intro .definition{max-width:74ch;line-height:1.5}
+.neighbourhoods .intro nav{margin-top:.9rem}
+.neighbourhoods .pair{font-size:clamp(1.55rem,3.2vw,2.5rem);max-width:48ch;line-height:1.25}
+.pair a,.neighbour h3 a,.questions a,.neighbourhoods .brand{text-decoration-thickness:1px}
+.neighbourhoods .pair span{font-weight:400;font-style:italic}
+.neighbourhoods button,.neighbourhoods input,.neighbourhoods select{border-radius:3px;border:1px solid #998f80;font:1rem/1.4 system-ui,sans-serif;padding:.5rem .7rem;min-height:44px;min-width:0;background:var(--white);color:var(--ink)}
+.neighbourhoods button{background:var(--red);color:white;border-color:var(--red);cursor:pointer;font-size:.94rem}
+.neighbourhoods button:hover{background:#66161c}
+.neighbourhoods label,.neighbourhoods summary,.neighbourhoods .hint,.neighbourhoods .summary{font:var(--small)}
+.neighbourhoods label{display:block;font-weight:600}
+.neighbourhoods summary{cursor:pointer;color:var(--red);padding-block:.55rem;font-weight:600}
+.neighbourhoods summary:hover{text-decoration:underline}
+#searchArea{display:grid;grid-template-columns:minmax(0,40rem);gap:.8rem 1.7rem;margin-bottom:1.6rem}
+#searchArea.double{grid-template-columns:1fr 1fr}
+.finder{position:relative}
+.input-row{display:flex;gap:.4rem;margin-top:.3rem}
+.input-row input{flex:1;width:100%}
+.suggestions{position:absolute;top:100%;background:var(--white);z-index:10;width:100%;box-shadow:0 5px 14px #36240926;border:1px solid var(--rule);padding:.3rem .8rem;max-height:52vh;overflow:auto}
+.suggestions a{display:block;padding:.45rem 0;border-top:1px solid var(--rule)}
+.suggestions small{display:inline-block;color:var(--quiet)}
+.questions{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem 2.3rem;padding:0!important;list-style:none;counter-reset:step}
+.questions li{counter-increment:step;border-top:1px solid var(--rule);padding-top:.7rem}
+.questions li::before{content:counter(step,decimal-leading-zero);display:block;font:var(--small);color:var(--quiet);margin-bottom:.35rem}
+.questions a{display:block;font-size:1.3rem;font-weight:bold;line-height:1.23}
+.questions p{line-height:1.5;font-size:1rem}
+#groups .lenses{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15.5rem),1fr));gap:.45rem;margin:0}
+.lenses a{display:flex;align-items:center;justify-content:space-between;gap:.3rem;text-decoration:none;background:var(--white);border:1px solid var(--rule);border-radius:3px;padding:.55rem .8rem;min-height:44px;font:var(--small)}
+.lenses b{font-variant-numeric:tabular-nums}
+.lenses a:hover,.lenses a:focus-visible{border-color:var(--red)}
+.lenses a[aria-current]{background:var(--red);color:white;border-color:var(--red)}
+.neighbourhoods .hint{font-size:.82rem;color:var(--quiet)}
+#filters{padding:.1rem 0;border-block:1px solid var(--rule);margin:.8rem 0 1.2rem}
+#filters .directions{font:var(--small);margin-block:.4rem}
+.directions [aria-current]{font-weight:bold;color:var(--ink)}
+.neighbourhoods form.filter{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem;align-items:end;margin:.35rem 0 1rem}
+.filter select,.filter input{display:block;width:100%;margin-top:.25rem}
+.filter .terms{grid-column:span 2}
+.neighbourhoods .summary{padding:.55rem .7rem;background:var(--tint);margin-bottom:.45rem}
+.summary a{margin-left:.5rem}
+.neighbourhoods .columns{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.4rem);align-items:start}
+.neighbourhoods .pagination{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:space-between;padding-bottom:.65rem}
+.neighbourhoods .pagination h2,.neighbourhoods #overlaps h2:first-child,.neighbourhoods .direct-pair h2{margin:0}
+.neighbourhoods .pager,.neighbourhoods .bottom{font:var(--small);margin:0;gap:.9rem}
+.neighbourhoods .bottom{padding:.8rem 0;border-top:1px solid var(--rule)}
+.neighbourhoods .neighbour{border-top:1px solid var(--rule);padding:1.25rem 0}
+.neighbourhoods .neighbour h3{font-size:1.45rem;margin:.3rem 0 .65rem}
+.neighbourhoods .claim{border-left:3px solid #cdbda6;padding-left:1rem;margin-block:.65rem;line-height:1.5}
+.neighbourhoods .claim-line{margin-top:0}
+.neighbourhoods .claim strong{font-weight:normal;font-style:italic}
+.neighbourhoods .examined .claim{border-color:var(--red)}
+.neighbourhoods .qualifier,.neighbourhoods .actions-row,.neighbourhoods .review,.neighbourhoods .map-link,.neighbourhoods .sources{font:var(--small)}
+.qualifier,.review{color:var(--quiet)}
+.qualifier:first-letter{text-transform:uppercase}
+.neighbourhoods .actions-row{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+.neighbourhoods .proof[open]{padding:0 .95rem .8rem;margin:.65rem 0;background:var(--tint)}
+.neighbourhoods ul.sources{padding-left:1.15rem}
+.neighbourhoods .sources li{margin-bottom:.7rem}
+.neighbourhoods .sources span{display:inline-block;padding-top:.2rem;color:var(--quiet)}
+.neighbourhoods .sides{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.neighbourhoods #overlaps{padding:1.2rem 1.35rem;background:var(--tint);border-top:3px solid #9b7970;font-size:1rem;line-height:1.5}
+#overlaps h2{font-size:1.25rem}
+.neighbourhoods #overlaps ol{list-style:none;margin:.8rem 0;padding:0}
+.neighbourhoods #overlaps li{border-top:1px solid #d4cabc;padding-top:.75rem;margin-top:.75rem;line-height:1.35}
+#overlaps li a{font-weight:bold}
+#overlaps small{display:block;color:var(--quiet);margin-top:.35rem;line-height:1.5}
+#approach,#starts{border-top:1px solid var(--rule);margin-top:2rem}
+#approach{padding-block:.45rem}
+#starts h2{margin-top:1rem}
+@media(max-width:850px){
+  .questions{grid-template-columns:1fr 1fr}
+  .neighbourhoods .columns{grid-template-columns:1fr}
+  .neighbourhoods .sides{gap:1rem}
+  .neighbourhoods .filter .terms{grid-column:auto}
+}
+@media(max-width:630px){
+  .questions,.neighbourhoods .sides,#searchArea.double{grid-template-columns:1fr}
+  .neighbourhoods .sides{gap:0}
+  .neighbourhoods header{padding-block:.9rem;gap:.3rem}
+  .neighbourhoods header nav,.neighbourhoods .intro nav{gap:.15rem .9rem}
+  .neighbourhoods main{padding-top:.9rem}
+  .neighbourhoods .claim{padding-left:.7rem}
+  #searchArea{margin-bottom:1rem}
+  #groups .lenses{grid-template-columns:1fr 1fr;gap:.3rem}
+  #groups .lenses a{padding:.45rem;font-size:.83rem;line-height:1.25}
+  .neighbourhoods .neighbour h3{font-size:1.3rem}
+  .neighbourhoods .neighbour{padding:1rem 0}
+  .neighbourhoods .proof[open]{padding-inline:.7rem}
+  .neighbourhoods #overlaps{padding:1rem}
+  .neighbourhoods #overlaps h2{margin-top:1.2rem}
+  .neighbourhoods .input-row input{padding-inline:.5rem}
+  .neighbourhoods summary{padding-block:.7rem}
+}
+@media print{
+  #searchArea,#filters,.neighbourhoods nav,#starts,.actions-row,.update-thread-dot{display:none!important}
+  .neighbourhoods .columns{display:block}
+  .neighbourhoods .claim{break-inside:avoid}
+}
+
+.neighbourhoods .switch{margin:.5rem 0 1.2rem;font:var(--small);gap:.4rem 1rem}
+.switch a{padding:.45rem 0;border-bottom:2px solid transparent}
+.switch [aria-current]{color:var(--ink);text-decoration:none;font-weight:600;border-color:var(--red)}
+#switch{scroll-margin-top:1rem}
+.neighbourhoods .triad{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:2rem;align-items:center;border-top:1px solid var(--rule);padding:1.5rem 0}
+.triad h3{font-size:1.1rem;margin:0}
+.triad .extra + a{font:var(--small)}
+.sketch{line-height:1.3;text-align:center;font-size:1rem}
+.sketch .top > a,.sketch .ends > a{display:block;border:1px solid #cbbfae;border-radius:4px;background:var(--white);padding:.65rem .4rem}
+.sketch .top{max-width:75%;margin:auto}
+.sketch .top a{background:var(--tint);font-weight:bold}
+.stems{position:relative;height:42px}
+.sketch svg{display:block;width:100%;height:36px;overflow:visible}
+.stems svg{position:absolute;inset:0;height:42px}
+.ends{display:grid;align-items:stretch;grid-template-columns:minmax(0,1fr) 14% minmax(0,1fr)}
+.sketch .ends > a{display:flex;align-items:center;justify-content:center}
+.sketch svg{pointer-events:none}
+.sketch svg a{pointer-events:stroke;cursor:pointer}
+.sketch svg a:is(:hover,:focus-visible) path:not(.hit){stroke:var(--red);stroke-width:3}
+.neighbourhoods [data-side]{scroll-margin-top:1rem}
+.neighbourhoods [data-side][aria-current]{outline:2px solid #ad804d;outline-offset:4px}
+.ends svg{align-self:center}
+#switch + #results + #overlaps{margin-top:1rem}
+@media(min-width:631px){
+  .definition > summary,#groups > details > summary{display:none}
+  .definition:not([open]) > summary,#groups > details:not([open]) > summary{display:list-item}
+}
+@media(max-width:850px){
+  .neighbourhoods .triad{grid-template-columns:1fr;gap:1rem}
+  .triad .sketch{max-width:28rem;width:100%;margin:auto}
+}
+@media(max-width:630px){
+  .neighbourhoods .intro{padding:0 0 .35rem}
+  .neighbourhoods .intro .definition,.neighbourhoods .intro nav{margin:.15rem 0}
+  #groups{border-top:1px solid var(--rule)}
+  #filters{margin:0 0 .65rem}
+  .neighbourhoods .switch{margin:.15rem 0 .8rem}
+  .sketch{font-size:.95rem}
+}

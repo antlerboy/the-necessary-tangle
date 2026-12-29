@@ -1,5 +1,11 @@
 # Next work
 
+## 0.58 – following a question through the atlas, 29 December 2026
+
+Benjamin P Taylor has authorised a reader and graph release. Make the connections around a chosen entry intelligible, let readers compare overlapping neighbourhoods, and show why each claim is there. Use the existing directed vocabulary and evidence model. Start with the Cybernetics Society, SCiO SysBoK, autopoiesis, emergence, and disputes around Soft Systems Methodology in issue 2. Check the original public passages. Resolve the entries with no public neighbour, review the separate reader coverage test, and distinguish competing meanings of system and recursion. Preserve identities, historical inputs, the full map, the contribution route, and outstanding rights and review decisions.
+
+Use the existing build, the final reader navigation, the dependency model, public source and relationship records, the editorial intake guide, and their tests. Apply the same projection and checks after routine and requested updates. Keep one intake, with no automatic claims from co-occurrence. Check sparse, crowded, and disputed cases, URL state, keyboard, desktop, and mobile use. Require the full reversible build, make validate, current branch and deployed browser tests, and live graph, source register, and commit readback. Human acceptance stays with the curator. Larger archive reviews and changes to third-party maps are outside this release.
+
 ## 0.57 candidate – 29 December 2026
 
 Add public SysCoI 29902 as a candidate reading with a located, directed relationship to requisite variety. The source distinguishes variety of response from rate of adaptation, and proposes interventions rather than evaluating results. Preserve the frozen 0.56 history. Require full historical, current, reader, browser and live deployment validation before claiming release.

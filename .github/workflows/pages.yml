@@ -110,6 +110,10 @@ jobs:
         env:
           NODE_PATH: /tmp/practice-browser/node_modules
         run: node scripts/test_modelling_depth_46_browser.cjs
+      - name: Check neighbourhoods, connected pairs, and source links
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+        run: node scripts/test_neighbourhoods_browser.cjs
       - name: Record the exact deployed release and test summary
         env:
           DEPLOY_COMMIT: ${{ github.sha }}
@@ -152,6 +156,7 @@ jobs:
             validation/method-choice/
             sources/practice-pack/method-choice-20261201/test-results/
             validation/modelling-depth-46/
+            validation/neighbourhoods/
             validation/intake-browser/*.json
             validation/intake-browser/*.png
             validation/maps-browser/*.json
@@ -342,6 +347,11 @@ jobs:
           NODE_PATH: /tmp/practice-browser/node_modules
           TANGLE_BASE_URL: https://transduction.systems
         run: node scripts/test_modelling_depth_46_browser.cjs
+      - name: Check live neighbourhoods, connected pairs, and source links
+        env:
+          NODE_PATH: /tmp/practice-browser/node_modules
+          TANGLE_BASE_URL: https://transduction.systems
+        run: node scripts/test_neighbourhoods_browser.cjs
       - name: Preserve live verification evidence and downloaded pack
         if: always()
         uses: actions/upload-artifact@v4
@@ -350,6 +360,7 @@ jobs:
           path: |
             validation/practice-live/
             validation/modelling-depth-46/
+            validation/neighbourhoods/
             validation/home-carry-forward/
             validation/first-pass-depth-44/
             validation/random-entry-all/

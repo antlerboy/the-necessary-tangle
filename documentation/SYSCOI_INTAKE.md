@@ -1,5 +1,23 @@
 # Editorial selection for the SysCoI collection
 
+## Standing rule for scheduled and specifically requested updates
+
+The same editorial process applies to routine intake, corrections, a request in the running feedback thread, and a direct request to develop a particular subject. The existing publication worker still owns SysCoI intake. Keep the current schedule, checkpoints, exclusions, rights decisions, and publication cut-offs. A request about an existing atlas entry can justify reading and linking its sources without turning it into a new WordPress observation. A comparison never triggers distribution.
+
+Before writing, check the deployed commit against main and any open change touching the same sources, entries, or release stage. Reconcile a pending deployment before repeating an edit. Reuse the canonical work and record the post as provenance. A later version keeps its identity. Match the current observation hash, revisit each passage it supported, and correct or retire an obsolete claim while preserving its history. Keep the scope test from 16 December.
+
+For each affected neighbourhood, ask what the new evidence changes. Read in both directions. Check a work, a person, a concept, a practical use, a dispute, or a requirement where the text supports it. Follow the strongest promising lead into the existing graph. Read the second source before suggesting a comparison. Give each statement the existing relationship type, correct endpoints, direction, plain wording, scope, source identifiers, and a passage locator. Distinguish a source’s own claim, someone’s report of another person’s position, and an editorial interpretation. Only a documented necessity can enter the four prerequisite types. Record what is required, for what purpose, and under which conditions. Keep candidates open to review.
+
+On a quiet run, check the unresolved intake and the existing relational depth priority queue. Examine a weakly connected entry near the last addition or a specifically requested question. Look first for an unsupported claim, a missing counterargument, a distinction hidden by a shared label, or a concrete application. Use the existing editorial record for an unresolved source or rights question. A checked absence is useful. There is no quota of additions. A listing, common name, popular hub, or overlap score cannot establish a new claim. If there is no warranted change, leave the graph and timestamps alone.
+
+The neighbourhood reader is a final projection. Always run it **after** the current graph stage, even for an update unrelated to SysCoI. A subsequent release must preserve the prior manifest and relationship packet in the established release history, point the prior stage at those inputs, and reverse the new stage before its predecessor. For the successor to 0.58, freeze its two SysCoI inputs and retain `sources/neighbourhoods/research-58.json` as the dated reading. Leave the shared reader, its final projection, and the all-entry checks in place. The public statements and the register remain authoritative. Never edit the generated index directly.
+
+Run `make validate` and the existing browser checks including `scripts/test_neighbourhoods_browser.cjs`. Check the specific affected entries in the final build and on the deployed site. Verify the release, the observed post, the canonical work, the source passage, and a working link from the entry or register into `/neighbourhoods/`. Check that the active statements are reachable once per neighbour, that comparison links show both sides, and that no inferred prerequisite has appeared. A successful build alone does not confirm publication. Keep the pending reference until the live commit and public contents match.
+
+## 0.58 – 29 December 2026
+
+The same 92 observations describe 71 continuing works with 154 distinct statements in that part of the register. Six additional passages develop post 29902. No post was added, republished, or reclassified. The 0.57 observations and decisions are frozen in `sources/syscoi/releases/0.57/`. The earlier FedCSIS notice 29134 still needs an eligible work and a substantive reading. Keep that question separate from coverage of the 92 current observations.
+
 ## 0.57 candidate – 29 December 2026
 
 Add public SysCoI 29902 as a candidate reading with a located, directed relationship to requisite variety. The source distinguishes variety of response from rate of adaptation, and proposes interventions rather than evaluating results. Preserve the frozen 0.56 history. Require full historical, current, reader, browser and live deployment validation before claiming release.
