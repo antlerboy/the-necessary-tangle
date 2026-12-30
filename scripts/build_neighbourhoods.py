@@ -7,6 +7,8 @@ import shutil
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from build_neighbourhood_supplements import directory_data, pages
+
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'sources/neighbourhoods'
 DOCS = ROOT / 'docs'
@@ -38,12 +40,21 @@ def project(g):
         return key
 
     nodes, edges = [], []
+    profiles = {p['node_id']: p for p in g['profiles']}
+    members = {m['node_id']: m['name'] for m in directory_data(g, ROOT)}
     for n in g['nodes']:
         if n['public_visibility'] != 'public' or canonical(n['id']) != n['id']:
             continue
         node = fields(n, 'id label entity_type public_visibility')
         node['definition'] = n.get('canonical_definition') or n.get('description') or n.get('public_stub_text', '')
         node['aliases'] = values(n.get('aliases'))
+        if n['id'] in members:
+            node['member'] = members[n['id']]
+        profile = profiles.get(n['id'])
+        if profile and profile.get('connection_pass') == 'neighbourhoods_59':
+            node['definition'] = profile['canonical_definition']
+            node['reading'] = ' '.join([profile['summary'], profile['why_it_matters'],
+                                        *values(profile['key_distinctions']), *values(profile['practice_connections'])])
         nodes.append(node)
     ids = {n['id'] for n in nodes}
     assert len(ids) == len(nodes) == g['meta']['public_entry_count']
@@ -71,6 +82,8 @@ def project(g):
         if r['id'] not in used_sources:
             continue
         source = fields(r, 'id title')
+        if r.get('doi', '').strip().startswith('10.') and r.get('public_link_status') == 'public_link':
+            source['doi'] = r['doi'].strip().lower()
         if r.get('public_link_status') == 'public_link':
             source['url'] = public_url(r.get('url'))
         sources.append(source)
@@ -84,17 +97,21 @@ def main():
     g = json.loads((ROOT / 'data/public-data.json').read_text(encoding='utf-8'))
     view = project(g)
     OUT.mkdir(parents=True, exist_ok=True)
-    for file in ['model.js', 'reader.js', 'reader.css']:
+    for file in ['model.js', 'route-views.js', 'reader.js', 'reader.css', 'societies.js', 'counting.js', 'variety.js']:
         shutil.copyfile(SRC / file, OUT / file)
     raw = json.dumps(view, ensure_ascii=False, separators=(',', ':'))
     (OUT / 'network.json').write_text(raw + '\n', encoding='utf-8', newline='\n')
     text = (SRC / 'index.html').read_text(encoding='utf-8')
     for key, file in [('network', OUT / 'network.json'), ('style', OUT / 'reader.css'), ('reader', OUT / 'reader.js'),
-                      ('model', OUT / 'model.js'), ('dependency', DOCS / 'assets/dependency-model.js')]:
+                      ('model', OUT / 'model.js'), ('views', OUT / 'route-views.js'), ('dependency', DOCS / 'assets/dependency-model.js')]:
         text = text.replace('{{' + key + '}}', hashlib.sha256(file.read_bytes()).hexdigest()[:12])
     text = text.replace('{{release}}', html.escape(view['release']))
     assert '{{' not in text
     (OUT / 'index.html').write_text(text, encoding='utf-8', newline='\n')
+    for route, content in pages(g, view, SRC, OUT).items():
+        folder = DOCS / route.strip('/')
+        folder.mkdir(exist_ok=True, parents=True)
+        (folder / 'index.html').write_text(content, encoding='utf-8', newline='\n')
     print('Neighbourhoods', view['release'], len(view['nodes']), 'public entries,', len(view['edges']),
           'statements between distinct public entries.')
 

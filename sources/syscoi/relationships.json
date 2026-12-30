@@ -1,8 +1,8 @@
 {
-  "release": "0.58",
-  "title": "What connects these entries?",
+  "release": "0.59",
+  "title": "How do you get from one idea to another?",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-29-neighbourhoods/",
+  "release_route": "/updates/2026-12-30-reading-routes/",
   "cohort": [
     27809,
     29596,
@@ -4379,6 +4379,863 @@
           "locator": "Table of principles preceding §4.1, row on Donella Meadows and twelve places to intervene"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29414_walk_stop_59",
+      "source": "publication_syscoi_post_29414",
+      "target": "method_lg26_gemba_kaizen",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "warns that a visit can become a performance of compliance in",
+      "scope_conditions": "Smith contrasts direct observation with scripted visits, and local tests with detached programme targets. The paper argues that correction depends on how authority responds.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29414,
+          "url": "https://www.secondlaw.studio/#publications",
+          "locator": "Second Law Studio, Publications, The Right to Stop, summary of two inventories, authority, and revision of standards"
+        },
+        {
+          "source_id": "src_routes_stopstudy",
+          "locator": "Table comparing mechanisms with their reversals, p. 12, especially Kaizen and Go-to-Gemba",
+          "url": "https://zenodo.org/records/22095780/files/SLS_RP01_The_Right_to_Stop_v1.0.pdf#page=12"
+        },
+        {
+          "source_id": "src_routes_epaw",
+          "locator": "Water Gemba Walks and box 8, steps for observing where water is used or wasted",
+          "url": "https://www.epa.gov/sustainability/lean-water-toolkit-chapter-3"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29414_walk_stock_59",
+      "source": "publication_syscoi_post_29414",
+      "target": "tool_stock_and_flow_diagrams",
+      "relation_type": "illustrates",
+      "plain_phrase": "offers a quantity that could be examined using",
+      "scope_conditions": "The volume of evidence awaiting a response can grow even while the measured flow of customer work improves. This connection concerns accumulation and clearance, not use of a particular drawing convention.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29414,
+          "url": "https://www.secondlaw.studio/#publications",
+          "locator": "Second Law Studio, Publications, The Right to Stop, summary of two inventories, authority, and revision of standards"
+        },
+        {
+          "source_id": "src_routes_stopstudy",
+          "locator": "Section II on unresolved evidence and the abstract on limited correction capacity",
+          "url": "https://zenodo.org/records/22095780/files/SLS_RP01_The_Right_to_Stop_v1.0.pdf#page=2"
+        },
+        {
+          "source_id": "src_go_science_toolkit_2023",
+          "locator": "Tool 9, accumulations",
+          "url": "https://www.gov.uk/government/publications/systems-thinking-for-civil-servants/toolkit"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29833_welsh_alert_59",
+      "source": "publication_syscoi_post_29833",
+      "target": "concept_algedonic_chile",
+      "relation_type": "distinguishes_from",
+      "plain_phrase": "asks about an immediate warning in contrast to the timed escalation in the",
+      "scope_conditions": "The missed visit calls for someone who can act that evening. The Chilean design specifies an interval for local recovery. The texts give different uses of an exceptional channel.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/2026/12/16/is-the-plan-a-viable-system-waless-national-clinical-services-plan-benjamin-p-taylor-2026/",
+          "locator": "Account of the 15-page assessment and the questions about authorising, funding, and coordinating a response to discharge"
+        },
+        {
+          "source_id": "src_routes_wales",
+          "locator": "p. 11, the missed visit, authority to arrange cover, and the separate accounts used for the later check",
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-12-16-Is-the-plan-a-viable-system-%E2%80%93-NHS-Wales-and-the-Viable-System-Model-v0.02-BT.pdf#page=11"
+        },
+        {
+          "source_id": "src_routes_fanfare",
+          "locator": "pp. 16–17, figure 8 and the clock started by an exception report",
+          "url": "https://kybernetik.ch/dwn/Fanfare_for_Freedom.pdf#page=16"
+        },
+        {
+          "source_id": "src_routes_fanfare",
+          "locator": "p. 17, expiry of the delay, notice to the next level, and the limestone crusher example",
+          "url": "https://kybernetik.ch/dwn/Fanfare_for_Freedom.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29833_welsh_hold_59",
+      "source": "publication_syscoi_post_29833",
+      "target": "concept_scope_of_holding",
+      "relation_type": "illustrates",
+      "plain_phrase": "asks who could authorise and pay for cover, a practical test of the",
+      "scope_conditions": "The referral has been recorded, but the scenario still lacks an actor who can arrange a response. The comparison examines organisational scope.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/2026/12/16/is-the-plan-a-viable-system-waless-national-clinical-services-plan-benjamin-p-taylor-2026/",
+          "locator": "Account of the 15-page assessment and the questions about authorising, funding, and coordinating a response to discharge"
+        },
+        {
+          "source_id": "src_routes_wales",
+          "locator": "p. 11, the missed visit, authority to arrange cover, and the separate accounts used for the later check",
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-12-16-Is-the-plan-a-viable-system-%E2%80%93-NHS-Wales-and-the-Viable-System-Model-v0.02-BT.pdf#page=11"
+        },
+        {
+          "source_id": "src_routes_bpaperpdf",
+          "locator": "p. 3, figure 1 and first two paragraphs on scope, authority, and fit",
+          "url": "https://antlerboy.com/library/files/preprints/2026-what-the-boundary-cannot-carry-alone-v3-taylor-boxer.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29833_welsh_alignment_59",
+      "source": "publication_syscoi_post_29833",
+      "target": "concept_alignment_work",
+      "relation_type": "illustrates",
+      "plain_phrase": "asks which tasks a family member has to pick up in",
+      "scope_conditions": "Taylor asks about the calls required of a daughter to coordinate a discharge. The demand paper offers a way to follow the unrecorded work.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/2026/12/16/is-the-plan-a-viable-system-waless-national-clinical-services-plan-benjamin-p-taylor-2026/",
+          "locator": "Question about how many calls a daughter must make to coordinate discharge, after the assessment link"
+        },
+        {
+          "source_id": "src_lib26_018b87a847521d17",
+          "locator": "p. 6, questions 1–5 and limits of the empirical base",
+          "url": "https://antlerboy.com/library/files/preprints/2026-the-demand-side-of-public-services-v9-boxer-taylor.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29833_welsh_tees_59",
+      "source": "publication_syscoi_post_29833",
+      "target": "publication_tees_valuation",
+      "relation_type": "complements",
+      "plain_phrase": "asks when a visit happened, a question about completion like the one in",
+      "scope_conditions": "Two records can be accurate without establishing that help arrived. In the repair study, a completed order did not always mean a finished repair. The former is a rehearsal and the latter a pilot account.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/2026/12/16/is-the-plan-a-viable-system-waless-national-clinical-services-plan-benjamin-p-taylor-2026/",
+          "locator": "Account of the 15-page assessment and the questions about authorising, funding, and coordinating a response to discharge"
+        },
+        {
+          "source_id": "src_routes_wales",
+          "locator": "p. 11, the missed visit, authority to arrange cover, and the separate accounts used for the later check",
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-12-16-Is-the-plan-a-viable-system-%E2%80%93-NHS-Wales-and-the-Viable-System-Model-v0.02-BT.pdf#page=11"
+        },
+        {
+          "source_id": "src_routes_vgh",
+          "locator": "pp. 9–10, change in what counted as completing an urgent job and the return to the original indicator",
+          "url": "https://beyondcommandandcontrol.com/wp-content/uploads/2015/07/evaluating-systems-thinking-in-housing.pdf#page=9"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29414_29833_welsh_stop_59",
+      "source": "publication_syscoi_post_29833",
+      "target": "publication_syscoi_post_29414",
+      "relation_type": "complements",
+      "plain_phrase": "separates an exceptional warning from a later check of action, as does",
+      "scope_conditions": "The assessment asks for accounts from the recipient and the team. Smith asks how anyone knows a correction held. Neither a transmitted message nor a closed record answers both questions.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29414,
+          "url": "https://www.secondlaw.studio/#publications",
+          "locator": "Second Law Studio, Publications, The Right to Stop, summary of two inventories, authority, and revision of standards"
+        },
+        {
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/2026/12/16/is-the-plan-a-viable-system-waless-national-clinical-services-plan-benjamin-p-taylor-2026/",
+          "locator": "Account of the 15-page assessment and the questions about authorising, funding, and coordinating a response to discharge"
+        },
+        {
+          "source_id": "src_routes_wales",
+          "locator": "p. 11, the missed visit, authority to arrange cover, and the separate accounts used for the later check",
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-12-16-Is-the-plan-a-viable-system-%E2%80%93-NHS-Wales-and-the-Viable-System-Model-v0.02-BT.pdf#page=11"
+        },
+        {
+          "source_id": "src_routes_stopstudy",
+          "locator": "p. 9, first paragraph defining how closure is validated",
+          "url": "https://zenodo.org/records/22095780/files/SLS_RP01_The_Right_to_Stop_v1.0.pdf#page=9"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29833_welsh_multi_59",
+      "source": "publication_syscoi_post_29833",
+      "target": "publication_roberts_disadvantage",
+      "relation_type": "complements",
+      "plain_phrase": "examines the gap between different services’ accounts also considered in",
+      "scope_conditions": "The proposed rehearsal compares two records with the person’s experience. Roberts asks whose model can capture what happens between services. The settings and evidence differ.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/2026/12/16/is-the-plan-a-viable-system-waless-national-clinical-services-plan-benjamin-p-taylor-2026/",
+          "locator": "Account of the 15-page assessment and the questions about authorising, funding, and coordinating a response to discharge"
+        },
+        {
+          "source_id": "src_routes_wales",
+          "locator": "p. 11, the missed visit, authority to arrange cover, and the separate accounts used for the later check",
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-12-16-Is-the-plan-a-viable-system-%E2%80%93-NHS-Wales-and-the-Viable-System-Model-v0.02-BT.pdf#page=11"
+        },
+        {
+          "source_id": "src_scio_grammar_case_multiple_disadvantage",
+          "locator": "Models and Insights, Loose ends (1), the boundary and the separate models of service organisations",
+          "url": "https://www.systemspractice.org/resources/applying-insight-systems-laws-challenge-thinking-and-service-design-multiple-disadvantage"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29414_stop_cons_59",
+      "source": "publication_syscoi_post_29414",
+      "target": "concept_consequential_learning",
+      "relation_type": "complements",
+      "plain_phrase": "offers a test of what changed after an exception, complementing",
+      "scope_conditions": "Smith requires an investigation and an explicit response followed by a check. The public service account asks whether the conditions that shaped the work can be revised.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29414,
+          "url": "https://www.secondlaw.studio/#publications",
+          "locator": "Second Law Studio, Publications, The Right to Stop, summary of two inventories, authority, and revision of standards"
+        },
+        {
+          "source_id": "src_routes_stopstudy",
+          "locator": "p. 9, first paragraph defining how closure is validated",
+          "url": "https://zenodo.org/records/22095780/files/SLS_RP01_The_Right_to_Stop_v1.0.pdf#page=9"
+        },
+        {
+          "source_id": "src_routes_bpaperpdf",
+          "locator": "p. 5, Governance and consequential learning, and Using the diagnostic",
+          "url": "https://antlerboy.com/library/files/preprints/2026-what-the-boundary-cannot-carry-alone-v3-taylor-boxer.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29414_stop_ceiling_59",
+      "source": "publication_syscoi_post_29414",
+      "target": "concept_strategy_ceiling",
+      "relation_type": "illustrates",
+      "plain_phrase": "describes how management practices can prevent evidence changing a standard, an example of a",
+      "scope_conditions": "The contrast between authority to interrupt work and pressure to demonstrate compliance is the basis of the comparison. Smith uses a different vocabulary.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29414,
+          "url": "https://www.secondlaw.studio/#publications",
+          "locator": "Second Law Studio, Publications, The Right to Stop, summary of two inventories, authority, and revision of standards"
+        },
+        {
+          "source_id": "src_routes_stopstudy",
+          "locator": "p. 12, table 2, contrasts between observation, correction, and compliance",
+          "url": "https://zenodo.org/records/22095780/files/SLS_RP01_The_Right_to_Stop_v1.0.pdf#page=12"
+        },
+        {
+          "source_id": "src_lib26_018b87a847521d17",
+          "locator": "p. 4, opening paragraphs on the strategy ceiling and the sponsoring system",
+          "url": "https://antlerboy.com/library/files/preprints/2026-the-demand-side-of-public-services-v9-boxer-taylor.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29414_stop_failure_59",
+      "source": "publication_syscoi_post_29414",
+      "target": "concept_failure_demand",
+      "relation_type": "complements",
+      "plain_phrase": "asks whether unresolved evidence can keep generating the rework that appears as",
+      "scope_conditions": "A repeated customer contact and an unresolved signal are different things. One warning can prevent several contacts or remain invisible to customers. Trace the sequence before attributing cause.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29414,
+          "url": "https://www.secondlaw.studio/#publications",
+          "locator": "Second Law Studio, Publications, The Right to Stop, summary of two inventories, authority, and revision of standards"
+        },
+        {
+          "source_id": "src_routes_stopstudy",
+          "locator": "p. 9, first paragraph defining how closure is validated",
+          "url": "https://zenodo.org/records/22095780/files/SLS_RP01_The_Right_to_Stop_v1.0.pdf#page=9"
+        },
+        {
+          "source_id": "src_routes_vgp",
+          "locator": "p. 8, value and failure demand, with examples of calls",
+          "url": "https://beyondcommandandcontrol.com/wp-content/uploads/2015/07/systems-thinking-and-public-sector-performance.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29414_stop_tees_59",
+      "source": "publication_syscoi_post_29414",
+      "target": "publication_tees_valuation",
+      "relation_type": "complements",
+      "plain_phrase": "supplies a question about closure for the difference between two measures in",
+      "scope_conditions": "A works order could close before a repair was complete. Smith’s question about a tested correction is a further test. The housing article did not use his later framework.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29414,
+          "url": "https://www.secondlaw.studio/#publications",
+          "locator": "Second Law Studio, Publications, The Right to Stop, summary of two inventories, authority, and revision of standards"
+        },
+        {
+          "source_id": "src_routes_stopstudy",
+          "locator": "p. 9, first paragraph defining how closure is validated",
+          "url": "https://zenodo.org/records/22095780/files/SLS_RP01_The_Right_to_Stop_v1.0.pdf#page=9"
+        },
+        {
+          "source_id": "src_routes_vgh",
+          "locator": "pp. 9–10, change in what counted as completing an urgent job and the return to the original indicator",
+          "url": "https://beyondcommandandcontrol.com/wp-content/uploads/2015/07/evaluating-systems-thinking-in-housing.pdf#page=9"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29545_prevent_kent_59",
+      "source": "publication_syscoi_post_29545",
+      "target": "publication_syscoi_post_29197",
+      "relation_type": "complements",
+      "plain_phrase": "asks which budgets can use the benefits examined in models such as",
+      "scope_conditions": "The recommendations ask who funds prevention and how to check an avoided cost. The Kent model tests scenarios. The two sources do not report a joint intervention.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29545,
+          "url": "https://growthandreform.org/resource-hub/power-to-prevent",
+          "locator": "Power to Prevent, seven recommendations, sharing costs, assessing avoided costs, and establishing baselines"
+        },
+        {
+          "source_id": "src_routes_kent",
+          "locator": "Sections 2.2–2.3, data and model structure",
+          "url": "https://www.mdpi.com/2076-3417/16/9/4436"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29545_prevent_eval_59",
+      "source": "publication_syscoi_post_29545",
+      "target": "tool_monitoring_and_evaluation_strategy",
+      "relation_type": "offers_practice_heuristic",
+      "plain_phrase": "recommends shared baselines and checks on realised savings as part of a",
+      "scope_conditions": "The authors explicitly distinguish anticipated and realised savings. They recommend common measures and a joint investment case.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29545,
+          "url": "https://growthandreform.org/resource-hub/power-to-prevent",
+          "locator": "Power to Prevent, seven recommendations, sharing costs, assessing avoided costs, and establishing baselines"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29545_prevent_hold_59",
+      "source": "publication_syscoi_post_29545",
+      "target": "concept_scope_of_holding",
+      "relation_type": "illustrates",
+      "plain_phrase": "asks where risks and costs can be shared in an example of choosing the",
+      "scope_conditions": "The report describes pooling and agreements across regional and local bodies. The comparison concerns responsibility for a cost when benefits emerge elsewhere or later.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29545,
+          "url": "https://growthandreform.org/resource-hub/power-to-prevent",
+          "locator": "Power to Prevent, seven recommendations, sharing costs, assessing avoided costs, and establishing baselines"
+        },
+        {
+          "source_id": "src_routes_bpaperpdf",
+          "locator": "p. 5, Funding, risk and indirect value",
+          "url": "https://antlerboy.com/library/files/preprints/2026-what-the-boundary-cannot-carry-alone-v3-taylor-boxer.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29545_prevent_lead_59",
+      "source": "publication_syscoi_post_29545",
+      "target": "publication_syscoi_post_29296",
+      "relation_type": "complements",
+      "plain_phrase": "suggests arrangements for the funding difficulty illustrated in",
+      "scope_conditions": "The report proposes agreements over future value. Taylor’s example asks why treating the most immediate demand can absorb funds for prevention. The report does not test his example.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29545,
+          "url": "https://growthandreform.org/resource-hub/power-to-prevent",
+          "locator": "Power to Prevent, seven recommendations, sharing costs, assessing avoided costs, and establishing baselines"
+        },
+        {
+          "source_id": "src_u34_taylor_systems_leadership",
+          "locator": "Leaderism, example of hospital demand and prevention, and closing discussion of personal development",
+          "url": "https://chosen-path.org/2026/10/18/where-are-the-systems-in-systems-leadership/"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29430_eq_epistemic_59",
+      "source": "publication_syscoi_post_29430",
+      "target": "concept_epistemic_injustice",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "asks whose ways of knowing can be devalued through",
+      "scope_conditions": "The authors explicitly address epistemic injustices in the conditions of learning. The specific examples do not exhaust the philosophical concept.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29430,
+          "url": "https://collaboratecic.com/insights-and-resources/from-implicit-to-intentional-advancing-equity-in-human-learning-systems/",
+          "locator": "Report introduction, structural barriers and diverse experiences in relational practice, and link to the full report"
+        },
+        {
+          "source_id": "src_routes_eqpdf",
+          "locator": "p. 13, Justice in learning conditions, addressing epistemic injustices and avoiding extraction",
+          "url": "https://collaboratecic.com/wp-content/uploads/2025/12/Advancing-Equity-in-Human-Learning-Systems-report-final.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29430_eq_rel_59",
+      "source": "publication_syscoi_post_29430",
+      "target": "practice_relational_public_services",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "asks what it takes to transfer influence over decisions within",
+      "scope_conditions": "The report distinguishes a relationship with a service from an opportunity to shape the service and control resources. Its cases were deliberately selected.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29430,
+          "url": "https://collaboratecic.com/insights-and-resources/from-implicit-to-intentional-advancing-equity-in-human-learning-systems/",
+          "locator": "Report introduction, structural barriers and diverse experiences in relational practice, and link to the full report"
+        },
+        {
+          "source_id": "src_routes_eqpdf",
+          "locator": "p. 11, Community and lived experience as core, decision-making and control of resources",
+          "url": "https://collaboratecic.com/wp-content/uploads/2025/12/Advancing-Equity-in-Human-Learning-Systems-report-final.pdf#page=11"
+        },
+        {
+          "source_id": "src_routes_eqpdf",
+          "locator": "p. 4, selection and interviews",
+          "url": "https://collaboratecic.com/wp-content/uploads/2025/12/Advancing-Equity-in-Human-Learning-Systems-report-final.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29430_eq_ladder_59",
+      "source": "publication_syscoi_post_29430",
+      "target": "resource_lib26_764b2c9658acbda1",
+      "relation_type": "complements",
+      "plain_phrase": "takes a question about community control to the distinction between two levels in",
+      "scope_conditions": "Compare a decision right within place governance with an initiative that originates in the community. Neither can be inferred from attendance at a meeting.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29430,
+          "url": "https://collaboratecic.com/insights-and-resources/from-implicit-to-intentional-advancing-equity-in-human-learning-systems/",
+          "locator": "Report introduction, structural barriers and diverse experiences in relational practice, and link to the full report"
+        },
+        {
+          "source_id": "src_routes_eqpdf",
+          "locator": "p. 11, Community and lived experience as core, decision-making and control of resources",
+          "url": "https://collaboratecic.com/wp-content/uploads/2025/12/Advancing-Equity-in-Human-Learning-Systems-report-final.pdf#page=11"
+        },
+        {
+          "source_id": "src_lib26_764b2c9658acbda1",
+          "locator": "p. 4, levels 5+ and 6, position, health, and fit",
+          "url": "https://antlerboy.com/library/files/preprints/2026-degrees-of-relationality-v12-taylor-boxer.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29430_29810_eq_counts_59",
+      "source": "publication_syscoi_post_29430",
+      "target": "publication_syscoi_post_29810",
+      "relation_type": "complements",
+      "plain_phrase": "offers a way to examine the proposed roles of young people in",
+      "scope_conditions": "Ask who controls the questions and interpretation, and whose time is paid. The report is a source of tests. It is not an evaluation of the later initiative.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29430,
+          "url": "https://collaboratecic.com/insights-and-resources/from-implicit-to-intentional-advancing-equity-in-human-learning-systems/",
+          "locator": "Report introduction, structural barriers and diverse experiences in relational practice, and link to the full report"
+        },
+        {
+          "post_id": 29810,
+          "url": "https://www.dartington.org.uk/what-counts",
+          "locator": "Questions and answers, Dartington’s role and how children and young people will be involved"
+        },
+        {
+          "source_id": "src_routes_eqpdf",
+          "locator": "p. 11, Community and lived experience as core, decision-making and control of resources",
+          "url": "https://collaboratecic.com/wp-content/uploads/2025/12/Advancing-Equity-in-Human-Learning-Systems-report-final.pdf#page=11"
+        },
+        {
+          "source_id": "src_routes_eqpdf",
+          "locator": "p. 13, Justice in learning conditions, addressing epistemic injustices and avoiding extraction",
+          "url": "https://collaboratecic.com/wp-content/uploads/2025/12/Advancing-Equity-in-Human-Learning-Systems-report-final.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29430_29807_eq_hls27_59",
+      "source": "publication_syscoi_post_29430",
+      "target": "publication_syscoi_post_29807",
+      "relation_type": "qualifies_practice_claim",
+      "plain_phrase": "offers questions about who benefits from the collective reflection proposed in",
+      "scope_conditions": "The invitation describes how participants could contribute accounts. The earlier equity report asks what would prevent learning from becoming extractive. The outcome of the invitation remains open.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29430,
+          "url": "https://collaboratecic.com/insights-and-resources/from-implicit-to-intentional-advancing-equity-in-human-learning-systems/",
+          "locator": "Report introduction, structural barriers and diverse experiences in relational practice, and link to the full report"
+        },
+        {
+          "post_id": 29807,
+          "url": "https://www.humanlearning.systems/learning-from-practice-2027/",
+          "locator": "What happens after I submit an example?, mutual reflection and revisiting the principles"
+        },
+        {
+          "source_id": "src_routes_eqpdf",
+          "locator": "p. 13, Justice in learning conditions, addressing epistemic injustices and avoiding extraction",
+          "url": "https://collaboratecic.com/wp-content/uploads/2025/12/Advancing-Equity-in-Human-Learning-Systems-report-final.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29810_what_ladder_59",
+      "source": "publication_syscoi_post_29810",
+      "target": "resource_lib26_764b2c9658acbda1",
+      "relation_type": "complements",
+      "plain_phrase": "sets out planned decision roles that can be tested with",
+      "scope_conditions": "A seat on a steering group, payment for participation, and the power to initiate an action need different evidence. The ladder gives questions for the proposed work.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29810,
+          "url": "https://www.dartington.org.uk/what-counts",
+          "locator": "Questions and answers, Dartington’s role and how children and young people will be involved"
+        },
+        {
+          "source_id": "src_lib26_764b2c9658acbda1",
+          "locator": "p. 4, levels 5+ and 6, position, health, and fit",
+          "url": "https://antlerboy.com/library/files/preprints/2026-degrees-of-relationality-v12-taylor-boxer.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29807_hls27_test_59",
+      "source": "publication_syscoi_post_29807",
+      "target": "concept_consequential_learning",
+      "relation_type": "complements",
+      "plain_phrase": "proposes revisiting principles, one possible starting point for",
+      "scope_conditions": "The organisers intend to examine examples together. Whether resulting changes become part of authorised practice can be assessed only with later evidence.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29807,
+          "url": "https://www.humanlearning.systems/learning-from-practice-2027/",
+          "locator": "What happens after I submit an example?, mutual reflection and revisiting the principles"
+        },
+        {
+          "source_id": "src_routes_bpaperpdf",
+          "locator": "p. 5, Governance and consequential learning, and Using the diagnostic",
+          "url": "https://antlerboy.com/library/files/preprints/2026-what-the-boundary-cannot-carry-alone-v3-taylor-boxer.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29688_osh_end_59",
+      "source": "publication_syscoi_post_29688",
+      "target": "concept_feedback",
+      "relation_type": "illustrates",
+      "plain_phrase": "uses escalating reports and fewer opportunities to settle competing demands as an example of",
+      "scope_conditions": "In the worked scenario sponsors demand more reports as decisions are missed. The resulting loss of time can produce further missed decisions. Other causes must be tested.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29688,
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
+          "locator": "Section 3, PDF p. 6, missed decisions, competing sponsors, alternative explanations, and who may act"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29688_osh_authority_59",
+      "source": "publication_syscoi_post_29688",
+      "target": "concept_delegation_twice",
+      "relation_type": "complements",
+      "plain_phrase": "asks whether a recurring problem reflects authority to decide, an issue sharpened by",
+      "scope_conditions": "The proposal asks whether staffing, incentives, or authority could explain a problem that looks like a pattern between people. The second account separates acting within a task from redefining it.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29688,
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
+          "locator": "Section 3, PDF p. 6, missed decisions, competing sponsors, alternative explanations, and who may act"
+        },
+        {
+          "source_id": "src_routes_bpaperpdf",
+          "locator": "p. 4, The strategy ceiling and the four rails, authority and supervision",
+          "url": "https://antlerboy.com/library/files/preprints/2026-what-the-boundary-cannot-carry-alone-v3-taylor-boxer.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29688_osh_stands_59",
+      "source": "publication_syscoi_post_29688",
+      "target": "resource_lib26_4ed0156627a9a35f",
+      "relation_type": "complements",
+      "plain_phrase": "asks what positions in particular relationships can explain alongside",
+      "scope_conditions": "The proposal warns against assigning permanent types to people. Use the table to form a question about one encounter, then look for evidence against it.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29688,
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
+          "locator": "Section 1, p. 2, positions in relationships and the example of a director"
+        },
+        {
+          "source_id": "src_lib26_4ed0156627a9a35f",
+          "locator": "PDF p. 3, table of leadership stands, dominant, other, and helper",
+          "url": "https://antlerboy.com/library/files/talks/spaces-and-leadership-stands.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29688_osh_org_59",
+      "source": "publication_syscoi_post_29688",
+      "target": "method_lg26_the_organization_workshop",
+      "relation_type": "presents_account_of",
+      "plain_phrase": "names as one structured application of Oshry’s approach",
+      "scope_conditions": "The text lists several learning environments. It also states that application of the approach need not involve running one of the named programmes.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29688,
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-10-15-recognising-oshry-human-systems-practice-v0.02-bt.pdf",
+          "locator": "Section 1, p. 2, first paragraph on structured applications and ordinary work"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_colo_net_59",
+      "source": "publication_syscoi_post_29902",
+      "target": "law_or_principle_network_power_law",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "invokes the growth in independent decision points described by the",
+      "scope_conditions": "The paper uses the principle to discuss structural complexity in governance. It does not report a degree distribution or give a fitted growth curve.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Section 4.7, growth in decision points, overlapping bodies, and the distribution of power"
+        },
+        {
+          "source_id": "src_routes_gdeck",
+          "locator": "Presentation, PDF p. 6, Network Power Law and Relaxation Time Principle in the list",
+          "url": "https://www.systemspractice.org/resources/attachment/4160bdc3-d4e1-4658-9479-1d740feaee4d#page=6"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_colo_pow_59",
+      "source": "publication_syscoi_post_29902",
+      "target": "law_or_principle_power_structuration_theorem",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "questions the balance between local vetoes and wider authority using the",
+      "scope_conditions": "The authors ask whether a wider power to act would improve the situation or prolong the impasse. This is their application of the principle.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Section 4.7, growth in decision points, overlapping bodies, and the distribution of power"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_colo_time_59",
+      "source": "publication_syscoi_post_29902",
+      "target": "law_or_principle_relaxation_time_principle",
+      "relation_type": "applies",
+      "plain_phrase": "examines whether storage recovers between interventions by applying the",
+      "scope_conditions": "The review argues that repeated exceptional operations make the interval between shocks relevant. This is its interpretation of the observed history.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Section 4.5, recovery between exceptional operations and delayed reductions in consumption"
+        },
+        {
+          "source_id": "src_routes_gdeck",
+          "locator": "Presentation, PDF p. 6, Network Power Law and Relaxation Time Principle in the list",
+          "url": "https://www.systemspractice.org/resources/attachment/4160bdc3-d4e1-4658-9479-1d740feaee4d#page=6"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_colo_threshold_59",
+      "source": "publication_syscoi_post_29902",
+      "target": "law_or_principle_self_organised_criticality",
+      "relation_type": "uses_in_argument",
+      "plain_phrase": "describes a pattern of postponed reductions in consumption as",
+      "scope_conditions": "The authors use the term for a vulnerability produced partly by operating decisions. This records their terminology. The evidence required by a particular physical model is a separate question.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Section 4.5, recovery between exceptional operations and delayed reductions in consumption"
+        },
+        {
+          "source_id": "src_routes_gdeck",
+          "locator": "Presentation, PDF pp. 4–5, Self-organised criticality in the list",
+          "url": "https://www.systemspractice.org/resources/attachment/4160bdc3-d4e1-4658-9479-1d740feaee4d#page=4"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_colo_bak_59",
+      "source": "publication_fpcs_063",
+      "target": "publication_syscoi_post_29902",
+      "relation_type": "distinguishes_from",
+      "plain_phrase": "models threshold propagation more specifically than the argument from delayed recovery in",
+      "scope_conditions": "The early paper examines the response to local perturbations across scales. A failure to replenish storage between disturbances would not on its own establish that particular mechanism.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Section 4.5, recovery between exceptional operations and delayed reductions in consumption"
+        },
+        {
+          "source_id": "src_depth44_fpcs_063_primary",
+          "locator": "pp. 382–383, local perturbation, threshold dynamics, and simulated responses",
+          "url": "https://cqb.pku.edu.cn/tanglab/pdf/8.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_colo_ar_59",
+      "source": "publication_syscoi_post_29902",
+      "target": "publication_archetypes_review",
+      "relation_type": "complements",
+      "plain_phrase": "provides a proposed history of a reinforcing process to test against the questions in",
+      "scope_conditions": "The review of archetypes asks how an inferred pattern was tested over time. For the basin, distinguish measured storage from the proposed effects on urgency and decisions.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Section 4.5, recovery between exceptional operations and delayed reductions in consumption"
+        },
+        {
+          "source_id": "src_routes_review",
+          "locator": "Abstract, findings on the 29 studies, nine treatments of behaviour, and four comparisons with data",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/sdr.70032"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_colo_archive_59",
+      "source": "publication_syscoi_post_29902",
+      "target": "publication_perko_interactions",
+      "relation_type": "complements",
+      "plain_phrase": "offers an institutional setting for the question of which observations could be combined in",
+      "scope_conditions": "The proposed observatory requires agreement about the data. A common representation of interactions still leaves a further question about who can alter the rules.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Section 6.1, I1 and I2, the proposed basin observatory and the separate task of agreeing critical variables and rules"
+        },
+        {
+          "source_id": "src_routes_eco59",
+          "locator": "Chapter 1, abstract and opening, pp. 7–8, standardising the observation of interactions",
+          "url": "https://bookstore.emerald.com/media/preview/9781836624950-23-2.pdf#page=36"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29833_29902_colo_wales_59",
+      "source": "publication_syscoi_post_29902",
+      "target": "publication_syscoi_post_29833",
+      "relation_type": "complements",
+      "plain_phrase": "separates shared information from authority to act, a distinction that also matters in",
+      "scope_conditions": "A common observatory is not given the job of allocating water. Receipt of a referral does not settle who can provide cover. The comparison is about decision rights and leaves the different services and scales intact.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/2026/12/16/is-the-plan-a-viable-system-waless-national-clinical-services-plan-benjamin-p-taylor-2026/",
+          "locator": "Account of the 15-page assessment and the questions about authorising, funding, and coordinating a response to discharge"
+        },
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Section 6.1, I1 and I2, the proposed basin observatory and the separate task of agreeing critical variables and rules"
+        },
+        {
+          "source_id": "src_routes_wales",
+          "locator": "p. 11, the missed visit, authority to arrange cover, and the separate accounts used for the later check",
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-12-16-Is-the-plan-a-viable-system-%E2%80%93-NHS-Wales-and-the-Viable-System-Model-v0.02-BT.pdf#page=11"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29902_colo_var_59",
+      "source": "publication_syscoi_post_29902",
+      "target": "concept_variety_engineering",
+      "relation_type": "illustrates",
+      "plain_phrase": "asks which distinctions could change an operating decision, a practical question in",
+      "scope_conditions": "Read identification of critical variables and operating rules alongside the prior choice of purposes. Those choices determine which differences an observatory needs to make visible.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29902,
+          "url": "https://42systemicreview.org/papers/colorado-river-basin/",
+          "locator": "Section 6.1, I1 and I2, the proposed basin observatory and the separate task of agreeing critical variables and rules"
+        },
+        {
+          "source_id": "src_routes_vreyes",
+          "locator": "Abstract, purpose, boundary, performance, and design, pp. 49–73",
+          "url": "https://link.springer.com/chapter/10.1007/978-3-642-19109-1_4"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29833_welsh_receipt_59",
+      "source": "publication_syscoi_post_29833",
+      "target": "resource_sp26_d247bb84f3b2c0fe",
+      "relation_type": "complements",
+      "plain_phrase": "asks what happened after referral, a question that goes beyond the confirmation of receipt described in",
+      "scope_conditions": "In the Welsh rehearsal a visit is still outstanding. The earlier case describes a call to check where the paperwork had got to. These are different checks, in different services.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29833,
+          "url": "https://stream.syscoi.com/2026/12/16/is-the-plan-a-viable-system-waless-national-clinical-services-plan-benjamin-p-taylor-2026/",
+          "locator": "Account of the 15-page assessment and the questions about authorising, funding, and coordinating a response to discharge"
+        },
+        {
+          "source_id": "src_routes_wales",
+          "locator": "p. 11, the missed visit, authority to arrange cover, and the separate accounts used for the later check",
+          "url": "https://stream.syscoi.com/wp-content/uploads/2026/12/2026-12-16-Is-the-plan-a-viable-system-%E2%80%93-NHS-Wales-and-the-Viable-System-Model-v0.02-BT.pdf#page=11"
+        },
+        {
+          "source_id": "src_routes_safe15",
+          "locator": "Full report, Appendix 11, Systemic analysis, Reporting culture, final two paragraphs",
+          "url": "https://journalslibrary.nihr.ac.uk/hsdr/HSDR03040"
+        }
+      ]
     }
   ],
   "delta_posts": [],
@@ -4421,7 +5278,8 @@
       "atlas_id": "publication_syscoi_post_29134",
       "url": "https://2027.fedcsis.org/node/74",
       "locator": "Official call for thematic sessions; proposal requirements and submission deadline",
-      "pending": "The proposal deadline has passed. The call establishes an invitation and required scope, not the substance of an accepted paper. Check https://2027.fedcsis.org/thematic and the programme when published for an actual session account or paper."
+      "note": "The invitation is a signpost. The organisers now list descriptions of SLSAS and AI-HuSo at https://2027.fedcsis.org/thematic. The programme can change. Check later papers separately before attributing a result.",
+      "reading_route": "e59_fed_route"
     }
   ]
 }

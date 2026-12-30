@@ -42,7 +42,8 @@ def parse(value, fallback=None):
 
 
 def norm(value: str) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", value.casefold())).strip()
+    # Count letters and numbers in the script of the name, including Han and Cyrillic.
+    return re.sub(r"[\W_]+", " ", value.casefold()).strip()
 
 
 def homepage_coverage_errors(index: str) -> list[str]:

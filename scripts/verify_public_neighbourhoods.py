@@ -8,7 +8,8 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from urllib.request import Request, urlopen
 
-from build_neighbourhoods import ROOT, DOCS, project
+from build_neighbourhoods import ROOT, SRC, DOCS, project
+from build_neighbourhood_supplements import DIRECTORY, COUNTING, VARIETY, directory_data, directory, counting, variety
 from build_syscoi_intake import encoded
 
 BASE = 'https://transduction.systems'
@@ -27,10 +28,16 @@ def index(rows, key='id'):
 def verify(read, commit=None):
     hashes = {}
 
-    def get(route):
+    def fetch(route):
         body = read(route)
         hashes[route] = digest(body)
-        return json.loads(body)
+        return body
+
+    def get(route):
+        return json.loads(fetch(route))
+
+    def text(route):
+        return fetch(route).decode('utf-8').replace('\r\n', '\n')
 
     if commit:
         deployment = get('/deployment.json')
@@ -54,6 +61,28 @@ def verify(read, commit=None):
     assert graph['syscoi_intake'] == public and public['audit'] == audit
     assert public['manifest_sha256'] == digest(encoded(manifest).encode())
     assert public['relationship_packet_sha256'] == digest(json.dumps(packet, sort_keys=True, ensure_ascii=False).encode())
+    # The publisher and the separate live job both have the source files.
+    # Only the publisher has the generated site on disk.
+    marker = graph['neighbourhoods_59']
+    research = json.loads((SRC / 'research-59.json').read_text(encoding='utf-8'))
+    assert marker['research_sha256'] == digest(json.dumps(research, sort_keys=True, ensure_ascii=False).encode())
+    assert not marker['human_editorial_acceptance_changed']
+    members = directory_data(graph, ROOT)
+    sources = index(graph['sources'])
+    pages = {k: text(k) for k in ('/neighbourhoods/', DIRECTORY, COUNTING, VARIETY)}
+    main = pages['/neighbourhoods/']
+    assert 'data-release="' + release + '"' in main
+    assert '/neighbourhoods/network.json?v=' + hashes['/neighbourhoods/network.json'][:12] in main
+    for script, targets in {
+        'model.js': [main], 'route-views.js': [main], 'reader.js': [main], 'reader.css': pages.values(),
+        'societies.js': [pages[DIRECTORY]], 'counting.js': [pages[COUNTING]], 'variety.js': [pages[VARIETY]],
+    }.items():
+        route = '/neighbourhoods/' + script
+        assert text(route) == (SRC / script).read_text(encoding='utf-8'), route
+        assert all(route + '?v=' + hashes[route][:12] in html for html in targets), route
+    assert directory(members, sources, network) in pages[DIRECTORY], 'Membership or resources differ'
+    assert counting(sources, SRC) in pages[COUNTING] and variety(sources, SRC) in pages[VARIETY]
+    assert (SRC / 'reading-59.html').read_text(encoding='utf-8').strip() in text(research['release_route'])
     posts = index(public['posts'], 'post_id')
     decisions = index(packet['posts'], 'post_id')
     observed = index(manifest['posts'], 'post_id')
@@ -62,19 +91,23 @@ def verify(read, commit=None):
     nodes, edges = index(network['nodes']), index(network['edges'])
     evidence = index(graph['evidence'])
     supported = defaultdict(set)
-    for claim in packet['edges']:
+    located = index(network['evidence'])
+    for claim in packet['edges'] + research['statements']:
         key = claim['id']
         edge = edges[key]
         for field in ('source', 'target', 'relation_type', 'plain_phrase', 'scope_conditions', 'assertion_mode'):
             assert edge[field] == claim[field], (key, field)
         for p in claim['passages']:
-            k = p['post_id']
-            supported[k].add(key)
-            assert any(evidence[v]['source_id'] == f'src_syscoi_post_{k}' and
+            k = p.get('post_id')
+            if k is not None:
+                supported[k].add(key)
+            sid = f'src_syscoi_post_{k}' if k is not None else p['source_id']
+            assert any(v in located and evidence[v]['source_id'] == sid and
+                       located[v]['locator'] == p['locator'] and located[v]['url'] == p['url'] and
                        evidence[v]['locator'] == p['locator'] and evidence[v]['url'] == p['url'] and
                        evidence[v]['public_evidence_status'] == 'public' and
                        (k not in posts or evidence[v]['content_hash'] == observed[k]['content_sha256'])
-                       for v in edge['evidence_ids']), (key, k)
+                       for v in edge['evidence_ids']), (key, sid)
     works, claims, pending = set(), set(), []
     for k, row in posts.items():
         assert row['content_sha256'] == observed[k]['content_sha256'] == decisions[k]['content_sha256'], k
@@ -95,6 +128,11 @@ def verify(read, commit=None):
         assert json.loads(read('/deployment.json')) == deployment, 'Deployment changed during the check'
     return dict(commit=commit, graph_release=release, reader_release=edition['reader_release'],
                 public_entries=len(nodes), observed_posts=len(posts), works=len(works), statements=len(claims),
+                further_connections=audit.get('further_connections', []),
+                provisional_sessions=audit.get('provisional_sessions', []),
+                research_sha256=marker['research_sha256'], research_statements=len(research['statements']),
+                public_relationships=len(edges), member_organisations=len(members),
+                directory_resources=sum(len(m['resources']) for m in members),
                 pending=sorted(pending), earlier_needing_reading=sorted(p['post_id'] for p in audit['earlier']
                                                                       if p['status'] == 'needs reading'),
                 manifest_sha256=public['manifest_sha256'], relationship_packet_sha256=public['relationship_packet_sha256'],
@@ -110,7 +148,8 @@ def main():
 
     def read(route):
         if not commit:
-            return (DOCS / route.lstrip('/')).read_bytes()
+            path = DOCS / route.lstrip('/')
+            return (path / 'index.html' if route.endswith('/') else path).read_bytes()
         with urlopen(Request(BASE + route, headers={'Cache-Control': 'no-cache'}), timeout=60) as response:
             assert response.status == 200 and response.url == BASE + route, route
             return response.read()

@@ -84,8 +84,10 @@ async function main() {
       const proofs=JSON.parse(e.evidence_ids).map(id=>evidence.get(id));
       for(const p of claim.passages) {
         const current=postMap.get(p.post_id) || packet.legacy_review.find(x=>x.post_id===p.post_id);
-        const located=proofs.find(v=>v && v.source_id==='src_syscoi_post_'+p.post_id && v.url===p.url && v.locator===p.locator);
-        assert(located);
+        assert.notEqual(p.post_id != null,p.source_id != null);
+        const sid=p.source_id || 'src_syscoi_post_'+p.post_id;
+        const located=proofs.find(v=>v && v.source_id===sid && v.url===p.url && v.locator===p.locator);
+        assert(located && located.public_evidence_status==='public',claim.id+' / '+sid);
         if(current) assert.equal(located.content_hash,current.content_sha256);
       }
     }

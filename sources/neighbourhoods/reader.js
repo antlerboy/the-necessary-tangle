@@ -19,7 +19,7 @@
     methods:'Methods, skills, and tools', ideas:'Concepts and traditions'};
   const reading = $('reading');
   const size = 6;
-  let model, api;
+  let model, api, views;
   const label = id => esc(model.labels(id));
   const link = id => `<a href="${open(id)}">${label(id)}</a>`;
   const field = (key, title, options, value) => `<label>${title}<select name="${key}">${Object.entries(options)
@@ -29,7 +29,7 @@
   const asUrl = s => /^https?:\/\//i.test(s || '') ? esc(s) : '';
   function finder(box, except = '') {
     const other = !!except;
-    const heading = other ? 'Compare with another entry' : 'Find an entry';
+    const heading = other ? 'Compare or find a path' : 'Find an entry';
     const placeholder = other ? 'Try another entry' : 'Name, idea, or title';
     return `<form data-finder="${box}" class="finder" role="search" aria-label="${heading}">
       <label for="${box}">${heading}</label>
@@ -155,17 +155,39 @@
       <a href="${pair(row.a,row.b)}">Compare these neighbours</a></div></article>`;
   }
   function related(id, options) {
-    const overlaps = model.overlaps(id);
+    const overlaps = model.overlaps(id, options);
+    const subject = options.over === 'subject', numberFirst = options.rank === 'number';
+    const table = subject ? model.routes : model.neighbours;
+    const choice = (change,active,text) =>
+      `<a href="${href({...options,...change,set:1},'#overlaps')}"${active?' aria-current="true"':''}>${text}</a>`;
     const pages = Math.ceil(overlaps.length / 4), page = number(options.set, pages);
     const shortlist = overlaps.slice((page - 1) * 4, page * 4);
     const suggestions = shortlist.map(row => {
       const common = row.common.slice(0, 2).map(label).join(' and ');
-      return `<li><a href="${pair(id,row.id)}">${label(row.id)}</a>
-        <small>${row.common.length} shared · ${common}${row.common.length > 2 ? ' and ' + (row.common.length - 2) + ' more' : ''}</small></li>`;
+      const url = subject ? href({entry:id,compare:row.id,view:'paths',limit:2},'#results') : pair(id,row.id);
+      const denominator = Math.sqrt(table.get(id).size * table.get(row.id).size);
+      const degrees = row.common.map(k=>{
+        const n = table.get(k).size;
+        const share = 1 / (Math.log2(1+n) * denominator);
+        return `<li>${label(k)} · ${many(n,'neighbour')} · adds ${share.toPrecision(3)}</li>`;
+      }).join('');
+      return `<li data-suggestion="${esc(row.id)}"><a href="${url}">${label(row.id)}</a>
+        <small>${row.common.length} shared · ${common}${row.common.length > 2 ? ' and ' + (row.common.length - 2) + ' more' : ''}</small>
+        <details class="weight"><summary>Why this comparison?</summary>
+          <p>${label(id)} has ${many(table.get(id).size,'neighbour')} in this selection. ${label(row.id)} has ${table.get(row.id).size}. They share ${row.common.length}.</p>
+          <ul>${degrees}</ul>
+          <p>Weighted overlap ${row.weight.toPrecision(3)}. Figures are rounded. The fewer neighbours a shared entry has, the more it contributes. ${numberFirst?'Here the score only breaks ties.':''} <a href="#calculation">Calculation</a></p>
+        </details></li>`;
     }).join('');
 
     return `<aside id="overlaps" tabindex="-1" aria-labelledby="also"><h2 id="also">Overlapping neighbourhoods</h2>
-      ${overlaps.length ? `<p>Compare the whole entry with another that shares at least two neighbours.</p>
+      <p>Suggestions use the whole entry. Each pair shares at least two distinct neighbours.</p>
+      <nav aria-label="Connections for suggestions" class="switch">
+        ${choice({over:''},!subject,'Include people and credits')}${choice({over:'subject'},subject,'Path links only')}</nav>
+      <nav aria-label="Order of suggestions" class="switch">
+        ${choice({rank:''},!numberFirst,'Weighted overlap')}${choice({rank:'number'},numberFirst,'Number shared')}</nav>
+      <p class="hint">${subject?'Open a suggestion to inspect paths of up to two steps.':'Open a suggestion to compare both sets of claims.'}</p>
+      ${overlaps.length ? `
         <ol>${suggestions}</ol>${pages > 1 ? `<nav class="pager" aria-label="Overlap suggestions">
           ${page > 1 ? `<a href="${href({...options,set:page-1},'#overlaps')}">Previous</a>` : ''}
           <span>${page} of ${pages}</span>
@@ -206,7 +228,7 @@
         <a href="/dependencies/?entry=${encodeURIComponent(a)}&amp;side=${opt.direction === 'out' ? 'dependents' : 'predecessors'}">Trace further</a></nav>` : ''}
       <details id="narrow"><summary>${b ? 'Filter shared entries' : 'More filters and sorting'}</summary>
       <form class="filter" action="/neighbourhoods/#filters" method="get">
-        ${hidden('entry', a)}${hidden('compare', b)}${hidden('lens', opt.lens)}${hidden('view', opt.view)}
+        ${hidden('entry', a)}${hidden('compare', b)}${hidden('lens', opt.lens)}${hidden('view', opt.view)}${hidden('omit', opt.omit)}${hidden('support', opt.support)}${hidden('over',opt.over)}${hidden('rank',opt.rank)}
         ${field('kind','Neighbour',kinds,opt.kind)}
         ${b ? '' : field('direction', 'Direction', dir, opt.direction) + field('type', 'Relationship', types, opt.type) + field('basis','Evidence or status',bases,opt.basis)}
         ${field('sort', 'Order', sort, opt.sort)}
@@ -241,25 +263,36 @@
     const n = model.nodes.get(a), rows = model.list(a, opt);
     const intro = description(a);
     const groupView = opt.view === 'groups', groups = model.triangles(a,opt);
+    const clusterView = opt.view === 'clusters';
+    const tabs = {...opt, omit:'', page:1};
     if (groupView && location.hash.startsWith('#claim-arrow-')) {
       const key = location.hash.slice('#claim-'.length).replace(/-[123]$/, '');
       const match = groups.findIndex(row => triangleId(row) === key);
       if (match >= 0) opt.page = Math.floor(match / size) + 1;
     }
-    const switcher = groups.length || groupView ? `<nav aria-label="Neighbourhood view" class="switch">
-      <a href="${href({...opt,view:'',page:1},'#switch')}" ${groupView ? '' : 'aria-current="true"'}>Individual neighbours (${rows.length})</a>
-      <a href="${href({...opt,view:'groups',page:1},'#switch')}" ${groupView ? 'aria-current="true"' : ''}>Connected pairs (${groups.length})</a></nav>` : '';
+    const switcher = groups.length || groupView || clusterView || model.routes.get(a).size ? `<nav aria-label="Neighbourhood view" class="switch">
+      <a href="${href({...tabs,view:''},'#switch')}" ${opt.view ? '' : 'aria-current="true"'}>Individual neighbours (${rows.length})</a>
+      <a href="${href({...tabs,view:'groups'},'#switch')}" ${groupView ? 'aria-current="true"' : ''}>Connected pairs (${groups.length})</a>
+      <a href="${href({...tabs,view:'clusters'},'#switch')}" ${clusterView ? 'aria-current="true"' : ''}>Groups without the focus</a></nav>` : '';
     const help = groupView ? '<p>These neighbours are also linked to each other. Arrows show which way each statement runs. A plain line works both ways.</p>' : '';
-    const list = results(a,'',opt,groupView ? groups : rows);
+    const list = clusterView ? views.clusters(a,opt) : results(a,'',opt,groupView ? groups : rows);
+    const directory = n.member ? `<a href="/neighbourhoods/societies/?member=${encodeURIComponent(a)}">Organisation resources</a>` :
+      a === 'organisation_ifsr' ? '<a href="/neighbourhoods/societies/">Find member resources</a>' : '';
+    const game = ['concept_response_options','publication_lissack_control','concept_passive_buffer','concept_variety_measure',
+      'concept_requisite_variety','person_w_ross_ashby','law_or_principle_law_of_requisite_variety'].includes(a)
+      ? '<a href="/neighbourhoods/variety/">Try the compass exercise</a>' : '';
+    const count = ['concept_multiple_overlap','concept_possible_links','law_or_principle_network_power_law','publication_roberts_disadvantage'].includes(a)
+      ? '<a href="/neighbourhoods/counting/">Try the counting example</a>' : '';
     return `<div class="intro"><p class="eyebrow">${esc(group)} · ${esc(name(n.entity_type))}</p>
       <h1>${label(a)}</h1>${intro ? `<details class="definition" ${matchMedia('(min-width: 631px)').matches ? 'open' : ''}><summary>About this entry</summary><p>${intro}</p></details>` : ''}
       <nav aria-label="Open the focus elsewhere">
         <a href="#results">See results</a><a href="${entry(a)}">Read entry</a><a href="${map(a)}">Open map</a>
-        <a href="#overlaps">Find overlaps</a><a href="#starts">Other questions</a>
+        <a href="#overlaps">Find overlaps</a>${directory}${count}${game}<a href="#starts">Other questions</a>
       </nav></div>
+      ${!model.routes.get(a).size ? '<p class="hint">You can inspect the connections below. None yet has both a subject relationship and a public passage of the kind needed for a path. <a href="#approach">Which links count?</a></p>' : ''}
       ${chooser(a,opt)}${filters(a,'',opt)}
       <div id="switch" tabindex="-1">${switcher}${help}</div>
-      ${groupView ? list + related(a,opt) : `<div class="columns">${list}${related(a,opt)}</div>`}`;
+      ${groupView || clusterView ? list + related(a,opt) : `<div class="columns">${list}${related(a,opt)}</div>`}`;
   }
   function comparison(a, b, opt) {
     const pairData = model.compare(a,b,opt);
@@ -267,6 +300,7 @@
       <h1 class="pair">${link(a)} <span>and</span> ${link(b)}</h1>
       <p>Read both accounts of each shared neighbour. The two links can say quite different things.</p>
       <nav aria-label="Return to the focus"><a href="${open(a)}">End comparison</a>
+        <a class="path-link" href="${href({entry:a,compare:b,view:'paths'})}">Find paths between these entries</a>
         <a href="${pair(b,a)}">Swap entries</a><a href="#results">Shared neighbours</a></nav></div>
       <section class="direct-pair"><h2>Direct connection</h2>
       ${pairData.between.length ? claims(pairData.between, a) : '<p>The atlas records no direct connection between these entries.</p>'}</section>
@@ -282,14 +316,16 @@
     if (!valid) {
       if (a) errors.push('That entry isn’t public under this name. Try finding it above.');
       content = `<h1>Neighbourhoods</h1>
-        <p class="lead">Choose any of the ${model.nodes.size.toLocaleString('en-GB')} entries to see what connects to it. Put two side by side to find where they meet.</p>`;
+        <p class="lead">Choose any of the ${model.nodes.size.toLocaleString('en-GB')} entries to see what connects to it. Put two side by side to find where they meet, or follow paths between them.</p>
+        <p class="hint" id="pathCoverage">${many([...model.routes.values()].filter(m=>m.size).length,'entry','entries')} have a link you can use in a path. Each step needs a public passage about the subject. <a href="#approach">Which links count?</a></p>`;
     } else {
       const other = model.nodes.has(b) && b !== a ? b : '';
       if (b && !other) errors.push(b === a ? 'Choose a different entry to compare.' : 'The second entry couldn’t be found.');
       title = model.labels(a) + (other ? ' and ' + model.labels(other) : '') + ' | Neighbourhoods';
       const options = {entry:a, compare:other};
-      const allow = {kind:Object.keys(kinds), sort:['name']};
-      if (!other) Object.assign(allow, {lens:Object.keys(api.lenses), direction:Object.keys(directions),
+      const isPath = other && params.get('view') === 'paths';
+      const allow = isPath ? {} : {kind:Object.keys(kinds), sort:['name']};
+      if (!other) Object.assign(allow, {lens:Object.keys(api.lenses), direction:Object.keys(directions), over:['subject'], rank:['number'],
         basis:Object.keys(bases), type:[...model.types.keys()]});
       for (const [key, choices] of Object.entries(allow)) {
         const v = params.get(key);
@@ -300,12 +336,17 @@
       if (params.has('page')) options.page = number(params.get('page'),model.nodes.size);
       if (params.has('set')) options.set = number(params.get('set'),model.nodes.size);
       if (!other && params.get('view') === 'groups') options.view = 'groups';
-      content = other ? comparison(a,other,options) : single(a,options);
+      if (isPath || (!other && params.get('view') === 'clusters')) {
+        options.view = params.get('view');
+        views.parse(params, options, errors);
+      }
+      content = isPath ? views.paths(a,other,options) : other ? comparison(a,other,options) : single(a,options);
     }
     document.title = title + ' | The Necessary Tangle';
     reading.innerHTML = (errors.length ? `<p role="status">${esc([...new Set(errors)].join(' '))}</p>` : '') + content;
     reading.setAttribute('aria-busy','false');
     reading.querySelector('h1').tabIndex = -1;
+    $('quickStarts').hidden = valid;
   }
   function position(focus) {
     reading.querySelectorAll('[data-side][aria-current]').forEach(side => side.removeAttribute('aria-current'));
@@ -313,6 +354,7 @@
     const target = hash && $(hash);
     if (target) {
       if (hash === 'approach') target.open = true;
+      if (hash === 'calculation') $('approach').open = target.open = true;
       if (target.hasAttribute('data-side')) {
         target.setAttribute('aria-current','location');
         const section = target.closest('details');
@@ -340,6 +382,7 @@
     const raw = await response.json();
     if (raw.release !== document.body.dataset.release) throw new Error('Reader and index editions differ');
     model = api.create(raw);
+    views = window.TANGLE_ROUTE_VIEWS({model,api,esc,label,link,open,pair,href,number,many,claims,field,hidden,name});
     render();
     position(false);
     current = location.search;
@@ -350,12 +393,13 @@
       const dest = new URL(anchor.getAttribute('href'), location.href);
       if (dest.origin !== location.origin || dest.pathname !== location.pathname) return;
       if (anchor.getAttribute('href')?.startsWith('#')) {
-        if (dest.hash.startsWith('#claim-arrow-')) {
+        if (dest.hash.startsWith('#claim-arrow-') || dest.hash.startsWith('#claim-tie-')) {
           event.preventDefault();
           if (dest.hash !== location.hash) history.pushState({},'',dest);
           position(true);
         }
         if (dest.hash === '#approach') $('approach').open = true;
+        if (dest.hash === '#calculation') $('approach').open = $('calculation').open = true;
         return;
       }
       event.preventDefault();
@@ -365,7 +409,7 @@
       if (!event.target.matches('form.filter')) return;
       event.preventDefault();
       const args = Object.fromEntries(new FormData(event.target));
-      visit('?' + query(args) + '#filters');
+      visit('?' + query(args) + (args.view === 'paths' ? '#results' : '#filters'));
     });
     window.addEventListener('popstate', () => {
       if (location.search !== current) { render(); current = location.search; }

@@ -127,7 +127,7 @@ async function main() {
     await page.screenshot({path:path.join(OUTPUT,'comparison-'+width+'.png')});
     await visit('entry=concept_feedback');
     assert.equal(await page.locator('article.neighbour').count(),6);
-    assert.ok(await page.locator('#overlaps li').count()<=4);
+    assert.equal(await page.locator('#overlaps > ol > li[data-suggestion]').count(),4);
     await use(page.locator('.pager [rel=next]').first());
     assert.equal(new URL(page.url()).searchParams.get('page'),'2');
     assert.equal(await page.locator('article.neighbour').count(),6);
@@ -160,9 +160,11 @@ async function main() {
       await page.goto(base + '/library/syscoi/#post-29902');
       await page.locator('#connections-29902 a[href="/neighbourhoods/?entry=publication_syscoi_post_29902"]').waitFor();
     }
+    await require('./test_reading_paths_browser.cjs')({page,context,width,base,visit,use,contained,OUTPUT});
     assert.deepEqual(errors,[]);
     report.checks.push({width,edition:edition.graph_release,search:true,groups:true,direction:true,sources:true,
-      comparison:true,history:true,paging:true,containment:true,errors});
+      comparison:true,history:true,paging:true,containment:true,paths:true,neighbourGroups:true,
+      weights:true,directory:true,counting:true,regulation:true,errors});
     await context.close();
   }
   report.status = 'passed';
