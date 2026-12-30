@@ -29,6 +29,14 @@ def source_link(sources, key, label, suffix=''):
     return '<a href="' + escape(source['url'] + suffix) + '">' + escape(label) + '</a>'
 
 
+def publication_record(source):
+    doi = source.get('doi', '').strip()
+    if not doi.startswith('10.') or 'doi.org/' in source['url']:
+        return ''
+    return ('<br><a class="doi" href="https://doi.org/' + quote(doi, safe="/") +
+            '">DOI ' + escape(doi) + '</a>')
+
+
 def select(name, label, options):
     choices = ''.join(f'<option value="{escape(o)}">{escape(o.capitalize() if name == "status" else o)}</option>'
                       for o in sorted(set(options)))
@@ -52,7 +60,7 @@ def directory(members, sources, view):
                 f'<span class="eyebrow">{escape(item["kind"])}</span>'
                 f'<h3>{source_link(sources, source_id, item["title"])}</h3>'
                 f'<p>{escape(item["description"])}</p>'
-                f'<small>{escape(item["locator"])}</small></li>')
+                f'<small>{escape(item["locator"])}{publication_record(sources[source_id])}</small></li>')
         cards.append(
             f'<article id="{escape(key)}" data-status="{escape(m["status"])}" data-region="{escape(m["region"])}" '
             f'data-aliases="{escape(aliases)}"><details><summary>'

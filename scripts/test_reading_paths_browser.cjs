@@ -108,6 +108,12 @@ module.exports = async ({page,context,width,base,visit,use,contained,OUTPUT}) =>
   await use(at('[data-suggestion] > a').first());
   assert.equal(param('view'),'paths');
   assert.equal(param('limit'),'2');
+  await visit('entry=publication_cabrera_systems_2008&compare=concept_distinction');
+  await click('[data-claim=e59_cab_dist] summary');
+  const references=at('[data-claim=e59_cab_dist] .proof[open] .sources');
+  assert.match(await references.locator('a').first().getAttribute('href'),/^https:\/\/blogs\.ubc\.ca\//);
+  assert.equal(await references.locator('a.doi').getAttribute('href'),'https://doi.org/10.1016/j.evalprogplan.2007.12.001');
+  await contained(page,'repository copy and DOI');
   await visit('entry=concept_ackoff_mess&compare=concept_wicked_problem');
   await click('[data-claim=e59_mess_wick] summary');
   assert.ok(await at('[data-claim=e59_mess_wick] .proof[open] .sources a').count()>=2);
@@ -131,6 +137,7 @@ module.exports = async ({page,context,width,base,visit,use,contained,OUTPUT}) =>
   await click('a[href^="/neighbourhoods/societies/?member="]');
   await at('#societies details[open]').first().waitFor();
   assert.equal(await at('#found').innerText(),'1 organisation · 7 resources');
+  assert.ok(await at('#organisation_sesc a.doi[href^="https://doi.org/"]').isVisible());
   await shot('society','#matches');
   await click('#clear');
   assert.equal(await at('#found').innerText(),'51 organisations · 120 resources');

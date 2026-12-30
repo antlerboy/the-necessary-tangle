@@ -206,6 +206,21 @@ const copy = (id,sid,url) => {
   net.evidence.set(id,{id,source_id:sid,locator:'p. 130',url});
   return [{evidence_ids:[id]}];
 };
+const journal=net.sources.get('src_u37_lorenz_1963'), manuscript=net.sources.get('src_routes_l63mit');
+assert.equal(api.doiLink(journal),'');
+assert.equal(api.doiLink(manuscript,'https://example.org/other'),'');
+assert.equal(api.doiLink({doi:'10.1234/xy'}),'');
+const record=api.doiLink(manuscript,manuscript.url+'#page=1');
+assert.equal(new URL(record).origin,'https://doi.org');
+assert.equal(decodeURIComponent(new URL(record).pathname.slice(1)),manuscript.doi);
+for (const p of raw.evidence) {
+  const source = net.sources.get(p.source_id);
+  const url = api.doiLink(source,p.url);
+  if (url) {
+    assert.equal(new URL(url).origin,'https://doi.org');
+    assert.equal(decodeURIComponent(new URL(url).pathname.slice(1)),source.doi);
+  }
+}
 const first=copy('test-one','src_u37_lorenz_1963');
 const second=copy('test-two','src_routes_l63mit');
 assert.equal(net.repeated([first,second]).length,1);

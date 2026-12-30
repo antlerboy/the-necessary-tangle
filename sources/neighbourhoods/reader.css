@@ -13,6 +13,7 @@
 .neighbourhoods h1{margin:.2em 0;font-size:clamp(2.1rem,4.3vw,3.5rem);max-width:34ch;letter-spacing:-.03em}
 .neighbourhoods h2,.neighbourhoods h3{line-height:1.18}
 .neighbourhoods p{margin:.55rem 0}
+.neighbourhoods a.doi{overflow-wrap:anywhere;font:var(--small)}
 .neighbourhoods .lead{font-size:1.22rem;max-width:60ch}
 .neighbourhoods .eyebrow{margin:0;color:var(--quiet);font-weight:600;font-size:.75rem}
 .neighbourhoods .intro{padding:.25rem 0 1.15rem}

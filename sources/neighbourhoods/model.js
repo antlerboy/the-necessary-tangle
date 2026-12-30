@@ -22,6 +22,14 @@
     all: 'All connections', needs: 'Prerequisites', challenge: 'Disputes and limits', ideas: 'Ideas and influence',
     practice: 'Use and teaching', people: 'People and institutions', texts: 'Works and authorship', records: 'Listings and mentions'
   };
+  // A repository copy and its publication record may have different access
+  // conditions. Only offer a DOI for the actual document in this citation.
+  function doiLink(source, passage) {
+    if (!source?.url || !/^10\.\d{4,9}\/\S+$/i.test(source.doi || '')) return '';
+    const address = (passage || source.url).split('#')[0];
+    if (address !== source.url.split('#')[0] || /^https?:\/\/(?:dx\.)?doi\.org\//i.test(address)) return '';
+    return 'https://doi.org/' + source.doi.split('/').map(encodeURIComponent).join('/');
+  }
   function create(raw) {
     const base = dependency.create(raw);
     const { nodes, sources, evidence, canonical, strict, types } = base;
@@ -362,5 +370,5 @@
       routes, eligible, paths, steps, clusters, repeated, attribution,
       ordered, proofs, located, search, list, compare, overlaps, triangles};
   }
-  return {create, words, lenses, kind, directed, interpreted};
+  return {create, words, lenses, kind, directed, interpreted, doiLink};
 });

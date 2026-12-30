@@ -82,7 +82,9 @@
       const title = esc(src?.title || 'Source record');
       const target = asUrl(url) || asUrl(src?.url);
       const source = target ? `<a href="${target}">${title}</a>` : title + ' (no public link)';
-      rows.push(`<li>${source}${locator ? `<br><span>${esc(locator)}</span>` : ''}</li>`);
+      const record = !shown.has(id) && api.doiLink(src,url);
+      const alternate = record ? `<br><a class="doi" href="${esc(record)}">DOI ${esc(src.doi)}</a>` : '';
+      rows.push(`<li>${source}${locator ? `<br><span>${esc(locator)}</span>` : ''}${alternate}</li>`);
       shown.add(id);
     }
     for (const p of model.proofs(e)) cite(p.source_id, p.locator, p.url);
