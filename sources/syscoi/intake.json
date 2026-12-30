@@ -4781,6 +4781,100 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29905,
+      "post_url": "https://stream.syscoi.com/2026/12/30/what-if-weve-been-investing-in-the-wrong-infrastructure-paisley-2026/",
+      "title": "What if we’ve been investing in the wrong infrastructure? – Paisley (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-30T09:00:16Z",
+      "modified_local": "2026-12-30T04:00:16",
+      "content_sha256": "011f26d1a8aa80c7a9f4f72a70dc60e6c5a5e1a048178c000547cfa2adbf2d98",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://www.communityresources.co.uk/blogs/2026/07/what-if-weve-been-investing-in-the-wrong-infrastructure/",
+      "original_urls": [
+        "https://www.communityresources.co.uk/blogs/2026/07/what-if-weve-been-investing-in-the-wrong-infrastructure/"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Elspeth Paisley"
+      ],
+      "description": "Paisley describes the Connect partnership in Barking and Dagenham, where community organisations sustain relationships, meet weekly to notice patterns and test small changes, and enable local decisions. Resident-to-resident support may emerge. The practice account describes distributed learning; its narratives and economic estimate do not establish a causal effect or cashable savings.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://www.communityresources.co.uk/blogs/2026/07/what-if-weve-been-investing-in-the-wrong-infrastructure/",
+          "locator": "Description of Connect's weekly cross-organisation learning meetings and small tests; concluding discussion of local autonomy, shared purpose and permission to experiment",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "systems_contribution": {
+        "locator": "Description of Connect's weekly cross-organisation learning meetings and small tests; concluding discussion of local autonomy, shared purpose and permission to experiment",
+        "claim": "Cross-organisation feedback and permission for local experimentation provide a concrete example of how distributed learning can inform adaptation without one organisation observing everything.",
+        "content_sha256": "011f26d1a8aa80c7a9f4f72a70dc60e6c5a5e1a048178c000547cfa2adbf2d98"
+      },
+      "versions": [
+        {
+          "modified_local": "2026-12-30T04:00:16",
+          "content_sha256": "011f26d1a8aa80c7a9f4f72a70dc60e6c5a5e1a048178c000547cfa2adbf2d98",
+          "observed_at": "2026-12-30T16:50:00Z",
+          "post_url": "https://stream.syscoi.com/2026/12/30/what-if-weve-been-investing-in-the-wrong-infrastructure-paisley-2026/",
+          "original_urls": [
+            "https://www.communityresources.co.uk/blogs/2026/07/what-if-weve-been-investing-in-the-wrong-infrastructure/"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29907,
+      "post_url": "https://stream.syscoi.com/2026/12/30/a-system-theoretic-model-of-biogenesis-rossler-1971-fontana-honegger-2022/",
+      "title": "A system-theoretic model of biogenesis – Rössler (1971), translated by Fontana and Honegger (2022)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2026-12-30T09:05:29Z",
+      "modified_local": "2026-12-30T04:05:30",
+      "content_sha256": "3e3c581fbb1baa8ddb4b6b87623f0b45636a358f986a4b70e094d895ea9d8156",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://arxiv.org/html/2209.04731",
+      "original_urls": [
+        "https://arxiv.org/abs/2209.04731",
+        "https://arxiv.org/html/2209.04731"
+      ],
+      "canonical_aliases": [
+        "https://arxiv.org/abs/2209.04731"
+      ],
+      "source_authors": [
+        "Otto E. Rössler"
+      ],
+      "description": "Rössler's 1971 paper, translated and annotated in 2022 by Walter Fontana and Philipp Honegger, models chemical reaction cycles with conditional autonomous growth. Production of substances can enable additional cycles, which can in turn increase diversity. The proposed mechanism depends on conditions including available food and coupling; it is not evidence that life actually originated this way.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://arxiv.org/html/2209.04731",
+          "locator": "A special case of generalized catalysis; Assumptions of the model; Figure 2 and discussion of active cycles and substance diversity",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "systems_contribution": {
+        "locator": "A special case of generalized catalysis; Assumptions of the model; Figure 2 and discussion of active cycles and substance diversity",
+        "claim": "The model distinguishes growth of an individual catalytic cycle from a reinforcing relationship between the number of active cycles and the diversity of substances. Both are conditional on the stated kinetic and environmental assumptions.",
+        "content_sha256": "3e3c581fbb1baa8ddb4b6b87623f0b45636a358f986a4b70e094d895ea9d8156"
+      },
+      "versions": [
+        {
+          "modified_local": "2026-12-30T04:05:30",
+          "content_sha256": "3e3c581fbb1baa8ddb4b6b87623f0b45636a358f986a4b70e094d895ea9d8156",
+          "observed_at": "2026-12-30T16:50:00Z",
+          "post_url": "https://stream.syscoi.com/2026/12/30/a-system-theoretic-model-of-biogenesis-rossler-1971-fontana-honegger-2022/",
+          "original_urls": [
+            "https://arxiv.org/abs/2209.04731",
+            "https://arxiv.org/html/2209.04731"
+          ]
+        }
+      ]
     }
   ]
 }
