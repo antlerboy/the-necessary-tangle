@@ -1,8 +1,8 @@
 {
-  "release": "0.59",
-  "title": "How do you get from one idea to another?",
+  "release": "0.60",
+  "title": "Distributed learning and reinforcing catalytic cycles",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-30-reading-routes/",
+  "release_route": "/updates/2026-12-30-syscoi-learning-and-catalysis/",
   "cohort": [
     27809,
     29596,
@@ -487,6 +487,16 @@
       "post_id": 29902,
       "content_sha256": "d94b865e068226f9b4a39caf6340820ed75d6ef5185972ae53c80cdd7c74505b",
       "atlas_id": "publication_syscoi_post_29902"
+    },
+    {
+      "post_id": 29905,
+      "content_sha256": "011f26d1a8aa80c7a9f4f72a70dc60e6c5a5e1a048178c000547cfa2adbf2d98",
+      "atlas_id": "publication_syscoi_post_29905"
+    },
+    {
+      "post_id": 29907,
+      "content_sha256": "3e3c581fbb1baa8ddb4b6b87623f0b45636a358f986a4b70e094d895ea9d8156",
+      "atlas_id": "publication_fpcs_036"
     }
   ],
   "nodes": [
@@ -908,6 +918,12 @@
       "id": "publication_syscoi_post_29902",
       "label": "The Colorado River Basin: A System Without a Regulator – 42 The Systemic Review (2026)",
       "description": "The review applies systems principles to the basin's coupled water, energy, ecological and governance arrangements. It distinguishes a limited repertoire of regulatory responses from slow institutional adaptation, and argues that better forecasts require authority and resources to act. It proposes interventions rather than reporting an evaluation of them.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29905",
+      "label": "What if we’ve been investing in the wrong infrastructure? – Paisley (2026)",
+      "description": "Paisley describes the Connect partnership in Barking and Dagenham, where community organisations sustain relationships, meet weekly to notice patterns and test small changes, and enable local decisions. Resident-to-resident support may emerge. The practice account describes distributed learning; its narratives and economic estimate do not establish a causal effect or cashable savings.",
       "entity_type": "publication"
     }
   ],
@@ -5236,9 +5252,49 @@
           "url": "https://journalslibrary.nihr.ac.uk/hsdr/HSDR03040"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29905_collective_learning_60",
+      "source": "publication_syscoi_post_29905",
+      "target": "publication_syscoi_post_29807",
+      "relation_type": "complements",
+      "plain_phrase": "offers a reported local practice to compare with the proposed collective inquiry in",
+      "scope_conditions": "Paisley describes weekly cross-organisation learning and small tests in Connect. The Human Learning Systems call proposes collecting practice accounts and reflecting collectively to revise principles. This is a comparison of learning arrangements, not an assertion of affiliation, equivalent methods, or demonstrated causal impact.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29905,
+          "url": "https://www.communityresources.co.uk/blogs/2026/07/what-if-weve-been-investing-in-the-wrong-infrastructure/",
+          "locator": "Description of Connect's weekly cross-organisation learning meetings and small tests; concluding discussion of local autonomy, shared purpose and permission to experiment"
+        },
+        {
+          "post_id": 29807,
+          "url": "https://www.humanlearning.systems/learning-from-practice-2027/",
+          "locator": "Call for contributions, practice accounts, collective reflection and development of the principles"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29907_reinforcing_cycles_60",
+      "source": "publication_fpcs_036",
+      "target": "concept_positive_feedback",
+      "relation_type": "illustrates",
+      "plain_phrase": "models a conditional instance of",
+      "scope_conditions": "The proposed chemical model describes mutual reinforcement between the number of active catalytic cycles and diversity of substances under stated kinetic, coupling and environmental conditions. It demonstrates a possible mechanism, not that biogenesis occurred this way.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29907,
+          "url": "https://arxiv.org/html/2209.04731",
+          "locator": "A special case of generalized catalysis; Assumptions of the model; Figure 2 and discussion of active cycles and substance diversity"
+        }
+      ]
     }
   ],
-  "delta_posts": [],
+  "delta_posts": [
+    29905,
+    29907
+  ],
   "legacy_review": [
     {
       "post_id": 28846,
