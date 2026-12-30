@@ -73,7 +73,7 @@ module.exports = async function checkConnections(base, page, context, width, con
       assert.ok(nodes.has(e.source) && nodes.has(e.target));
       const proof = JSON.parse(e.evidence_ids).map(id => evidence.get(id));
       for (const p of expected.passages) {
-        assert.ok(proof.some(v => v.source_id === 'src_syscoi_post_' + p.post_id &&
+        assert.ok(proof.some(v => v.source_id === (p.source_id || 'src_syscoi_post_' + p.post_id) &&
           v.locator === p.locator && v.url === p.url), e.id);
       }
     }

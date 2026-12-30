@@ -1,0 +1,62 @@
+<p class="lead">Five circumstances, ten pairs, 26 possible overlaps. How many different pictures could we draw with the same five labels?</p>
+<p>{{case}} asks what a service needs to be able to respond to. {{figure}} names five areas. We can count all the ways two or more could occur together. We can also draw a line for each pair recorded together. See what gets lost in the drawing.</p>
+<section id="experiment" hidden aria-labelledby="tryIt">
+  <h2 id="tryIt">What can you tell from a triangle?</h2>
+  <nav aria-label="Try another example" class="presets">
+    <a href="?record=013#experiment">One record with three labels</a>
+    <a href="?links=01.03.13#experiment">Three records with two labels each</a>
+    <a href="?links=01.12.23#experiment">Three links in a chain</a>
+    <a href="?links=01.23#experiment">Separate groups</a>
+  </nav>
+  <p id="badExample" role="status" hidden>That selection is unavailable. The first example is shown.</p>
+  <div class="count-layout">
+    <div class="diagram">
+      <svg id="graph" viewBox="0 0 396 326" role="img" aria-labelledby="graphicTitle graphicText">
+        <title id="graphicTitle">The pairs recorded together</title><desc id="graphicText"></desc>
+        <g id="edges"></g>
+        <g class="labels">
+          <g transform="translate(198 55)"><circle r="14"/><text y="-27">Housing</text></g>
+          <g transform="translate(330 136)"><circle r="14"/><text y="-27">Poverty</text></g>
+          <g transform="translate(280 255)"><circle r="14"/><text y="43">Criminal justice</text></g>
+          <g transform="translate(116 255)"><circle r="14"/><text y="43">Mental health</text></g>
+          <g transform="translate(66 136)"><circle r="14"/><text y="-46">Substance<tspan x="0" dy="19">misuse</tspan></text></g>
+        </g>
+      </svg>
+      <div class="observed" role="status" aria-atomic="true"><p id="outcome"></p><p id="whatChanged"></p></div>
+    </div>
+    <div class="count-controls">
+      <fieldset id="record"><legend>Labels on one record</legend>
+        <label><input type="checkbox" value="0">Housing</label>
+        <label><input type="checkbox" value="1">Poverty</label>
+        <label><input type="checkbox" value="2">Criminal justice</label>
+        <label><input type="checkbox" value="3">Mental health</label>
+        <label><input type="checkbox" value="4">Substance misuse</label>
+      </fieldset>
+      <fieldset id="links"><legend>Pairs on separate records</legend>{{pairs}}</fieldset>
+      <p id="assumption"></p>
+      <nav class="presets" aria-label="Edit the selection">
+        <a id="convert" href="?links=01.03.13#experiment">Edit pairs</a>
+        <a id="empty" href="?links=#experiment">Clear</a>
+        <a id="full" href="?links=01.02.03.04.12.13.14.23.24.34#experiment">Select all</a>
+        <a id="copyCount" href="?record=013#experiment">Link to this example</a>
+      </nav>
+    </div>
+  </div>
+  <p>Try the first two examples. The same three lines can come from one record or from three with no triple in any of them. To tell the difference we’d have to go back to the records. To understand the consequences we’d have to ask what happened.</p>
+</section>
+<noscript><p>Imagine one record marked housing, poverty, and mental health. Connecting each pair gives a triangle. Three records, each naming a different pair, produce exactly the same triangle. None of the three need mention all three circumstances.</p></noscript>
+<h2>Three counts with the same five labels</h2>
+<dl class="counts">
+  <div><dt>10 possible pairs</dt><dd>Each label can meet four others. That counts each pair twice, so divide 5 × 4 by 2.</dd></div>
+  <div><dt>26 possible overlaps</dt><dd>Ten pairs, ten triples, five groups of four, and one of five. We excluded five single labels and the empty set from 2<sup>5</sup> selections. This is one way to read the question in the case.</dd></div>
+  <div><dt>1,024 possible networks</dt><dd>Each of ten lines is present or absent. With distinct labels, no arrows, no loops back to a label, and no repeated lines, there are 2<sup>10</sup> choices. Exactly 120 use three lines.</dd></div>
+</dl>
+<p>These are possibilities. They give no estimate of how often the circumstances occur, how they interact, how many people need help, or how many services to provide. The atlas also records different kinds of link, their direction, and the evidence for each statement.</p>
+<p>Glenn Tesler gives the counting argument for selections in {{sets}} and for simple graphs in {{graphs}} of his introduction to graph theory.</p>
+<h2>Where else does the distinction matter?</h2>
+<ul>
+  <li><a href="/neighbourhoods/?entry=concept_multiple_overlap&amp;compare=publication_roberts_disadvantage">Roberts on multiple disadvantage</a>. What might we miss by examining the services separately?</li>
+  <li><a href="/neighbourhoods/?entry=law_or_principle_network_power_law&amp;compare=concept_unfix_power_law">Two uses of ‘power law’</a>. How does growth in possible contacts differ from a claim about the distribution of actual contacts?</li>
+  <li><a href="/neighbourhoods/?entry=publication_wsr_project&amp;compare=concept_community_network&amp;view=paths">What does a group of co-authors tell us?</a> Follow the claims about collaboration and community in a network.</li>
+  <li><a href="/neighbourhoods/?entry=publication_syscoi_post_29902&amp;view=clusters#results">Remove the Colorado River paper</a>. Which of its neighbours still form a group?</li>
+</ul>

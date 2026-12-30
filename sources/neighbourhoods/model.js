@@ -5,7 +5,7 @@
 })(globalThis, function (dependency) {
   'use strict';
   const words = s => String(s || '').normalize('NFKD').replace(/\p{Mark}/gu, '').toLowerCase()
-    .replace(/['’]/g, '').replace(/[^\p{Letter}\p{Number}]+/gu, ' ').trim();
+    .replace(/['’]/g, '').replace(/[^\p{Letter}\p{Number}+]+/gu, ' ').trim();
   const withdrawn = new Set(['rejected', 'superseded', 'legacy_unresolved']);
   const background = new Set(['catalogues_resource', 'source_text_mentions', 'listed_in_bibliography',
     'associated_with', 'related_to', 'conceptually_related_to', 'legacy_association_unspecified',
@@ -22,6 +22,14 @@
     all: 'All connections', needs: 'Prerequisites', challenge: 'Disputes and limits', ideas: 'Ideas and influence',
     practice: 'Use and teaching', people: 'People and institutions', texts: 'Works and authorship', records: 'Listings and mentions'
   };
+  // A repository copy and its publication record may have different access
+  // conditions. Only offer a DOI for the actual document in this citation.
+  function doiLink(source, passage) {
+    if (!source?.url || !/^10\.\d{4,9}\/\S+$/i.test(source.doi || '')) return '';
+    const address = (passage || source.url).split('#')[0];
+    if (address !== source.url.split('#')[0] || /^https?:\/\/(?:dx\.)?doi\.org\//i.test(address)) return '';
+    return 'https://doi.org/' + source.doi.split('/').map(encodeURIComponent).join('/');
+  }
   function create(raw) {
     const base = dependency.create(raw);
     const { nodes, sources, evidence, canonical, strict, types } = base;
@@ -63,23 +71,26 @@
     }
 
     const searchIndex = entries.map(n => ({
-      id: n.id, names: [n.label, ...n.aliases].map(words), description: words(n.definition)
+      id: n.id, names: [n.label, ...n.aliases, n.member].filter(Boolean).map(words), description: words(n.definition),
+      reading: words(n.reading)
     }));
     function search(q, except = '') {
       const query = words(q);
       if (!query) return [];
       const tokens = query.split(' ');
       function rank(row) {
+        if (row.id === q.trim()) return -1;
         if (row.names[0] === query) return 0;
         if (row.names.includes(query)) return 1;
         if (row.names.some(n => n.startsWith(query))) return 2;
         if (row.names.some(n => n.includes(query))) return 3;
         if (tokens.every(t => row.names.some(n => n.includes(t)))) return 4;
         if (query.length > 3 && tokens.every(t => row.description.includes(t) || row.names.some(n => n.includes(t)))) return 5;
-        return 6;
+        if (query.length > 3 && tokens.every(t => row.reading.includes(t) || row.description.includes(t) || row.names.some(n => n.includes(t)))) return 6;
+        return 7;
       }
       return searchIndex.filter(r => r.id !== except).map(r => ({id: r.id, rank: rank(r)}))
-        .filter(r => r.rank < 6).sort((a, b) => a.rank - b.rank || alpha(a.id, b.id)).map(r => r.id);
+        .filter(r => r.rank < 7).sort((a, b) => a.rank - b.rank || alpha(a.id, b.id)).map(r => r.id);
     }
     function matches(e, focus, opt) {
       const other = nodes.get(peer(focus, e));
@@ -162,11 +173,12 @@
 
     // Degree-discounted common neighbours, normalised for the size of both sets.
     // The score orders possible comparisons only. It has no role in graph traversal.
-    function overlaps(key) {
-      const id = canonical(key), local = neighbours.get(id), found = new Map();
+    function overlaps(key, opt = {}) {
+      const table = opt.over === 'subject' ? routes : neighbours;
+      const id = canonical(key), local = table.get(id), found = new Map();
       if (!local || local.size < 2) return [];
       for (const other of local.keys()) {
-        const next = neighbours.get(other);
+        const next = table.get(other);
         for (const end of next.keys()) {
           if (end === id) continue;
           if (!found.has(end)) found.set(end, {id: end, common: [], weight: 0});
@@ -177,13 +189,186 @@
       }
       const result = [...found.values()].filter(r => r.common.length > 1);
       for (const r of result) {
-        r.weight /= Math.sqrt(local.size * neighbours.get(r.id).size);
-        r.common.sort((a, b) => neighbours.get(a).size - neighbours.get(b).size || alpha(a, b));
+        r.weight /= Math.sqrt(local.size * table.get(r.id).size);
+        r.common.sort((a, b) => table.get(a).size - table.get(b).size || alpha(a, b));
       }
-      return result.sort((a, b) => b.weight - a.weight || b.common.length - a.common.length || alpha(a.id, b.id));
+      return result.sort((a, b) =>
+        (opt.rank === 'number' ? b.common.length - a.common.length : 0) ||
+        b.weight - a.weight || b.common.length - a.common.length || alpha(a.id, b.id));
     }
+    // The path reader takes a narrower slice than the index of neighbours.
+    // Membership, being credited together, and a common bibliography can be
+    // read on the entry. None suffices for a step about the subject.
+    const families = new Set(['conceptual', 'practice', 'practical', 'contestation',
+      'teaching', 'historical', 'influence']);
+    const eligible = e => pattern(e) && families.has(e.relation_family) &&
+      !['received_award', 'cites', 'taught_in'].includes(e.relation_type) && located(e);
+    const routes = byId();
+    for (const e of active.filter(eligible)) {
+      for (const id of [e.source, e.target]) put(routes, id, peer(id, e), e);
+    }
+    const attribution = e => ['asserted', 'source_explicit', 'source_exposition'].includes(e.assertion_mode);
+    function steps(id, other, opt = {}) {
+      return ordered((routes.get(id)?.get(other) || []).filter(e => {
+        if (opt.flow === 'needs' && !base.necessary(e)) return false;
+        if (['forward', 'needs'].includes(opt.flow) && (!directed(e) || e.source !== id)) return false;
+        if (opt.basis === 'source' && !attribution(e)) return false;
+        return true;
+      }));
+    }
+
+    // The breadth-first pass from the destination gives an exact lower bound.
+    // Only descend into prefixes that can still reach it. On one path an entry
+    // may occur once and parallel claims always stay attached to the same step.
+    function paths(from, to, opt = {}) {
+      const start = canonical(from), end = canonical(to);
+      const limit = Math.min(4, Math.max(1, Number(opt.limit) || 4));
+      const omit = new Set((opt.omit || '').split('~').map(canonical));
+      const via = canonical(opt.via || '');
+      if (!routes.has(start) || !routes.has(end) || start === end || omit.has(start) || omit.has(end)) return [];
+      const distances = new Map([[end, 0]]), queue = [end];
+      const options = new Map();
+      function linkSet(a, b) {
+        if (!options.has(a)) options.set(a, new Map());
+        const table = options.get(a);
+        if (!table.has(b)) table.set(b, steps(a, b, opt));
+        return table.get(b);
+      }
+      for (const id of queue) {
+        const distance = distances.get(id) + 1;
+        if (distance > limit || id === start) continue;
+        for (const next of routes.get(id).keys()) {
+          if (distances.has(next) || omit.has(next) || !linkSet(next, id).length) continue;
+          distances.set(next, distance);
+          queue.push(next);
+        }
+      }
+      const found = [];
+      function extend(ids, legs, weight, interpretations) {
+        const id = ids.at(-1);
+        if (id === end) {
+          if (via && !ids.slice(1, -1).includes(via)) return;
+          if (opt.basis === 'challenge' && !legs.some(list => list.some(e => lens(e) === 'challenge'))) return;
+          found.push({ids, legs, weight, interpretations, key:ids.join('~')});
+          return;
+        }
+        for (const next of routes.get(id).keys()) {
+          if (!distances.has(next) || legs.length + 1 + distances.get(next) > limit || ids.includes(next)) continue;
+          const list = linkSet(id, next);
+          if (list.length) extend([...ids, next], [...legs, list],
+            weight + (next === end ? 0 : routes.get(next).size),
+            interpretations + Number(list.every(interpreted)));
+        }
+      }
+      if (distances.has(start)) extend([start], [], 0, 0);
+      return found.sort((a, b) => a.legs.length - b.legs.length || a.interpretations - b.interpretations ||
+        a.weight - b.weight || a.key.localeCompare(b.key));
+    }
+
+    // A shared catalogue record or the same linked document on two steps
+    // is a prompt to inspect provenance. It gives no independent second vote.
+    // One article may be cited via a resolver on one leg and a university
+    // manuscript on the other. Join only explicit identifiers or identical
+    // document URLs, never similar titles, authors, hosts, or search strings.
+    function documentId(p, src) {
+      const address = (p.url || src.url).split('#')[0];
+      const id = (p.url && src?.url && address !== src.url.split('#')[0]) ? '' : src?.doi;
+      if (id) return 'doi:' + id.toLowerCase();
+      const match = address.match(/^https?:\/\/(?:dx\.)?doi\.org\/(10\.[^?]+)(?:\?.*)?$/i);
+      if (match) {
+        try {return 'doi:' + decodeURIComponent(match[1]).toLowerCase();} catch { /* leave a malformed URL intact */ }
+      }
+      return address;
+    }
+    function repeated(legs) {
+      const sourcesByDocument = new Map();
+      legs.forEach((edges, i) => {
+        for (const e of edges) for (const p of proofs(e)) {
+          const src = sources.get(p.source_id);
+          const url = p.url || src?.url;
+          if (!url || !p.locator) continue;
+          const k = documentId(p, src);
+          if (!sourcesByDocument.has(k)) sourcesByDocument.set(k, {
+            title:src?.title || 'Source record', url, steps:new Set()
+          });
+          sourcesByDocument.get(k).steps.add(i+1);
+        }
+      });
+      return [...sourcesByDocument.values()].filter(row=>row.steps.size > 1);
+    }
+    function pieces(members, links, without) {
+      const unseen = new Set(members.filter(k=>k!==without)), sizes = [];
+      while (unseen.size) {
+        const start = unseen.values().next().value;
+        unseen.delete(start);
+        const seen = [start];
+        for (const k of seen) {
+          for (const {a,b} of links) {
+            if (a!==k && b!==k) continue;
+            const next = a===k ? b : a;
+            if (unseen.delete(next)) seen.push(next);
+          }
+        }
+        sizes.push(seen.length);
+      }
+      return sizes.sort((a,b)=>b-a);
+    }
+
+    // Remove the focus. Keep only located ties among its selected neighbours.
+    // Isolated neighbours remain countable, without inventing a catch-all group.
+    function clusters(focus, opt = {}) {
+      const id = canonical(focus), omitted = new Set((opt.omit || '').split('~').map(canonical));
+      const local = new Map(), separate = [], groups = [];
+      for (const row of list(id, opt)) {
+        const detail = row.edges.filter(eligible);
+        if (!omitted.has(row.id) && detail.length) local.set(row.id, detail);
+      }
+      const seen = new Set();
+      const allowed = e => opt.support !== 'source' || attribution(e);
+      for (const [key,edges] of local) {
+        const basis = edges.filter(allowed);
+        if (basis.length) local.set(key,basis);
+        else local.delete(key);
+      }
+      for (const first of local.keys()) {
+        if (seen.has(first)) continue;
+        const members = [first], links = [];
+        seen.add(first);
+        for (const a of members) {
+          for (const [b, claims] of routes.get(a)) {
+            if (!local.has(b)) continue;
+            const basis = claims.filter(allowed);
+            if (!basis.length) continue;
+            if (a < b) links.push({a, b, edges:ordered(basis)});
+            if (!seen.has(b)) {
+              members.push(b);
+              seen.add(b);
+            }
+          }
+        }
+        if (!links.length) { separate.push(first); continue; }
+        const degree = new Map(members.map(k => [k, 0]));
+        for (const {a, b} of links) {
+          degree.set(a, degree.get(a) + 1);
+          degree.set(b, degree.get(b) + 1);
+        }
+        members.sort((a,b) => degree.get(b) - degree.get(a) || alpha(a,b));
+        links.sort((x,y) => alpha(x.a,y.a) || alpha(x.b,y.b));
+        const cuts = new Map();
+        for (const key of members) {
+          if (degree.get(key)<2) continue;
+          const parts = pieces(members,links,key);
+          if (parts.length > 1) cuts.set(key,parts);
+        }
+        groups.push({members, degree, links, cuts});
+      }
+      groups.sort((x,y) => y.members.length - x.members.length || alpha(x.members[0], y.members[0]));
+      return {local, groups, separate:separate.sort(alpha)};
+    }
+
     return {nodes, sources, evidence, canonical, strict, types, labels, active, direct, neighbours, lens, pattern,
+      routes, eligible, paths, steps, clusters, repeated, attribution,
       ordered, proofs, located, search, list, compare, overlaps, triangles};
   }
-  return {create, words, lenses, kind, directed, interpreted};
+  return {create, words, lenses, kind, directed, interpreted, doiLink};
 });

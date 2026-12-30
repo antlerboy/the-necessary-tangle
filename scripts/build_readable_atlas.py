@@ -222,6 +222,15 @@ def main():
         body += '<p class="actions"><a href="/#view=item&amp;id=' + esc(ident) + '">Open the interactive entry</a> · <a href="/#view=map&amp;focus=' + esc(ident) + '">Explore its map</a> · <a href="#review">Review status</a> · <a download href="record.json">Download the sourced record (JSON)</a></p>'
         if data.get('neighbourhoods_58'):
             body += '<p class="actions"><a href="/neighbourhoods/?entry=' + esc(ident) + '">Explore this neighbourhood and compare entries</a></p>'
+        if ident in data.get('neighbourhoods_59', {}).get('member_ids', []):
+            body += '<p class="actions"><a href="/neighbourhoods/societies/?member=' + esc(ident) + '">Find this organisation’s resources</a></p>'
+        if ident in {'concept_multiple_overlap', 'concept_possible_links', 'publication_roberts_disadvantage',
+                     'law_or_principle_network_power_law'} and 'neighbourhoods_59' in data:
+            body += '<p class="actions"><a href="/neighbourhoods/counting/">Try the five categories example</a></p>'
+        if ident in {'concept_response_options', 'publication_lissack_control', 'concept_passive_buffer',
+                     'concept_variety_measure', 'concept_requisite_variety', 'person_w_ross_ashby',
+                     'law_or_principle_law_of_requisite_variety'} and 'neighbourhoods_59' in data:
+            body += '<p class="actions"><a href="/neighbourhoods/variety/">Try the compass exercise</a></p>'
         if dependency_index:
             body += dependency_index.html(ident, node_link)
         for heading, key in sections:

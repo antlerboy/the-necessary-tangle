@@ -12,6 +12,7 @@
 <script defer src="https://transduction.systems/events/analytics.js"></script>
 <script defer src="/assets/dependency-model.js?v={{dependency}}"></script>
 <script defer src="/neighbourhoods/model.js?v={{model}}"></script>
+<script defer src="/neighbourhoods/route-views.js?v={{views}}"></script>
 <script defer src="/neighbourhoods/reader.js?v={{reader}}"></script>
 </head>
 <body class="readable-atlas neighbourhoods" data-network="/neighbourhoods/network.json?v={{network}}" data-release="{{release}}">
@@ -26,7 +27,15 @@
     <h1>Neighbourhoods</h1>
     <p id="wait" role="status">Loading the connections…</p>
   </div>
-  <noscript><style>#wait{display:none}</style><p>Turn on JavaScript to compare entries. You can also <a href="/updates/2026-12-29-neighbourhoods/">read the inquiries</a> or <a href="/entries/">browse the entries and their references</a>.</p></noscript>
+  <section id="quickStarts" aria-label="Try an inquiry">
+    <div><a href="?entry=publication_tees_valuation&amp;compare=concept_algedonic_chile&amp;view=paths&amp;limit=2&amp;trail=publication_tees_valuation~publication_syscoi_post_29833~concept_algedonic_chile#results">When is a job finished?</a><p>Follow the question from housing repairs via Wales to a Chilean alert. Take out a step and see what remains.</p></div>
+    <div><a href="?entry=publication_syscoi_post_29833&amp;view=clusters#results">What holds a group together?</a><p>Set aside a Welsh assessment. Which groups of neighbours still have something to say to each other?</p></div>
+    <div><a href="/neighbourhoods/counting/">What did we count?</a><p>How five categories yield ten pairs, 26 overlaps, and 1,024 possible networks.</p></div>
+    <div><a href="/neighbourhoods/variety/">Do four settings give four choices?</a><p>Try to bring a pointer back to north. Change what you can see or what you can do.</p></div>
+    <div><a href="?entry=concept_ackoff_mess&amp;compare=concept_wicked_problem">What makes a problem wicked?</a><p>Compare interfering solutions with a dispute over what the problem is.</p></div>
+    <div><a href="/neighbourhoods/societies/">Who is working on this?</a><p>Find journals, proceedings, and other resources from 51 systems organisations.</p></div>
+  </section>
+  <noscript><style>#wait{display:none}</style><p>Turn on JavaScript to compare entries. You can also <a href="/updates/2026-12-30-reading-routes/">read the inquiries</a> or <a href="/entries/">browse the entries and their references</a>.</p></noscript>
   <section id="starts" aria-labelledby="examples">
     <h2 id="examples">Start with a question</h2>
     <ol class="questions">
@@ -41,14 +50,19 @@
   <details id="approach">
     <summary>How are the groups and comparisons made?</summary>
     <p>The groups collect the atlas’s named relationships by question. Each shows the number of distinct neighbours. One work can belong to more than one group. The mixed order takes a turn from each group, starting with statements that have a public passage to check. Listings and mentions come last. You can also sort by name.</p>
+    <p>Paths use public passages about ideas, practice, history, teaching, influence, and disagreement. A credit, membership, citation alone, or shared catalogue can’t supply a step. Every path uses distinct entries and stops after four links at most. Multiple claims about one step stay together. Each statement retains its direction even when you read backwards.</p>
+    <p>If a library or university copy won’t open, try the DOI below the passage reference. It identifies the publication and may lead to a different copy or a publisher’s record. Access to the full text varies.</p>
+    <p>Short paths come first. For the same length we put paths with fewer steps resting entirely on interpretation first, then those with a lower sum of neighbour counts at the intermediate entries. Each count uses the same eligible links before you filter, once per neighbour. This helps surface specific connections. It gives no estimate of truth or importance.</p>
+    <p>‘Groups without the focus’ removes the entry you started from and finds which of its neighbours still connect through one another. The same passage rule applies. Direction is set aside for grouping. Removing someone else tests how much the group depends on them. You can put every entry back.</p>
     <p>A prerequisite runs from what’s needed to what depends on it. Only a recorded requirement of definition, formal logic, explanation, or method counts. A reading order, a citation, and an earlier date can each be useful without implying necessity.</p>
     <p>A comparison keeps the two sets of statements separate. It omits mentions, classifications, listings, presentations, reading routes, reprints, evidence links, unspecified associations, and withdrawn claims from shared neighbours. A shared neighbour can mean disagreement. It gives no new evidence of influence.</p>
     <p>Connected pairs show two of the selected neighbours when each also has a recorded link to the other. The same exclusions apply. Both links to the focus have to meet your filters. The link between the neighbours can be of another kind. Pairs with public passages on more sides come first, then those with less widely connected neighbours.</p>
     <p>Suggestions require at least two different shared neighbours. A neighbour with few connections counts for more than a familiar name found everywhere. Each neighbour counts once, however many times it’s mentioned. The calculation takes account of the size of both neighbourhoods.</p>
-    <details><summary>See the calculation</summary><p>For a shared neighbour with <i>d</i> distinct eligible neighbours, add 1 / log₂(1 + <i>d</i>). Divide the total by the square root of the product of the two neighbourhood sizes. The result only orders the suggestions. Coverage varies across the atlas, and suggested comparisons include claims awaiting review.</p></details>
+    <p>‘Number shared’ orders the suggestions by the number of shared neighbours, using weighted overlap only to break ties. ‘Path links only’ repeats both counts using the narrower rule for paths, so a common author credit drops out. The weights describe coverage here. They can change when we add sources.</p>
+    <details id="calculation"><summary>See the calculation</summary><p>For a shared neighbour with <i>d</i> distinct eligible neighbours, add 1 / log₂(1 + <i>d</i>). Divide the total by the square root of the product of the two neighbourhood sizes. The result only orders the suggestions. Coverage varies across the atlas, and suggested comparisons include claims awaiting review.</p></details>
   </details>
 </main>
-<footer><p>Research edition <a href="/versions/">{{release}}</a> · <a href="/updates/2026-12-29-neighbourhoods/">Read the inquiries</a> · <a href="/stewardship/">Responsibility and maintenance</a></p>
+<footer><p>Research edition <a href="/versions/">{{release}}</a> · <a href="/updates/2026-12-30-reading-routes/">Read the inquiries</a> · <a href="/neighbourhoods/societies/">Societies</a> · <a href="/neighbourhoods/counting/">Count links</a> · <a href="/neighbourhoods/variety/">Test variety</a> · <a href="/stewardship/">Responsibility and maintenance</a></p>
 <p>Curated by <a href="https://www.antlerboy.com/">Benjamin P Taylor</a>. AI assists with research and publishing. Original text and data are licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Linked works retain their authorship and terms.</p></footer>
 <a class="update-thread-dot" href="https://github.com/antlerboy/the-necessary-tangle/issues/2" aria-label="Open updates"></a>
 </body>

@@ -280,6 +280,18 @@ def render_connections(data, intake, manifest=None):
     note = ('<p>Each reading links to the relevant parts of the atlas. Follow a connection to see what the author says, '
             'or where an editor suggests a comparison. ' + link('/updates/2026-12-12-syscoi/', 'Try four examples')
             + ' · ' + link('audit.json', 'Download the checks on earlier intakes (JSON)') + '</p>')
+    if data.get('neighbourhoods_59'):
+        note += ('<p>How do we know whether a repair is complete? ' +
+                 link('/neighbourhoods/?entry=publication_tees_valuation&compare=concept_algedonic_chile&view=paths',
+                      'Follow the readings from housing to alerts in Chile') + '.</p>')
+        for row in intake['audit']['earlier']:
+            if row.get('reading_route'):
+                route = edges[row['reading_route']]
+                note += ('<details><summary>Earlier notice · ' + escape(row['title']) + '</summary><p>' +
+                         link(row['post_url'], 'Original notice') + ' · ' +
+                         link('/neighbourhoods/?entry=' + route['source'], 'Follow the invitation') + ' · ' +
+                         link('/neighbourhoods/?entry=' + route['target'], 'Examine the session descriptions') +
+                         '</p><p>' + escape(route['scope_conditions']) + '</p></details>')
     html = html.replace('<article class="syscoi-resource">', note + '<article class="syscoi-resource">', 1)
     return html.replace('</head>', '<style>article.syscoi-resource{overflow-wrap:anywhere} .syscoi-resource [data-edge]{border-left:.2rem solid currentColor;padding-left:1rem;margin:1.2rem 0} .syscoi-resource [data-edge] p{margin:.45rem 0}</style></head>', 1)
 

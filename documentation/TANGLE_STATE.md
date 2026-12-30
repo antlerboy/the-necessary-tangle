@@ -1,5 +1,17 @@
 # Current Tangle state
 
+## 0.59 – reading paths, 30 December 2026
+
+The build has 1,567 canonical public entries, 837 developed accounts, 1,515 source records, and 5,129 graph statements. The public neighbourhood index contains 4,795 statements between distinct entries. Three are retained for the record and excluded from current use. The 346 new accounts develop 160 existing entries and add 186. The 1,129 new candidate statements have 1,832 passage records. Of these statements, 659 are attributed to sources, 29 report a position through another author, and 441 are interpretations. An attribution does not give a claim editorial acceptance. The original wording of accepted and human-reviewed records is preserved.
+
+All public entries have a neighbour. Under the existing depth measure, 1,207 have a substantive connection, up from 882. This includes 139 earlier gaps closed. The remaining 360 are 218 sources, 99 publications, 26 people, ten corpora, four comparator corpora, and three collections. A narrower test admits 1,761 statements between 1,746 distinct pairs involving 950 entries to reading paths. It needs a public passage about the subject. Membership, a credit, and a citation by themselves cannot supply a step. None of these numbers measures quality or independent corroboration.
+
+The reader at `/neighbourhoods/` compares statements, finds paths of one to four links, and groups neighbours that still connect with the focus removed. A reader can require an intermediate entry, omit entries, compare directions, restrict the evidence, spot repeated sources, and inspect the weighting of shared neighbours. A traversal in reverse leaves the claim intact. Groups and suggestions depend on the chosen material and filters. The calculations write nothing to the graph.
+
+Start with the repair, referral, and exception in `/updates/2026-12-30-reading-routes/`. The five-label exercise under `/neighbourhoods/counting/` and the regulator under `/neighbourhoods/variety/` separate observed outcomes from possible arrangements. The 29 December IFSR directory snapshot covers 31 full and 20 affiliate members and 120 resource listings at `/neighbourhoods/societies/`. It does not establish the contents of every archive. The identity of the IRIAS centre’s own output still needs checking. Earlier map permissions, attribution questions, and broader collection reviews remain open.
+
+Use `documentation/SYSCOI_INTAKE.md` for scheduled and requested work. The same 92 observations now support 191 distinct statements in the continuing register. The earlier FedCSIS notice has a route to provisional session descriptions only. Inspect future papers separately. Retain the published commit check, both levels of browser tests, and the independent hourly execution check.
+
 ## 0.58 – neighbourhoods, 29 December 2026
 
 The 0.58 build has 1,381 canonical public entries, 491 developed accounts, 1,201 source records, and 4,000 recorded statements. The change adds 19 identities, opens two existing catalogue records to readers, develops 52 accounts, and adds 204 statements with 233 passage records. The additions await editorial review. The prior catalogue decisions and the identities of earlier works are preserved.

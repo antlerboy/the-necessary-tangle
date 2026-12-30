@@ -1,0 +1,67 @@
+<p class="lead">A gust can leave a pointer at north, east, south, or west. You get one reading and one turn to put it back at north. Can you do it for every gust?</p>
+<p>This is an exercise we made for <a href="/neighbourhoods/?entry=concept_response_options">Ashby’s game of regulation</a>. Nothing happens at random here. You’re choosing a rule for each possible reading. The table tries your rules on all four gusts.</p>
+<section id="regulator" tabindex="-1" hidden aria-label="Try the four gusts">
+  <nav class="presets" aria-label="Try a different arrangement">
+    <a href="?rule=0000#regulator" data-test="start">Start again</a>
+    <a href="?read=pair&amp;rule=02#regulator" data-test="coarse">Two readings</a>
+    <a href="?read=pair&amp;stop=catch&amp;kit=half&amp;rule=01#regulator" data-test="damped">Add a catch</a>
+    <a href="?kit=slip&amp;rule=0123#regulator" data-test="slip">A slipping dial</a>
+  </nav>
+  <p id="settingNotice" role="status" hidden></p>
+  <div class="controls-set">
+    <label>What can you see?
+      <select id="read">
+        <option value="full">All four directions</option>
+        <option value="pair">Two lights</option>
+        <option value="none">One light</option>
+      </select>
+    </label>
+    <label>What can you do?
+      <select id="kit">
+        <option value="dial">Four-position dial</option>
+        <option value="bits">Independent switches</option>
+        <option value="joined">Coupled switches</option>
+        <option value="half">Half turn or none</option>
+        <option value="slip">Slipping dial</option>
+      </select>
+    </label>
+    <label>Before the reading
+      <select id="stop">
+        <option value="free">No catch</option>
+        <option value="catch">North or south catch</option>
+      </select>
+    </label>
+  </div>
+  <p id="rulesNote" class="hint"></p>
+  <fieldset class="rules"><legend>Turn back anticlockwise for each reading</legend><div id="turns"></div></fieldset>
+  <div class="compass-table">
+    <table>
+      <caption>What happened to the pointer?</caption>
+      <thead><tr><th scope="col">After gust</th><th scope="col">After catch</th><th scope="col">Reading</th><th scope="col">Turn back</th><th scope="col">End</th></tr></thead>
+      <tbody id="gusts"></tbody>
+    </table>
+  </div>
+  <div class="observed" role="status" aria-atomic="true"><p id="held"></p><p id="bound"></p></div>
+  <p id="varietyCounts" class="hint"></p>
+  <nav class="presets" aria-label="Test a rule">
+    <a id="best" href="?rule=0123#regulator">Try a rule with the highest score</a>
+    <a id="shareRule" href="?rule=0000#regulator">Link to these settings</a>
+  </nav>
+  <details class="examine"><summary>Check every possible rule</summary>
+    <p id="howMany"></p>
+    <div id="allRules"></div>
+  </details>
+</section>
+<noscript><p>With a separate reading for every direction you can undo a turn of one, two, or three quarters, or leave north alone. If north and east give you the same reading, you must make the same turn for both. You can’t bring both back to north that way. Turn on JavaScript to try other arrangements.</p></noscript>
+<h2>What made a difference?</h2>
+<p>A dial with four positions and two independent on-off switches both offer four combinations. Couple the switches and two combinations disappear. Let the dial slip so two settings produce the same turn. We still have four settings to choose from. How many different actions can we take?</p>
+<p>Try the two lights. North and east light up A. South and west light up B. However many actions you have, you must choose the same one for north and east. Now add the catch. It sends east to north and west to south before you look. Can you manage with just a half turn or none?</p>
+<h2>What does Ashby’s argument require?</h2>
+<p>Imagine a column for each action and a row for each gust. Without the catch, read down the column for any one action. All four end directions differ. If only two actions are available, at most two gusts can end at north. With the catch, a column repeats an outcome. The same bound on the original four gusts no longer applies.</p>
+<p>These are counts of possibilities. The exercise gives each gust one row. It tells you nothing about how often the wind blows from any direction. Keeping a pointer steady anywhere would also be a different task from returning it to north.</p>
+<ul>
+  <li>Read {{game}} and {{repeated}} of W. Ross Ashby’s <cite>An Introduction to Cybernetics</cite>. The compass and catch are our examples.</li>
+  <li><a href="/neighbourhoods/?entry=publication_lissack_control&amp;compare=concept_response_options">Compare Lissack’s account of the number of variables with the settings here.</a></li>
+  <li><a href="/neighbourhoods/?entry=concept_passive_buffer&amp;compare=concept_response_options">What can a buffer do before anybody chooses a response?</a></li>
+  <li><a href="/neighbourhoods/?entry=concept_variety_measure">How many bits correspond to four possibilities?</a></li>
+</ul>
