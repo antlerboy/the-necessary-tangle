@@ -1,5 +1,9 @@
 # Next work
 
+## 0.62 candidate – 2 January 2027
+
+Add public SysCoI observation 29915 as one grouped reading of Reid et al. (2012) and Tröger et al. (2024). Locate navigational feedback through extracellular traces and compare, explicitly editorially, the different physical substrates of history dependence with Shohat et al. (2022), post 29888. Exclude event-only notice 29917. Preserve the 0.61 packet and manifest; verify reversibility, exact-head validation, browser checks, and the live register and graph before release. No human editorial acceptance is implied.
+
 ## 0.61 candidate – 2 January 2027
 
 Add public SysCoI observations 29911 and 29913 with three located candidate statements: Kamran's proposed VSM extensions, Velitchkov's inquiry into Butler's machine governor, and an explicitly editorial comparison of different kinds of self-regulation. Preserve 0.60 inputs and earlier decisions, exclude 29879 (a reading list), and do not assert priority of terminology, influence, empirical organisational outcomes, or equivalence of the two mechanisms. Verify the full reversible build, current and historical validators, browser checks and exact-head CI; then check live deployment, both work identities, each edge and both endpoints in the final neighbourhood reader. Human editorial acceptance remains pending.

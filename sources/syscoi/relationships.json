@@ -1,8 +1,8 @@
 {
-  "release": "0.61",
-  "title": "Self-regulation in machines and organisations",
+  "release": "0.62",
+  "title": "External spatial memory and feedback",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2027-01-02-self-regulation/",
+  "release_route": "/updates/2027-01-02-external-spatial-memory/",
   "cohort": [
     27809,
     29596,
@@ -507,6 +507,11 @@
       "post_id": 29913,
       "content_sha256": "4333098e5e2165a64a942c295d8c3c942730eb38b2cf710e545d6eadf9dacf25",
       "atlas_id": "publication_syscoi_post_29913"
+    },
+    {
+      "post_id": 29915,
+      "content_sha256": "07b0f722da38508fcd93eafbd928662664020a2ed44dc6772ce8d01345f65fdd",
+      "atlas_id": "publication_syscoi_post_29915"
     }
   ],
   "nodes": [
@@ -946,6 +951,12 @@
       "id": "publication_syscoi_post_29913",
       "label": "On the early history of self-regulation – Velitchkov (2026)",
       "description": "Velitchkov asks about the history of self-regulation before Erewhon. His AI-assisted inquiry points to Butler’s 1863 letter and discusses mechanical governors. Butler’s letter refers to self-regulating machines, and the 1872 satire includes a steam-engine governor. These passages document earlier language and a specific example, not the earliest use or a line of influence. Earlier etymological suggestions remain unverified.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29915",
+      "label": "Slime mold uses an externalized spatial ‘memory’ to navigate in complex environments – Reid et al. (2012), with Tröger et al. (2024)",
+      "description": "Reid and colleagues found that Physarum polycephalum uses deposited extracellular slime to avoid revisiting explored locations in a maze; masking that trace impaired escape from a U-shaped trap. Tröger and colleagues found that avoidance varies with size and trail age. The studies locate a history-dependent navigational feedback in organism–environment interaction; they do not establish an internal spatial map.",
       "entity_type": "publication"
     }
   ],
@@ -5364,11 +5375,47 @@
           "locator": "System 2*, final paragraph; System 5*, discussion after equation 4; Objections, invented hospital example"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29915_feedback_62",
+      "source": "publication_syscoi_post_29915",
+      "target": "concept_feedback",
+      "relation_type": "illustrates",
+      "plain_phrase": "illustrates feedback mediated by an external trace in",
+      "scope_conditions": "An editorial reading of the maze experiments: movement deposits extracellular slime, which biases subsequent movement away from previous paths. Masking the trace weakens navigation in a complex environment. Avoidance is conditional on size and trail age, not a universal rule or evidence of an internal spatial map or fixed set-point control.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29915,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3491460/",
+          "locator": "Results: Y-maze choice and U-shaped trap, Figs. 2–4; Discussion: simple and complex environments; size and trail-age qualification: Tröger et al. 2024, Fig. 4"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29915_29888_memory_62",
+      "source": "publication_syscoi_post_29915",
+      "target": "publication_syscoi_post_29888",
+      "relation_type": "complements",
+      "plain_phrase": "offers a contrasting physical substrate for history dependence to",
+      "scope_conditions": "Editorial comparison: in Physarum the moving organism leaves extracellular traces that influence later movement, while in the crumpled sheet local bistable configurations and their interactions retain effects of earlier deformation under cyclic loading. The comparison distinguishes environmental and material substrates; it does not assert equivalent mechanisms or historical influence.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29915,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10990088/",
+          "locator": "Results: Self-Avoidance Critically Controlled by Organism Size, Fig. 4; Discussion"
+        },
+        {
+          "post_id": 29888,
+          "url": "https://arxiv.org/html/2109.05212v2",
+          "locator": "Results and Discussion: Global Response, Return Point Memory and Mesoscopic Excitations, Figs. 1–3"
+        }
+      ]
     }
   ],
   "delta_posts": [
-    29911,
-    29913
+    29915
   ],
   "legacy_review": [
     {
