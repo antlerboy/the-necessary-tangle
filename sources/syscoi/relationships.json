@@ -1,8 +1,8 @@
 {
-  "release": "0.60",
-  "title": "Distributed learning and reinforcing catalytic cycles",
+  "release": "0.61",
+  "title": "Self-regulation in machines and organisations",
   "route": "/library/syscoi/",
-  "release_route": "/updates/2026-12-30-syscoi-learning-and-catalysis/",
+  "release_route": "/updates/2027-01-02-self-regulation/",
   "cohort": [
     27809,
     29596,
@@ -497,6 +497,16 @@
       "post_id": 29907,
       "content_sha256": "3e3c581fbb1baa8ddb4b6b87623f0b45636a358f986a4b70e094d895ea9d8156",
       "atlas_id": "publication_fpcs_036"
+    },
+    {
+      "post_id": 29911,
+      "content_sha256": "fcac867c062ca671310cc8fc5230cb77a9543d8b35d565680454de126b658f74",
+      "atlas_id": "publication_syscoi_post_29911"
+    },
+    {
+      "post_id": 29913,
+      "content_sha256": "4333098e5e2165a64a942c295d8c3c942730eb38b2cf710e545d6eadf9dacf25",
+      "atlas_id": "publication_syscoi_post_29913"
     }
   ],
   "nodes": [
@@ -924,6 +934,18 @@
       "id": "publication_syscoi_post_29905",
       "label": "What if we’ve been investing in the wrong infrastructure? – Paisley (2026)",
       "description": "Paisley describes the Connect partnership in Barking and Dagenham, where community organisations sustain relationships, meet weekly to notice patterns and test small changes, and enable local decisions. Resident-to-resident support may emerge. The practice account describes distributed learning; its narratives and economic estimate do not establish a causal effect or cashable savings.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29911",
+      "label": "Show me your AI model, and I’ll tell you who you are – Kamran (2026)",
+      "description": "Kamran applies Ashby’s essential variables and Beer’s Viable System Model to organisational AI. He proposes System 2* to learn interactions between operational units and System 5* to challenge the prevailing model with an independent one, distinguishing a signal from a proposed veto. The hospital example is a simulation, not empirical organisational evidence.",
+      "entity_type": "publication"
+    },
+    {
+      "id": "publication_syscoi_post_29913",
+      "label": "On the early history of self-regulation – Velitchkov (2026)",
+      "description": "Velitchkov asks about the history of self-regulation before Erewhon. His AI-assisted inquiry points to Butler’s 1863 letter and discusses mechanical governors. Butler’s letter refers to self-regulating machines, and the 1872 satire includes a steam-engine governor. These passages document earlier language and a specific example, not the earliest use or a line of influence. Earlier etymological suggestions remain unverified.",
       "entity_type": "publication"
     }
   ],
@@ -5289,11 +5311,64 @@
           "locator": "A special case of generalized catalysis; Assumptions of the model; Figure 2 and discussion of active cycles and substance diversity"
         }
       ]
+    },
+    {
+      "id": "e_syscoi_29911_vsm_61",
+      "source": "publication_syscoi_post_29911",
+      "target": "method_or_methodology_viable_system_model_vsm",
+      "relation_type": "applies",
+      "plain_phrase": "proposes extensions to organisational AI using",
+      "scope_conditions": "Kamran proposes System 2* for learning couplings between units and System 5* for an independent model able to challenge the prevailing one. The starred roles are proposed extensions, not functions from Beer's original model. The hospital is simulated, and the essay does not establish actual organisational effectiveness.",
+      "assertion_mode": "asserted",
+      "passages": [
+        {
+          "post_id": 29911,
+          "url": "https://www.linkedin.com/pulse/show-me-your-ai-model-ill-tell-you-who-qeis-kamran-drmce",
+          "locator": "System 2*, final paragraph; System 5*, discussion after equation 4; Objections, invented hospital example"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29913_governors_61",
+      "source": "publication_syscoi_post_29913",
+      "target": "technology_machine_governors",
+      "relation_type": "illustrates",
+      "plain_phrase": "locates a literary example of regulation by",
+      "scope_conditions": "Velitchkov's historical question points to Butler's descriptions of machinery. Erewhon's vapour-engine paragraph describes the governor regulating the application of the engine's strength. This is a literary example of mechanical self-regulation, not a claim of first usage or a demonstrated intellectual lineage. Butler explained the satirical intent in his 1872 letter to Darwin.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29913,
+          "url": "https://velitchkov.eu/blyg/f/78b9bem24ggmzrcry6m4jbw7wb/",
+          "locator": "Opening question on usage before Erewhon and AI-assisted response, discussion of Butler and mechanical governors; reference to Erewhon, chapter XXV, vapour-engine paragraph"
+        }
+      ]
+    },
+    {
+      "id": "e_syscoi_29913_29911_regulation_61",
+      "source": "publication_syscoi_post_29913",
+      "target": "publication_syscoi_post_29911",
+      "relation_type": "complements",
+      "plain_phrase": "provides a historical contrast to the proposed organisational regulation in",
+      "scope_conditions": "Butler's literary treatment of self-regulating machinery is the subject of Velitchkov's inquiry. Kamran considers learning cross-unit dependencies and challenging an organisation's prevailing model. The comparison distinguishes a machine governor from proposed organisational learning and model challenge; it asserts neither equivalence of mechanisms nor historical influence.",
+      "assertion_mode": "interpreted",
+      "passages": [
+        {
+          "post_id": 29913,
+          "url": "https://velitchkov.eu/blyg/f/78b9bem24ggmzrcry6m4jbw7wb/",
+          "locator": "Opening question on usage before Erewhon and AI-assisted response, discussion of Butler and mechanical governors"
+        },
+        {
+          "post_id": 29911,
+          "url": "https://www.linkedin.com/pulse/show-me-your-ai-model-ill-tell-you-who-qeis-kamran-drmce",
+          "locator": "System 2*, final paragraph; System 5*, discussion after equation 4; Objections, invented hospital example"
+        }
+      ]
     }
   ],
   "delta_posts": [
-    29905,
-    29907
+    29911,
+    29913
   ],
   "legacy_review": [
     {
