@@ -4980,6 +4980,64 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29915,
+      "post_url": "https://stream.syscoi.com/2027/01/02/slime-mould-external-spatial-memory-reid-2012-troger-2024/",
+      "title": "Slime mold uses an externalized spatial ‘memory’ to navigate in complex environments – Reid et al. (2012), with Tröger et al. (2024)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2027-01-02T08:21:14Z",
+      "modified_local": "2027-01-02T03:21:15",
+      "content_sha256": "07b0f722da38508fcd93eafbd928662664020a2ed44dc6772ce8d01345f65fdd",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://stream.syscoi.com/2027/01/02/slime-mould-external-spatial-memory-reid-2012-troger-2024/",
+      "original_urls": [
+        "https://doi.org/10.1073/pnas.1215037109",
+        "https://doi.org/10.1073/pnas.2312611121"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Chris R. Reid",
+        "Tanya Latty",
+        "Audrey Dussutour",
+        "Madeleine Beekman",
+        "Lucas Tröger",
+        "Florian Goirand",
+        "Karen Alim"
+      ],
+      "description": "Reid and colleagues found that Physarum polycephalum uses deposited extracellular slime to avoid revisiting explored locations in a maze; masking that trace impaired escape from a U-shaped trap. Tröger and colleagues found that avoidance varies with size and trail age. The studies locate a history-dependent navigational feedback in organism–environment interaction; they do not establish an internal spatial map.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3491460/",
+          "locator": "Results: Y-maze choice and U-shaped trap, Figs. 2–4; Discussion: simple and complex environments",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10990088/",
+          "locator": "Results: Self-Avoidance Critically Controlled by Organism Size, Fig. 4; Discussion",
+          "checked_at": "2027-01-02"
+        }
+      ],
+      "systems_contribution": {
+        "locator": "Results: Y-maze choice and U-shaped trap, Figs. 2–4; Discussion: simple and complex environments; Results: Self-Avoidance Critically Controlled by Organism Size, Fig. 4; Discussion",
+        "claim": "Movement leaves extracellular traces which bias later movement; the resulting history-dependent feedback varies with environmental complexity, organism size, and trail age.",
+        "content_sha256": "07b0f722da38508fcd93eafbd928662664020a2ed44dc6772ce8d01345f65fdd"
+      },
+      "versions": [
+        {
+          "modified_local": "2027-01-02T03:21:15",
+          "content_sha256": "07b0f722da38508fcd93eafbd928662664020a2ed44dc6772ce8d01345f65fdd",
+          "observed_at": "2027-01-02T14:16:00Z",
+          "post_url": "https://stream.syscoi.com/2027/01/02/slime-mould-external-spatial-memory-reid-2012-troger-2024/",
+          "original_urls": [
+            "https://doi.org/10.1073/pnas.1215037109",
+            "https://doi.org/10.1073/pnas.2312611121"
+          ]
+        }
+      ]
     }
   ]
 }
