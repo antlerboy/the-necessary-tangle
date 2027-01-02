@@ -1,5 +1,9 @@
 # Next work
 
+## 0.61 candidate – 2 January 2027
+
+Add public SysCoI observations 29911 and 29913 with three located candidate statements: Kamran's proposed VSM extensions, Velitchkov's inquiry into Butler's machine governor, and an explicitly editorial comparison of different kinds of self-regulation. Preserve 0.60 inputs and earlier decisions, exclude 29879 (a reading list), and do not assert priority of terminology, influence, empirical organisational outcomes, or equivalence of the two mechanisms. Verify the full reversible build, current and historical validators, browser checks and exact-head CI; then check live deployment, both work identities, each edge and both endpoints in the final neighbourhood reader. Human editorial acceptance remains pending.
+
 ## 0.59 – how do you get from one idea to another?
 
 Benjamin P Taylor’s overnight request of 29 December 2026 authorises a deeper edition of the public atlas. A reader should be able to start with a question, test more than one route between entries, follow each step back to the passage, and see what would change an inference. The same researcher should be able to find the societies, journals, proceedings, and teaching resources behind the ideas. Deliver these as one edition, keeping the existing reader, full map, version history, and publication controls.
