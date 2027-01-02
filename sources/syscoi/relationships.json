@@ -5382,13 +5382,13 @@
       "target": "concept_feedback",
       "relation_type": "illustrates",
       "plain_phrase": "illustrates feedback mediated by an external trace in",
-      "scope_conditions": "An editorial reading of the maze experiments: movement deposits extracellular slime, which biases subsequent movement away from previous paths. Masking the trace weakens navigation in a complex environment. Avoidance is conditional on size and trail age, not a universal rule or evidence of an internal spatial map or fixed set-point control.",
+      "scope_conditions": "An editorial reading of the 2012 maze experiments: movement deposits extracellular slime, which biases subsequent movement away from previous paths. Masking the trace weakens navigation in a complex environment. The experiments locate a feedback loop through the environment, not an internal spatial map or fixed set-point control.",
       "assertion_mode": "interpreted",
       "passages": [
         {
           "post_id": 29915,
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3491460/",
-          "locator": "Results: Y-maze choice and U-shaped trap, Figs. 2–4; Discussion: simple and complex environments; size and trail-age qualification: Tröger et al. 2024, Fig. 4"
+          "locator": "Results: Y-maze choice and U-shaped trap, Figs. 2–4; Discussion: simple and complex environments"
         }
       ]
     },
