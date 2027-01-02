@@ -20,6 +20,10 @@ To check the public files from the same revision, run `python3 scripts/verify_pu
 
 If the scheduled run cannot fetch the public JSON, inspect the existing ‘Publish The Necessary Tangle’ run for that exact main commit. Require the completed, successful deployment and live job, including ‘Verify live SysCoI evidence and all neighbourhoods’. Its `LIVE_NEIGHBOURHOODS` result is also in `validation/neighbourhoods/live.json` in the live check artefact. Match the revision, release, both fingerprints, and outstanding IDs. Report the check time and distinguish this evidence of what was served then from a fresh read. A branch build, a superseded run, and a count alone cannot verify publication. If the evidence is missing, inconsistent, or older than the change in question, leave it pending and retry verification without repeating the write.
 
+## 0.61 candidate – 2 January 2027
+
+Add public SysCoI observations 29911 and 29913 with three located candidate statements: Kamran's proposed VSM extensions, Velitchkov's inquiry into Butler's machine governor, and an explicitly editorial comparison of different kinds of self-regulation. Preserve 0.60 inputs and earlier decisions, exclude 29879 (a reading list), and do not assert priority of terminology, influence, empirical organisational outcomes, or equivalence of the two mechanisms. Verify the full reversible build, current and historical validators, browser checks and exact-head CI; then check live deployment, both work identities, each edge and both endpoints in the final neighbourhood reader. Human editorial acceptance remains pending.
+
 ## 0.59 – 30 December 2026
 
 The 0.58 inputs are frozen in `sources/syscoi/releases/0.58/`. All 92 post observations, 71 continuing works, and existing decisions on those posts are unchanged. The register gains 37 further connections for 29414, 29430, 29545, 29688, 29807, 29810, 29833, and 29902. This brings the continuing set to 191 distinct statements. The full historical packet has 250. No post was added or distributed. Keep 29812 and 29814 excluded.

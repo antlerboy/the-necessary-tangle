@@ -4875,6 +4875,111 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": 29911,
+      "post_url": "https://stream.syscoi.com/2027/01/01/show-me-your-ai-model-and-ill-tell-you-who-you-are-kamran-2026/",
+      "title": "Show me your AI model, and I’ll tell you who you are – Kamran (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2027-01-01T08:17:58Z",
+      "modified_local": "2027-01-01T03:17:59",
+      "content_sha256": "fcac867c062ca671310cc8fc5230cb77a9543d8b35d565680454de126b658f74",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://www.linkedin.com/pulse/show-me-your-ai-model-ill-tell-you-who-qeis-kamran-drmce",
+      "original_urls": [
+        "https://www.linkedin.com/pulse/show-me-your-ai-model-ill-tell-you-who-qeis-kamran-drmce"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Qeis Kamran"
+      ],
+      "description": "Kamran applies Ashby’s essential variables and Beer’s Viable System Model to organisational AI. He proposes System 2* to learn interactions between operational units and System 5* to challenge the prevailing model with an independent one, distinguishing a signal from a proposed veto. The hospital example is a simulation, not empirical organisational evidence.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://www.linkedin.com/pulse/show-me-your-ai-model-ill-tell-you-who-qeis-kamran-drmce",
+          "locator": "System 2*, final paragraph; System 5*, discussion after equation 4; Objections, invented hospital example",
+          "checked_at": "2027-01-02"
+        }
+      ],
+      "systems_contribution": {
+        "locator": "System 2*, final paragraph; System 5*, discussion after equation 4; Objections, invented hospital example",
+        "claim": "A model of cross-unit dependencies and an independent model capable of challenging prevailing assumptions are proposed as additional regulatory functions; their performance in actual organisations is not established.",
+        "content_sha256": "fcac867c062ca671310cc8fc5230cb77a9543d8b35d565680454de126b658f74"
+      },
+      "versions": [
+        {
+          "modified_local": "2027-01-01T03:17:59",
+          "content_sha256": "fcac867c062ca671310cc8fc5230cb77a9543d8b35d565680454de126b658f74",
+          "observed_at": "2027-01-02T08:15:18.098Z",
+          "post_url": "https://stream.syscoi.com/2027/01/01/show-me-your-ai-model-and-ill-tell-you-who-you-are-kamran-2026/",
+          "original_urls": [
+            "https://www.linkedin.com/pulse/show-me-your-ai-model-ill-tell-you-who-qeis-kamran-drmce"
+          ]
+        }
+      ]
+    },
+    {
+      "post_id": 29913,
+      "post_url": "https://stream.syscoi.com/2027/01/01/on-the-early-history-of-self-regulation-velitchkov-2026/",
+      "title": "On the early history of self-regulation – Velitchkov (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "published_gmt": "2027-01-01T08:21:29Z",
+      "modified_local": "2027-01-01T03:21:29",
+      "content_sha256": "4333098e5e2165a64a942c295d8c3c942730eb38b2cf710e545d6eadf9dacf25",
+      "author_id": 1379014,
+      "author_name": "Benjamin P Taylor",
+      "primary_url": "https://velitchkov.eu/blyg/f/78b9bem24ggmzrcry6m4jbw7wb/",
+      "original_urls": [
+        "https://velitchkov.eu/blyg/f/78b9bem24ggmzrcry6m4jbw7wb/"
+      ],
+      "canonical_aliases": [],
+      "source_authors": [
+        "Ivo Velitchkov"
+      ],
+      "description": "Velitchkov asks about the history of self-regulation before Erewhon. His AI-assisted inquiry points to Butler’s 1863 letter and discusses mechanical governors. Butler’s letter refers to self-regulating machines, and the 1872 satire includes a steam-engine governor. These passages document earlier language and a specific example, not the earliest use or a line of influence. Earlier etymological suggestions remain unverified.",
+      "description_status": "source_scoped_summary",
+      "description_sources": [
+        {
+          "url": "https://velitchkov.eu/blyg/f/78b9bem24ggmzrcry6m4jbw7wb/",
+          "locator": "Opening question on usage before Erewhon and AI-assisted response, discussion of Butler and mechanical governors",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "url": "https://www.gutenberg.org/cache/epub/6173/pg6173-images.html",
+          "locator": "Darwin among the Machines, dated 13 June 1863; paragraph on self-regulating and self-acting power",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "url": "https://www.hoboes.com/FireBlade/Fiction/Butler/Erewhon/Erewhon-html/",
+          "locator": "Chapter XXV, vapour-engine paragraph describing regulation by a governor",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "url": "https://www.darwinproject.ac.uk/view/letters/DCP-LETT-8318",
+          "locator": "Butler to Darwin, 11 May 1872, explanation of the satirical machine theory",
+          "checked_at": "2027-01-02"
+        }
+      ],
+      "systems_contribution": {
+        "locator": "Opening question on usage before Erewhon and AI-assisted response, discussion of Butler and mechanical governors",
+        "claim": "The historical inquiry distinguishes early descriptions of self-regulating machinery from a claim about the origin of the term or the later discipline of cybernetics.",
+        "content_sha256": "4333098e5e2165a64a942c295d8c3c942730eb38b2cf710e545d6eadf9dacf25"
+      },
+      "versions": [
+        {
+          "modified_local": "2027-01-01T03:21:29",
+          "content_sha256": "4333098e5e2165a64a942c295d8c3c942730eb38b2cf710e545d6eadf9dacf25",
+          "observed_at": "2027-01-02T08:15:18.098Z",
+          "post_url": "https://stream.syscoi.com/2027/01/01/on-the-early-history-of-self-regulation-velitchkov-2026/",
+          "original_urls": [
+            "https://velitchkov.eu/blyg/f/78b9bem24ggmzrcry6m4jbw7wb/"
+          ]
+        }
+      ]
     }
   ]
 }
